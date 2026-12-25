@@ -1,0 +1,614 @@
+{
+  "weapon": {
+    "Kiba": [
+      {
+        "label": "Crafting capture · 14 Dec 2026",
+        "text": "Kanetsugu: Rare recipe, 10 damage and 26 posture damage. The recipe costs 380 sen. Recipe rarity is separate from an inventory copy."
+      }
+    ],
+    "Beast Hunter": [
+      {
+        "label": "Historical patch · 11 & 17 Dec 2026",
+        "text": "A 0.5% drop chance was announced specifically for Man Butcher camp chests from 4–5 star quests in Throne of the Unsevered. This is not a rate for every Warlord’s Chest. A later patch listed base damage as 7.3; neither announcement establishes a crafting recipe."
+      },
+      {
+        "label": "Inventory copy · 20 Dec 2026",
+        "text": "Mythic; 7.3 damage, 12 Critical, 20 Posture, +10% Posture Damage, +4% Penetration; sells for 38 sen. These rolls belong to this copy. Relentless Hunt matches the existing description."
+      }
+    ],
+    "Tatsunami": [
+      {
+        "label": "Historical patch · 14 Dec 2026",
+        "text": "Mogar was announced as a loot source. Drop chance is unknown. The inspected Mythic copy is retained."
+      }
+    ],
+    "Duskbinders": [
+      {
+        "label": "In-game capture · 22 Dec 2026",
+        "text": "Mythic Fist, 7.2 damage, 12.5 Critical and 30 Posture. Held Light has an 8 second cooldown. Seen in a Warrior’s Chest; no drop rate established."
+      },
+      {
+        "label": "Requirements update · 22 Dec 2026",
+        "text": "The capture showed Canto 15 and Sinew 40. A later patch removed weapon attribute requirements; Canto 15 is retained."
+      },
+      {
+        "label": "Chest preview · 25 Dec 2026",
+        "text": "A newer chest preview showed 6.7 damage with the same Critical and Posture. The inspected 7.2 copy is kept until a patch confirms the change."
+      }
+    ],
+    "Dragoncrest": [
+      {
+        "label": "Historical patch · 13 Dec 2026",
+        "text": "Sword monkeys and scorpions were announced as loot sources. No drop rate was given."
+      },
+      {
+        "label": "Earlier tooltip · 15 Dec 2026",
+        "text": "It listed 8 seconds between critical ignitions, 10 between running attacks and a 1.5 second burn. The current tooltip no longer shows numbers."
+      }
+    ],
+    "Naginata": [
+      {
+        "label": "Inventory copy · 11 Dec 2026",
+        "text": "Common copy: 10.7 damage, 13 Critical, 22 Posture, +9% Critical and +12% Penetration. This does not establish crafting damage or replace the rarity listed in the crafting menu."
+      },
+      {
+        "label": "Historical patches · 10–12 Dec 2026",
+        "text": "Crafting availability and a 50 sen starter price were announced. The complete recipe is not documented."
+      }
+    ],
+    "Ruyi Jingu Bang": [
+      {
+        "label": "In-game capture · 22 Dec 2026",
+        "text": "Mythic Staff: 10.8 damage, 14 Critical, 32 Posture. This copy has +8% Penetration and sells for 35 sen. Comparison arrows are not additional stats."
+      }
+    ],
+    "Seiryu Yari": [
+      {
+        "label": "Inspected copy · Dec 2026",
+        "text": "The Mythic tier, passive and readings come from an in-game sheet and replace the older board values."
+      }
+    ],
+    "Yew Longbow": [
+      {
+        "label": "Chest preview · Dec 2026",
+        "text": "The 6.3 damage reading comes from a chest preview."
+      }
+    ],
+    "Night Tanto": [
+      {
+        "label": "Chest preview · Dec 2026",
+        "text": "A chest preview confirmed 6 damage, 12 Critical and 18 Posture."
+      }
+    ],
+    "Tanto of Misfortune": [
+      {
+        "label": "Earlier copy · 13 Dec 2026",
+        "text": "It showed 6.5 damage, 12 Critical and 18 Posture. The newer 24 Dec sheet is used here."
+      }
+    ],
+    "Tanto of Salvation": [
+      {
+        "label": "Inspected copy · 13 Dec 2026",
+        "text": "The Tanto of Misfortune was raised to 6.7 damage and 15 Critical in a later sheet. This one has not been captured again."
+      }
+    ],
+    "Ninth Whisper": [
+      {
+        "label": "Chest preview · Dec 2026",
+        "text": "Readings come from a chest preview."
+      }
+    ],
+    "Peppermint Rapier": [
+      {
+        "label": "Testing patch · 25 Dec 2026",
+        "text": "Can now be forged. The recipe has not been captured yet."
+      }
+    ]
+  },
+  "enchantment": {
+    "Amethyst": [
+      {
+        "label": "In-game tooltip · 22 Dec 2026",
+        "text": "22% poison chance; regeneration is prevented until 4 seconds after poison ends. The tooltip does not specify poison duration or cooldown. The adjacent Demon’s Hand text is a separate Marionette ability."
+      }
+    ],
+    "Malachite": [
+      {
+        "label": "Tetsugen dialogue · 22 Dec 2026",
+        "text": "37% proc chance. The next incoming hit within 4 seconds deals 30% less damage. Replaces the current enchantment."
+      }
+    ],
+    "Emerald": [
+      {
+        "label": "Historical patch · 11 Dec 2026",
+        "text": "A patch listed 2% healing with a 5 second cooldown, and 5% healing on guard break with a 15 second cooldown. These historical amounts have not been verified against the current tooltip; keep the captured 25% chance and 33.5% for Verdan."
+      }
+    ]
+  },
+  "cards": {
+    "Clotting": [
+      {
+        "label": "Historical patch · 13 Dec 2026",
+        "text": "10% bleed resistance was announced. Its conditions and current inventory sheet are unconfirmed, so this value is not added to permanent totals."
+      }
+    ],
+    "Loose Shoulders": [
+      {
+        "label": "Tree capture · 20 Dec 2026",
+        "text": "Name and Windstep membership are documented. Rarity, individual effect and requirements are not yet documented."
+      }
+    ],
+    "Slip": [
+      {
+        "label": "Tree capture · 20 Dec 2026",
+        "text": "Name and Windstep membership are documented. Rarity, individual effect and requirements are not yet documented."
+      }
+    ],
+    "Desperate Feet": [
+      {
+        "label": "Tree capture · 20 Dec 2026",
+        "text": "Name and Windstep membership are documented. Rarity, individual effect and requirements are not yet documented."
+      }
+    ],
+    "Quick Recovery": [
+      {
+        "label": "Tree capture · 20 Dec 2026",
+        "text": "Windstep uses Breath. Its tree thresholds list Vivid at 15 and Indelible at 40. Three cards add 0.03 seconds of dodge invincibility; five allow cancelling a roll 0.03 seconds earlier. Individual card effects remain separate."
+      }
+    ],
+    "Empty Shell": [
+      {
+        "label": "Offer and inventory",
+        "text": "The 22 Dec offer is recorded separately from the inventory card. Existing inventory bonuses and cooldowns are retained where the offer does not show them."
+      }
+    ],
+    "Puppet's Patience": [
+      {
+        "label": "Offer and inventory",
+        "text": "The 22 Dec offer is recorded separately from the inventory card. Existing inventory bonuses and cooldowns are retained where the offer does not show them."
+      }
+    ],
+    "Threadbare": [
+      {
+        "label": "Offer and inventory",
+        "text": "The 22 Dec offer is recorded separately from the inventory card. Existing inventory bonuses and cooldowns are retained where the offer does not show them."
+      }
+    ],
+    "Hollowed": [
+      {
+        "label": "Offer and inventory",
+        "text": "The 22 Dec offer is recorded separately from the inventory card. Existing inventory bonuses and cooldowns are retained where the offer does not show them."
+      }
+    ],
+    "Itchy Trigger": [
+      {
+        "label": "Testing update · 23–24 Dec 2026",
+        "text": "The 23 Dec patch names this Hunter Remnant and reclassifies it as Legendary. Its effect, requirements and stat bonuses are not yet documented. The exact tree is not confirmed; this entry does not activate the existing Hunter tree bonuses."
+      }
+    ],
+    "Second Barrel": [
+      {
+        "label": "Testing update · 23–24 Dec 2026",
+        "text": "The 23 Dec patch names this Hunter Remnant and reclassifies it as Legendary. Its effect, requirements and stat bonuses are not yet documented. The exact tree is not confirmed; this entry does not activate the existing Hunter tree bonuses."
+      }
+    ],
+    "Hang Them High": [
+      {
+        "label": "Testing update · 23–24 Dec 2026",
+        "text": "The 23 Dec patch names this Hunter Remnant and reclassifies it as Legendary. Its effect, requirements and stat bonuses are not yet documented. The exact tree is not confirmed; this entry does not activate the existing Hunter tree bonuses."
+      }
+    ],
+    "Boss Breaker": [
+      {
+        "label": "Testing update · 23–24 Dec 2026",
+        "text": "Reworked on 23 Dec, after the captured offer. The last photographed effect is retained here; the new effect and values still need confirmation."
+      }
+    ],
+    "Cutting Intent": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "The blue path. A landed skill sends a glass sword in for a light follow-up hit, and glass swords build slightly faster. Its three exclusive talents are Drawn In, Sword Step and The Sword Returns. No sheet captured yet."
+      }
+    ],
+    "Borrowed Light": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Gold path (Radiance). Name announced as one of three talents only this path can get. Effect, rarity and requirements are not documented yet."
+      }
+    ],
+    "Light Made Glass": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Gold path (Radiance). Name announced as one of three talents only this path can get. Effect, rarity and requirements are not documented yet."
+      }
+    ],
+    "Keep It Burning": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Gold path (Radiance). Name announced as one of three talents only this path can get. Effect, rarity and requirements are not documented yet."
+      }
+    ],
+    "Between Gusts": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Unbroken Wind path. Name announced as one of three talents only this path can get. Effect, rarity and requirements are not documented yet."
+      }
+    ],
+    "Gathered Wind": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Unbroken Wind path. Name announced as one of three talents only this path can get. Effect, rarity and requirements are not documented yet."
+      }
+    ],
+    "Held Aloft": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Unbroken Wind path. Name announced as one of three talents only this path can get. Effect, rarity and requirements are not documented yet."
+      }
+    ],
+    "Rend Guard": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Steel Tempest path. Name announced as one of three talents only this path can get. Effect, rarity and requirements are not documented yet."
+      }
+    ],
+    "Honed Edge": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Steel Tempest path. Name announced as one of three talents only this path can get. Effect, rarity and requirements are not documented yet."
+      }
+    ],
+    "Biting Steel": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Steel Tempest path. Name announced as one of three talents only this path can get. Effect, rarity and requirements are not documented yet."
+      }
+    ],
+    "Slip the Bolt": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Thunderflurry path. Name announced as one of three talents only this path can get. Effect, rarity and requirements are not documented yet."
+      }
+    ],
+    "Third Spark": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Thunderflurry path. Name announced as one of three talents only this path can get. Effect, rarity and requirements are not documented yet."
+      }
+    ],
+    "Thunder Returns": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Thunderflurry path. Name announced as one of three talents only this path can get. Effect, rarity and requirements are not documented yet."
+      }
+    ],
+    "Forager's Tongue": [
+      {
+        "label": "Testing patch · 25 Dec 2026",
+        "text": "New Remnant announced on 25 Dec. Eating certain ingredients gives different effects. Tree, rarity and the list of effects are not documented yet."
+      }
+    ],
+    "Iron Will": [
+      {
+        "label": "Tree capture · Dec 2026",
+        "text": "Name, tree and Vivid tier are visible in an inventory list. Its individual effect and bonus are not documented yet."
+      }
+    ],
+    "Follow Through": [
+      {
+        "label": "Tree capture · Dec 2026",
+        "text": "Name and tree are visible in an inventory list. Rarity and effect are not documented yet."
+      }
+    ],
+    "Steel Tempest": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Reworked. Skill cancels are gone, it no longer builds gusts and Full Sail cannot be taken with it. The inventory picture still shows the text from before the rework."
+      }
+    ],
+    "Full Sail": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Cannot be taken on the Steel Tempest path."
+      }
+    ],
+    "Unbroken Wind": [
+      {
+        "label": "Testing patches · 24–25 Dec 2026",
+        "text": "New Ultra path. A follow-up patch made the cancel window more forgiving. Paths lock each other out."
+      }
+    ],
+    "Thunderflurry": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Gold side. The offer text is cut off in the capture; the health thresholds come from the patch. Letting a charge fade costs a 3 second rest. Reaching Ashina adds Lightning Lunge. Chosen at Way of Tomoe, and it locks the other side."
+      }
+    ],
+    "Mortal Empowerment": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Black and white side. The offer text is cut off in the capture; the end of the effect comes from the patch. It gives up the dashes and the lunge, and reaching Ashina adds Grand Perfection. It replaces the removed Black and White Thunder talent."
+      }
+    ],
+    "Surpassing Radiance": [
+      {
+        "label": "Offer capture · 13 Dec 2026",
+        "text": "Recorded before the 24 Dec path update, which keeps Radiance as the gold path and describes it as extra mobility. The current numbers have not been captured again."
+      }
+    ],
+    "Drawn In": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Only for the blue Cutting Intent path. The offer screen cuts the tree name to “Three Flowers Gath”."
+      }
+    ],
+    "The Sword Returns": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Only for the blue Cutting Intent path. The offer screen cuts the tree name to “Three Flowers Gath”."
+      }
+    ],
+    "Sword Step": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Only for the blue Cutting Intent path. The offer screen cuts the tree name to “Three Flowers Gath”."
+      }
+    ],
+    "Feed the Flame": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Only for the black and white Mortal Empowerment path."
+      }
+    ],
+    "Clear Sky": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Only for the black and white Mortal Empowerment path."
+      }
+    ],
+    "Held Breath": [
+      {
+        "label": "Testing patch · 24 Dec 2026",
+        "text": "Only for the black and white Mortal Empowerment path."
+      }
+    ],
+    "Riposte": [
+      {
+        "label": "Offer capture · 16 Dec 2026",
+        "text": "Recorded in the older offer screen. Values may have changed since."
+      }
+    ],
+    "Flow State": [
+      {
+        "label": "Offer capture · 11 Dec 2026",
+        "text": "Recorded in the older offer screen. Values may have changed since."
+      }
+    ],
+    "Forest Child": [
+      {
+        "label": "Offer capture · 16 Dec 2026",
+        "text": "Recorded in the older offer screen. Values may have changed since."
+      },
+      {
+        "label": "Race Remnant",
+        "text": "Offered under the Kokori name."
+      }
+    ],
+    "Coiled Current": [
+      {
+        "label": "Offer capture · 14 Dec 2026",
+        "text": "Recorded in the older offer screen. Values may have changed since."
+      },
+      {
+        "label": "Testing patch · 13 Dec 2026",
+        "text": "Unblessed no longer receives Ouroboros talents."
+      }
+    ],
+    "Tide Turner": [
+      {
+        "label": "Offer capture · 14 Dec 2026",
+        "text": "Recorded in the older offer screen. Values may have changed since."
+      }
+    ],
+    "Eternal Return": [
+      {
+        "label": "Offer capture · 14 Dec 2026",
+        "text": "Recorded in the older offer screen. Values may have changed since."
+      }
+    ],
+    "Quiet Kill": [
+      {
+        "label": "Inventory capture · 11 Dec 2026",
+        "text": "Read from an inspected copy. Later balance changes have not been checked."
+      }
+    ],
+    "Hook and Line": [
+      {
+        "label": "Inventory capture · 11 Dec 2026",
+        "text": "Read from an inspected copy. Later balance changes have not been checked."
+      }
+    ],
+    "Feather Rain": [
+      {
+        "label": "Inventory capture · 11 Dec 2026",
+        "text": "Read from an inspected copy. Later balance changes have not been checked."
+      }
+    ],
+    "Iron Meridians": [
+      {
+        "label": "Inventory capture · 12 Dec 2026",
+        "text": "Read from an inspected copy. Later balance changes have not been checked."
+      }
+    ],
+    "Pure, Unbridled Insanity": [
+      {
+        "label": "Inventory capture · 10 Dec 2026",
+        "text": "Read from an inspected copy. Later balance changes have not been checked. The class this path belongs to is not shown."
+      }
+    ],
+    "Still Water": [
+      {
+        "label": "Inventory capture · 15 Dec 2026",
+        "text": "Read from an inspected copy. Later balance changes have not been checked."
+      }
+    ],
+    "Thorn in the Dark": [
+      {
+        "label": "Offer capture · 24 Dec 2026",
+        "text": "The offer only says “Class”, so the class it belongs to is not confirmed."
+      }
+    ],
+    "Warding Seal": [
+      {
+        "label": "Testing patch · 22 Dec 2026",
+        "text": "Belongs to the staff classes added on 22 Dec."
+      }
+    ]
+  },
+  "equipment": {
+    "Broken Tsuba of the Kensei": [
+      {
+        "label": "Inspected copy · 20 Dec 2026",
+        "text": "This Legendary Charm has No Guard. One copy showed −32 Posture (63% roll), +8.5% Sunder (62% roll), five Seams stars and a 120 sen sell value. Enter your own rolls; none are applied automatically."
+      },
+      {
+        "label": "Community board · 25 Dec 2026",
+        "text": "Relic: +8% Sunder and −30 Posture. The Mark of the Kensei goes with it. Only one exists per server."
+      }
+    ],
+    "Lantern of the Drowned": [
+      {
+        "label": "Inspected copy · 20 Dec 2026",
+        "text": "This Legendary Charm has Riptide, separate from Zora’s racial ability. The slow amount is unknown. One copy showed +37 Breath, −0.33 Heat affinity and +0.34 Cold affinity, five Seams stars and a 120 sen sell value. These are sample values only."
+      },
+      {
+        "label": "Community board · 25 Dec 2026",
+        "text": "Relic: +40 Breath, +0.3 Cold affinity and −0.3 Heat affinity. Only one exists per server."
+      }
+    ],
+    "Severed Oath": [
+      {
+        "label": "Community board · 25 Dec 2026",
+        "text": "Relic: +30 Blood, +0.4 Toxin affinity and −0.5 Mend. It asks for the Rotflower oath and Resolve 25. Only one exists per server."
+      }
+    ],
+    "Gatewarden Lamellar": [
+      {
+        "label": "Copy prefix · 12 Dec 2026",
+        "text": "A Venomous copy kept Hold the Line and added a one in four chance to poison attackers. It sold for 180 sen instead of 120."
+      }
+    ],
+    "Cross Spear Helmet": [
+      {
+        "label": "Inspected copy · Dec 2026",
+        "text": "No binding of its own. Copies with Venomous and Vampiric prefixes have been traded. Sells for 120 sen."
+      }
+    ],
+    "Santa Hat": [
+      {
+        "label": "Christmas shop · 25 Dec 2026",
+        "text": "Sold by Santa for 750 Sleigh Bells."
+      }
+    ],
+    "Stocking Charm": [
+      {
+        "label": "Christmas shop · 25 Dec 2026",
+        "text": "Sold by Santa for 160 Sleigh Bells."
+      }
+    ],
+    "Santa...": [
+      {
+        "label": "Name and slot · 25 Dec 2026",
+        "text": "The capture shows only the start of the name. The game wears it on the Back slot, which the Builder does not have yet."
+      }
+    ]
+  },
+  "race": {
+    "Wukari": [
+      {
+        "label": "Rename · 22 Dec 2026",
+        "text": "Formerly Enkari. Both names mean the same race, now Legendary at 0.4%."
+      },
+      {
+        "label": "Testing patch · 25 Dec 2026",
+        "text": "Hair Clones and Seventy-Two Transformations now cost 25 Pulse, down from 30."
+      }
+    ],
+    "Enkari": [
+      {
+        "label": "Rename · 22 Dec 2026",
+        "text": "Now called Wukari. Choose Wukari for a new build."
+      }
+    ],
+    "Iwaru": [
+      {
+        "label": "Testing update · 23–24 Dec 2026",
+        "text": "Back-rolling was buffed without a published value. Boulder Roll now also hits enemies caught in the body slam."
+      }
+    ],
+    "Zenari": [
+      {
+        "label": "In-game quest item · 24 Dec 2026",
+        "text": "The Clockwork Heart reads: bring it to Sotetsu inside Foundry Nine."
+      },
+      {
+        "label": "Testing patch · 13 Dec 2026",
+        "text": "Its frames and Overwind were announced without exact damage, speed or resistance values. An earlier patch says a Zenari cannot take the Shura arm."
+      }
+    ],
+    "Mazari": [
+      {
+        "label": "Testing patch · 25 Dec 2026",
+        "text": "Mazari burns now deal 10% more damage, down from 36%. How this splits across the traits below was not announced."
+      }
+    ],
+    "Onari": [
+      {
+        "label": "Community board · 22 Dec 2026",
+        "text": "Moved from Rare to Legendary at 0.4%."
+      }
+    ]
+  },
+  "outfit": {
+    "Kaze Haori": [
+      {
+        "label": "Testing update · 23–24 Dec 2026",
+        "text": "Wind Dancer outfits were updated on 24 Dec without new values or a replacement sheet. The current in-game capture is retained pending confirmation."
+      },
+      {
+        "label": "Outfitter capture · 25 Dec 2026",
+        "text": "The updated look shows the same statistics."
+      }
+    ],
+    "Pale Knight": [
+      {
+        "label": "Outfitter capture · 24 Dec 2026",
+        "text": "The sheet also lists Posture damage +8 without a percent sign, so it is not added to totals. The character in the preview is missing an arm. Rarity is not shown."
+      }
+    ],
+    "Ember Oath": [
+      {
+        "label": "Outfitter capture · 24 Dec 2026",
+        "text": "Rarity and recipe are not shown, because the outfit was already made."
+      }
+    ],
+    "Thunderhead Stole": [
+      {
+        "label": "Outfitter capture · 25 Dec 2026",
+        "text": "The button says Upgrade, so it may need an earlier outfit first. Rarity is not shown."
+      }
+    ],
+    "Reforged Plated Frame": [
+      {
+        "label": "Race outfit · 24–25 Dec 2026",
+        "text": "Made for the Zenari frame. Rarity, recipe and durability are not shown."
+      }
+    ],
+    "Black Reforged Plated Frame": [
+      {
+        "label": "Race outfit · 24–25 Dec 2026",
+        "text": "Made for the Zenari frame. Rarity, recipe and durability are not shown."
+      }
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "terrain": [
+    "890b73b53c7ed3513b90e6ac996fe694.png",
+    "8137156258ea57fb7540953d3402a5bf.png",
+    "1fc0513581afecd9e8912778537ac7be.png",
+    null,
+    null,
+    "54b9fc958fcf29a6e6c8325e95da10c5.png",
+    "8030c3183d652197e1a1b3783e78bd29.png",
+    "b7738bc7713fcca9f9e685a879ad908a.png",
+    null,
+    null,
+    "6aa31d98bb6fe5bddf4e799c933d3b3b.png",
+    "926e655c03f7134b469b72f7c8e484a1.png",
+    "7f334937939ed8301ff1f0f6818fd925.png",
+    "573fbdfcb692b8d7fa4a2a3348cd1a52.png",
+    "6726f07dad9b567b9ccde2dbdaa45f55.png",
+    "181cb6c0a813b92149b77871cd62a7d1.png",
+    "e34d4ec969f2bb6948e5c702fc6e5bba.png",
+    "c36d29f3ca96d0e6bf54aec187242df8.png",
+    "18e3632c8e442d9d24badf1d08c2db88.png",
+    "9902f869e3a336e69e44395950c184ee.png",
+    "89e4fe8da2603a6c05de586b19244da1.png",
+    "1f0b8ebed4241f83f023a55e4c5662eb.png",
+    "b96ed05868659df6d14d9ff1367f390c.png",
+    "4ede47191ad369bbfbcd7e5d44c730c7.png",
+    "948671fdf4d1d9157e7f7d1a9438a5f7.png"
+  ],
+  "outfits": {
+    "Edelweiss": [
+      "c6bcc0b07d7b9771b6f39a614bf484eb.png",
+      "0ca3a867bccf62f09978abd3dd6882ce.png"
+    ],
+    "Evil Swordsman": [
+      "e62ae7ceec4c5a8cad5e7d75c7d9f7d6.png",
+      "7eca05f3005556da908cde417b598c6d.png"
+    ],
+    "Gun Hunter": [
+      "d665f65d78d5ddb884fb6cc36d01864e.png",
+      "e529a3ea5e79dc6aff703ef5bd8e09a7.png"
+    ],
+    "Heart Path": [
+      "c2572de5460e9131d7ded2c7a7e52011.png",
+      "2f9a1da10f184adba46e5ea5c6dba6ef.png"
+    ],
+    "Rust Robe": [
+      "e13801a6f8316ccbf60a9a141be4c082.png",
+      "eb63149dc941a0ee2d673631799df097.png"
+    ],
+    "Butcher Recruit": [
+      "992a251e232019329a115244d0e0ed7d.png",
+      "001f5e71b38c595b671cf7b82c91537e.png"
+    ],
+    "Dull Wanderer": [
+      "0803249ec854d042d489e51367b1fa84.png",
+      "bf3129123c107b1316c9d4f690a1fa59.png"
+    ],
+    "Midnight Lamellar": [
+      "af0c38fbb283138ba48b8329bb16e8a0.png",
+      "652f3622318c66895afa1e7442f5fb27.png"
+    ],
+    "Lost Traveler": [
+      "99fc62aa80f696937a20ed3aa149717b.png",
+      "349f9d245ed817fba9e896cce39394b6.png"
+    ],
+    "Wind Haori": [
+      "065f20e3f86c5ce89b58614bb24741e7.png",
+      "2efa6ced045256c397333569ec9598d7.png"
+    ],
+    "Black Bone": [
+      "16f8ba97a58100c80bf9765fe6340f12.png",
+      "7f80a5d8b49508eeb6d9c2b1373f9be5.png"
+    ],
+    "Wandering Ronin": [
+      "314e2d7f01a4f22b458957f9e5676012.png",
+      "98ffeb1600b5cfe416e99200cf5a9efc.png"
+    ],
+    "Scorched Recruit": [
+      "87bededaa2579b975909ea1a90b63c2e.png",
+      "882a07888debbb806fc5fafdbd904dca.png"
+    ],
+    "Village Kimono": [
+      "6fd7e1e69ab6c30276522fd954ce2e44.png",
+      "9e82cecedc91c82e5884516b616c217b.png"
+    ],
+    "Sand Rags": [
+      "caa6c9bee45552a1d3ad443997151ad1.png",
+      "350b48a301f1a8f6a61060514888d1ef.png"
+    ]
+  },
+  "glyphs": {
+    "Head": "2ead0c3fe9065652f6ce6eec65d30e48.png",
+    "Face": "1de9be03c0d0163f2249c3f3250d6b45.png",
+    "Neck": "bf1dd969c453aa5a882d3368d0041dfe.png",
+    "Outfit": "b1a1a55dd69e3f85fa5d9b3f52ef69cd.png",
+    "Arms": "32a934fe34e0e51547355c0deb57d69d.png",
+    "Shoulders": "77d01eb7e93e84241fb32feb8c8e9717.png",
+    "Pants": "22ec0e0ef9d972c9c7588ea8bc14afdb.png",
+    "Legs": "48038af960233d6df0936b1e3202bb7a.png",
+    "Charm 2": "97af9adcd077ad2a2c8bcdc431a1a3b2.png",
+    "Charm 3": "1d0a59ac2efc70c172967ba30f679beb.png",
+    "grace": "5144b95261d0167af038ff8e69cf779a.png",
+    "malice": "0c18b1a0b12338afda44a39103c52935.png",
+    "Remnants": "429708d6e68291bf73f8ff15cfafb843.png",
+    "Sinew": "45a351bdad6f625784209e5f5cc78190.png",
+    "Breath": "2ea27a3aff29c66bd4c71c5dff311483.png",
+    "Resolve": "04df64ba9c17d8a3fef0c30767b40596.png",
+    "Vitality": "96f7cf9fcc4e9741ff5f128b694ae6a6.png",
+    "Mushin": "6d985635463413ea8bb44a66119445dd.png",
+    "pulse": "72c145957cc03a513f5de954f5d3c5ea.png",
+    "fallResistance": "2e9f35fba66a302aa31251a1069c4208.png",
+    "reduction": "a7c75fb114a156c43ebe3b4391612325.png",
+    "blood": "fa887bc520f6e36ceea8537ebb3a9274.png",
+    "lifesteal": "d2cf19bcd851912f3ffb71f1944b2242.png",
+    "heatResistance": "730da85bf22e25c8952f97628cf7580b.png",
+    "coldResistance": "c97db19152026c563bc3d3e3675d6bf8.png",
+    "stormResistance": "362063381b6ef0c82e3c3320f03bff50.png",
+    "bleedResistance": "65dbbbd1d39329396097629b68deb5a9.png",
+    "toxinResistance": "8871d37ed793d6b86b63c87fe76318d8.png",
+    "injuryResistance": "e4102c60787051a9cebe9a03f958fb71.png",
+    "Mask": "1de9be03c0d0163f2249c3f3250d6b45.png",
+    "Classes": "dfc737decdcd63fa4fa9bc533739e4a8.png",
+    "Crown": "6253ce178c25588388485839ca75a872.png",
+    "Scroll": "32a934fe34e0e51547355c0deb57d69d.png",
+    "Manual": "6540a4f58778f4cdd8325128c1b71104.png",
+    "Temper": "21c469631f28b0a397488223102698c0.png",
+    "Hourglass": "4413f3c28ccd4a48bcba3c52eb0867f6.png",
+    "Pin": "160de9bedcf93ba61ea0d9b7c790791c.png",
+    "Map": "78bcdcf76716f052ad02c43846d7da70.png"
+  },
+  "files": {
+    "velura": "e65894664c066d8bba73dd5e9e67152e.png",
+    "moon": "aa02332bfd7658f017b4c4b75e5b079e.png",
+    "frames-active": "e2976671cc8d0a85e58093226c01094b.png",
+    "frames-inactive": "c06b8b6f1a10b0ec682b3e97cd30d4cf.png",
+    "frames-search-icon": "1743adbd1b9db61343fc01352eeb40b5.png",
+    "frames-piece": "36425caf19d10b04a3508069738e73e7.png",
+    "frames-count": "0e17d2d427f0c34d41e335c98c6e8405.png",
+    "frames-button": "dc21f666f6b03ef3ff4a31161b4138fb.png",
+    "atlas-oruha": "dea29f2e377b7a8a84d0b5c3cbc02848.png",
+    "atlas-brush": "8f73489096459f4150143bc207064ba8.png",
+    "frames-scroll": "745f0d7416f335c5faf3366f851c2f34.png"
+  },
+  "coin": "3a63fd6d4e96c9c6eb71856866f067b9.png",
+  "islands": [
+    "068b8ff5b8ef3c7fd34dfac808e3701d.png",
+    "b3939305eb795ca7f8105191f1b51d49.png",
+    "22c98ada20b1e30690cc0942f0cbefcc.png",
+    "6c9b019faffc75e3d707155a5099a1c9.png"
+  ],
+  "canto": "9f4078239c6d9b4970ada99c1ba6c865.png",
+  "moons": "64ebe052eb7c2714e930399eb0c5ca95.png",
+  "paper": "02d84eeb447b69596f695f46a79e45f2.png",
+  "card": {
+    "common": "6060b2b9f20ec5113155735ba10154ee.png",
+    "rare": "eef7bef2ce91399a8d6989ed5f5b0ade.png"
+  }
+}

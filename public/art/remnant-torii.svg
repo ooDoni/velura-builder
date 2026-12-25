@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 337" preserveAspectRatio="none">
+  <!-- Steel Tempest. The roof rises at each end, the pins stand proud of
+       the posts and the bottom rail extends beyond the two stone feet. -->
+  <path fill="white" d="
+    M 0 0 H 4 Q 49 5.6 118 5.6 Q 187 5.6 232 0 H 236
+    V 6.8 L 230.5 7.4 V 16.7 H 230
+    V 38 H 233 L 235 40 V 47 L 233 49 H 230
+    V 316 H 232.4 V 333 H 235 V 337
+    H 1 V 333 H 3.6 V 316 H 6
+    V 49 H 3 L 1 47 V 40 L 3 38 H 6
+    V 16.7 H 5.5 V 7.4 L 0 6.8 Z"/>
+</svg>

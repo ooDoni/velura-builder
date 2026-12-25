@@ -1,0 +1,228 @@
+/* The inventory button includes an opaque face. Use a hollow trim so the
+   same CSS background reaches the rails in every interaction state. */
+:root {
+  --control-frame: url(/art/trim.svg) 9 / 9px stretch;
+  --item-frame: url(/art/frames-piece.png) 17 / 14px stretch;
+  --row-light: linear-gradient(90deg, #d9b47208, #d9b47223 12%, #e2c08018 82%, #e2c08006);
+  --row-rails: linear-gradient(90deg, transparent, #e5c3844d 20%, #c8ac723d 80%, transparent);
+  --row-highlight:
+    var(--row-rails) top / 100% 1px no-repeat,
+    var(--row-rails) bottom / 100% 1px no-repeat,
+    var(--row-light);
+}
+
+/* Nine-slice frames from the inventory and Remnants captures. Preserve the
+   original corner pixels and stretch only the unmarked lengths of each rail. */
+.panel {
+  border-color: transparent;
+  box-shadow: 0 3px 15px #000a;
+}
+.panel > .corners,
+.modal-inner > .corners {
+  inset: 0;
+  border-image: url(/art/frames-panel.png) 27 / 27px / 5px stretch;
+  filter: none;
+  image-rendering: pixelated;
+}
+.panel > .corners i,
+.modal-inner > .corners i,
+.piece-icon > .corners i {
+  display: none;
+}
+.modal-inner > .corners {
+  border-image-outset: 0;
+}
+.panel.character > .corners {
+  inset: -2px;
+  border-image: url(/art/frames-stats.png) 12 / 12px stretch;
+}
+.piece-icon {
+  border-color: transparent;
+  box-shadow: none;
+}
+.piece-icon > .corners {
+  inset: -4px;
+  border-image: url(/art/frames-piece.png) 17 / 17px stretch;
+  image-rendering: pixelated;
+  filter: none;
+}
+.outfit-options button:hover .piece-icon > .corners {
+  filter: brightness(1.5);
+}
+.name-btn i {
+  height: 14px;
+  max-width: 71px;
+  background: url(/art/frames-name.png) left center no-repeat;
+}
+.rule::before,
+.rule::after,
+.name-btn i::after {
+  display: none;
+}
+.rule {
+  background: linear-gradient(90deg, #a99e8599, #766c543b 82%, transparent);
+}
+.remnant-heading .rule {
+  height: 12px;
+  border-image: url(/art/frames-divider.png) 1 11 1 18 fill / 1px 11px 1px 18px stretch;
+  background: none;
+  image-rendering: pixelated;
+}
+.btn,
+.editor-tabs button,
+.filter-btn,
+.choice,
+.field input,
+.field textarea,
+.link-input,
+.roll-rows input {
+  border-image: var(--control-frame);
+}
+.btn, .editor-tabs button, .filter-btn {
+  box-shadow: 0 1px 3px #0009;
+}
+.identity-row .choice {
+  border-image: none;
+}
+.remnant-title > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  height: 25px;
+  min-width: 45px;
+  background: #1c1916;
+  border-color: transparent;
+  border-image: var(--control-frame);
+}
+.editor-tabs button::before,
+.editor-tabs button::after,
+.btn::before,
+.btn::after,
+.choice::before,
+.choice::after,
+.filter-btn::after,
+.search::before,
+.search::after {
+  display: none;
+}
+.search {
+  background: linear-gradient(#292622, #211e1b);
+  border-color: transparent;
+  border-image: var(--control-frame);
+  box-shadow: inset 0 1px 4px #0005;
+}
+.search input {
+  flex: 1;
+  min-width: 0;
+}
+.search:is(:hover,:focus-within) {
+  background: #302b24;
+  border-color: transparent;
+}
+.search:focus-within {
+  box-shadow: inset 0 0 0 1px var(--gold);
+}
+.search-glyph {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  background: url(/art/frames-search-icon.png) center / contain no-repeat;
+}
+.remnant-bonuses span::before {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 14px;
+  vertical-align: -3px;
+  margin-right: 3px;
+  background: url(/art/frames-inactive.png) center / contain no-repeat;
+  mix-blend-mode: lighten;
+}
+.remnant-bonuses .earned span::before {
+  background-image: url(/art/frames-active.png);
+}
+.choice:focus-within,
+.field input:focus,
+.field textarea:focus {
+  outline: 1px solid var(--gold);
+}
+
+/* Cards without an inventory tooltip place their text and available art on
+   the original 560 × 800 inventory frames with their paper layer. */
+.remnant-fact .remnant-card {
+  position: relative;
+  width: min(236px, 100%);
+  margin-inline: auto;
+  aspect-ratio: 236 / 336;
+  background: url(/art/frames-card-common.webp) center / 100% 100% no-repeat;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  font-family: 'Source Sans 3', sans-serif;
+}
+.remnant-fact .remnant-card:is(.Vivid, .Rare) {
+  background-image: url(/art/frames-card-rare.webp);
+}
+.remnant-card > .corners,
+.remnant-card::after,
+.remnant-card .remnant-paper::after,
+.remnant-card .remnant-emblem::before,
+.remnant-card .remnant-emblem::after {
+  display: none;
+}
+.remnant-fact .remnant-card .remnant-paper,
+.remnant-fact .remnant-card .remnant-category {
+  box-shadow: none;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+.remnant-card > .remnant-name,
+.remnant-card > .remnant-category,
+.remnant-card > .remnant-emblem,
+.remnant-card > .remnant-effect {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  inset-inline: 0;
+}
+.remnant-card > .remnant-name {
+  top: 3.87%;
+  height: 5.95%;
+  font-size: 14px;
+}
+.remnant-card > .remnant-emblem {
+  top: 15.18%;
+  height: 34.52%;
+  margin: 0;
+}
+.remnant-card .remnant-emblem .remnant-paper {
+  display: grid;
+  place-items: center;
+  width: 49.15%;
+  height: 96.55%;
+}
+.remnant-card > .remnant-category {
+  top: 52.98%;
+  height: 5.06%;
+  width: 100%;
+  font-size: 10px;
+  letter-spacing: 0;
+  color: #d7ccae;
+}
+.remnant-card > .remnant-effect {
+  inset-inline: 9%;
+  top: 61%;
+  height: 34.22%;
+  font-size: 12px;
+  line-height: 1.18;
+  text-wrap: balance;
+}
+.remnant-card .remnant-effect small,
+.remnant-card .remnant-effect em {
+  font-size: 10px;
+}

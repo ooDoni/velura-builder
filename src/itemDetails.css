@@ -1,0 +1,99 @@
+.item-description {
+  margin: 8px 0;
+  color: #d2c9b8;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.equipment-stats.item-facts {
+  gap: 5px;
+  margin-block: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.item-facts > div {
+  flex: 1 1 180px;
+  display: grid;
+  grid-template-columns: 17px minmax(0,1fr) auto;
+  align-items: center;
+  gap: 7px;
+  text-align: left;
+  padding: 9px 12px;
+  border-image: var(--control-frame);
+}
+.item-facts svg { color: #ebe2d1 }
+.item-facts small { color: #ddd5c9; font-size: 14px; line-height: 1.15 }
+.item-facts b { font-size: 15px }
+.inventory-sample {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 14px;
+  align-items: center;
+  margin-block: 8px;
+  color: var(--bright);
+  font-size: 14px;
+}
+.inventory-sample span { display: inline-flex; align-items: center; gap: 4px }
+.inventory-sample span:first-child { color: var(--gold); font-weight: 600 }
+.inventory-sample small { color: #c6beb0; font-size: 13px }
+.item-passive, .craft-recipe {
+  margin-block: 12px 4px;
+  padding: 14px 17px;
+  border-image: var(--item-frame);
+  background: #0b0a0c80;
+}
+.item-passive {
+  background: linear-gradient(110deg, #8f743426, #4d433109);
+}
+.item-passive h4, .craft-recipe h4 {
+  margin: 0;
+  color: var(--gold);
+  font: 700 13px/1.35 'Source Sans 3', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+}
+.item-passive strong {
+  display: block;
+  margin-top: 4px;
+  color: var(--bright);
+  font: 600 16px/1.25 var(--serif);
+}
+.item-passive p {
+  margin: 4px 0 0;
+  color: #e1dacd;
+  font-size: 15px;
+  line-height: 1.35;
+  white-space: pre-line;
+}
+.craft-recipe { font-size: 15px; font-variant-numeric: tabular-nums }
+.craft-recipe header, .craft-recipe header span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.craft-recipe header {
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  color: var(--bright);
+  font-weight: 600;
+}
+.craft-recipe ul { margin: 0; padding: 0; list-style: none }
+.craft-recipe li {
+  display: grid;
+  grid-template-columns: 32px 1fr auto;
+  gap: 10px;
+  align-items: center;
+  padding: 6px 0;
+  border-top: 1px solid var(--line-dim);
+  color: #ded9d0;
+}
+.craft-recipe li:last-child { padding-bottom: 0 }
+.craft-recipe li b { color: var(--bright); font-weight: 600; white-space: nowrap }
+.craft-recipe img { display: block; object-fit: contain }
+.material-gem {
+  display: grid;
+  place-items: center;
+  height: 32px;
+  border-image: var(--control-frame);
+  color: #c5e2fb;
+}

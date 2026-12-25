@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <!-- A transparent nine-slice rail. The control paints the entire surface. -->
+  <path fill="none" stroke="#211b0c" stroke-width="3" d="M3 1.5H21L22.5 3V21L21 22.5H3L1.5 21V3Z"/>
+  <path fill="none" stroke="#95896a" d="M3 1.5H21L22.5 3V21L21 22.5H3L1.5 21V3Z"/>
+  <g id="corner">
+    <path fill="#211b0c" d="M3 3H8V5H6V7H5V8H3Z"/>
+    <path fill="#d1be92" d="M4 3H7V4H5V6H4V7H3V5H4Z"/>
+  </g>
+  <use href="#corner" transform="translate(24 0) scale(-1 1)"/>
+  <use href="#corner" transform="rotate(180 12 12)"/>
+  <use href="#corner" transform="translate(0 24) scale(1 -1)"/>
+</svg>

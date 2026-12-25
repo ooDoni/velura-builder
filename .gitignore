@@ -1,0 +1,20 @@
+node_modules/
+dist/
+scratch/
+generated_images/
+library-files/
+shared/
+.codex/
+.agents/
+.aws/
+*.zip
+Velura-Builder.html
+*.log
+/node_modules
+Velura-Icons.html
+
+# Hosting project, local evidence
+.openai/
+Velura-Pesquisa/
+evidence/
+.env*

@@ -1,0 +1,116 @@
+// First names in character creation, in the order shown across each row.
+// Zora and Kokori show identical choices on both tabs.
+const zora = [
+  'Azora', 'Bazz', 'Dorephan', 'Finley', 'Kaelis', 'Kaelor',
+  'Korali', 'Lafora', 'Lurien', 'Maris', 'Mipha', 'Neris',
+  'Neru', 'Oren', 'Ralis', 'Rhea', 'Sidon', 'Sorei',
+  'Sylen', 'Thalor', 'Tula', 'Valis', 'Yona', 'Zephis',
+]
+
+const kokori = [
+  'Bloom', 'Bramble', 'Deku', 'Elva', 'Fado', 'Faelin',
+  'Fenn', 'Fira', 'Kori', 'Leaf', 'Link', 'Lumi',
+  'Mido', 'Mossa', 'Navi', 'Nimo', 'Petal', 'Pip',
+  'Rue', 'Saria', 'Sori', 'Sprout', 'Sylo', 'Tael',
+  'Tatl', 'Tavi', 'Thorn', 'Vinn', 'Willo', 'Wisp',
+]
+
+export const givenNames = {
+  Auren: {
+    Masculine: [
+      'Aki', 'Akihiko', 'Akio', 'Akira', 'Arata', 'Asahi',
+      'Atsushi', 'Chihaya', 'Chikara', 'Daichi', 'Daiki', 'Daisuke',
+      'Eiji', 'Fumio', 'Fuyu', 'Genji', 'Goro', 'Hachiro',
+      'Hajime', 'Haru', 'Haruki', 'Haruto', 'Hayato', 'Hideaki',
+      'Hideo', 'Hikaru', 'Hiroshi', 'Hiroyuki', 'Hisa', 'Hisashi',
+      'Hotaka', 'Hotaru', 'Ibuki', 'Ichiro', 'Isamu', 'Itsuki',
+      'Izumi', 'Jiro', 'Jun', 'Junichi', 'Kaito', 'Kanade',
+      'Kanji', 'Kaoru', 'Katsumi', 'Katsuo', 'Katsuro', 'Kaze',
+      'Kazuki', 'Kazuo', 'Kei', 'Keiji', 'Kenji', 'Kenshin',
+      'Kenta', 'Kichiro', 'Kiyoshi', 'Kohaku', 'Kojiro', 'Kuro',
+      'Kyo', 'Makoto', 'Mamoru', 'Masami', 'Masaru', 'Masashi',
+      'Masato', 'Michi', 'Michio', 'Michiru', 'Minato', 'Minoru',
+      'Mitsuru', 'Mizuki', 'Nagisa', 'Nao', 'Naoki', 'Natsu',
+      'Noboru', 'Nobuo', 'Norio', 'Nozomi', 'Osamu', 'Raiden',
+      'Rei', 'Ren', 'Renjiro', 'Riku', 'Rin', 'Rokuro',
+      'Ryohei', 'Ryota', 'Ryuu', 'Saburo', 'Sadamu', 'Sadao',
+      'Satoru', 'Satoshi', 'Seiji', 'Shichiro', 'Shigeru', 'Shinji',
+      'Shinobu', 'Shion', 'Shiro', 'Shou', 'Shouta', 'Sousuke',
+      'Subaru', 'Susumu', 'Tadao', 'Tadashi', 'Taichi', 'Taiga',
+      'Takahiro', 'Takashi', 'Takeo', 'Takeshi', 'Takuma', 'Tamotsu',
+      'Tatsuo', 'Tatsuya', 'Teruo', 'Tetsuo', 'Tomio', 'Tomo',
+      'Torao', 'Toshiaki', 'Toshio', 'Toshiro', 'Tsubasa', 'Tsukasa',
+      'Tsuneo', 'Yasuo', 'Yayoi', 'Yoichi', 'Yori', 'Yoshiro',
+      'Yukio', 'Yuu', 'Yuudai', 'Yuuki', 'Yuuto', 'Yuzuru',
+      'Zenjiro',
+    ],
+    Feminine: [
+      'Aiko', 'Aimi', 'Akane', 'Akemi', 'Aki', 'Akira',
+      'Amaya', 'Aoi', 'Asahi', 'Asuka', 'Atsuko', 'Ayaka',
+      'Ayame', 'Ayano', 'Chiasa', 'Chie', 'Chihaya', 'Chihiro',
+      'Chiyo', 'Chizuru', 'Eiko', 'Emiko', 'Etsuko', 'Fumiko',
+      'Fuyu', 'Hanako', 'Haru', 'Harue', 'Harumi', 'Hikari',
+      'Hikaru', 'Hinata', 'Hiroko', 'Hisa', 'Hisako', 'Hitomi',
+      'Honoka', 'Hotaru', 'Ibuki', 'Ichika', 'Izumi', 'Jun',
+      'Junko', 'Kaede', 'Kaguya', 'Kanade', 'Kanna', 'Kaori',
+      'Kaoru', 'Kasumi', 'Kaze', 'Kazue', 'Kei', 'Keiko',
+      'Kiku', 'Kimiko', 'Kiyomi', 'Kohana', 'Kotone', 'Kumiko',
+      'Kyo', 'Kyoko', 'Machiko', 'Madoka', 'Mai', 'Makoto',
+      'Mariko', 'Masako', 'Masami', 'Mayumi', 'Megumi', 'Michi',
+      'Michiko', 'Michiru', 'Midori', 'Miho', 'Mika', 'Miki',
+      'Minako', 'Minato', 'Misaki', 'Mitsuko', 'Miyako', 'Mizuki',
+      'Moe', 'Momoka', 'Nagisa', 'Nanami', 'Nao', 'Naoko',
+      'Natsu', 'Natsuki', 'Natsumi', 'Noriko', 'Nozomi', 'Rei',
+      'Reiko', 'Rika', 'Riko', 'Riku', 'Rin', 'Rina',
+      'Ruri', 'Sachiko', 'Sadako', 'Sae', 'Saki', 'Sakura',
+      'Sayuri', 'Setsuko', 'Shinobu', 'Shion', 'Shizuka', 'Subaru',
+      'Sumire', 'Suzume', 'Takako', 'Tamiko', 'Tomo', 'Tomoe',
+      'Tomoko', 'Tsubaki', 'Tsubasa', 'Tsukasa', 'Umeko', 'Wakana',
+      'Yasuko', 'Yayoi', 'Yoko', 'Yoshiko', 'Yui', 'Yuki',
+      'Yumi', 'Yuriko', 'Yuu', 'Yuuki', 'Yuzuki',
+    ],
+  },
+  Zora: { Masculine: zora, Feminine: zora },
+  Kokori: { Masculine: kokori, Feminine: kokori },
+  'Shízhī-hǔ': {
+    // Only the selected name is visible for a masculine character.
+    observed: ['Rui'],
+    Feminine: [
+      'Ai', 'Fei', 'Hua', 'Hui', 'Jing', 'Lan',
+      'Lian', 'Ling', 'Lu', 'Mei', 'Ning', 'Qing',
+      'Qiu', 'Rong', 'Ruo', 'Shu', 'Su', 'Wen',
+      'Xin', 'Xiu', 'Xue', 'Yan', 'Yue', 'Yun',
+      'Zhu',
+    ],
+  },
+  Enkari: {
+    Masculine: [
+      'Altan', 'Arslan', 'Batu', 'Bayan', 'Bodo', 'Chagan',
+      'Dalai', 'Ganbaatar', 'Hou', 'Jochi', 'Khasar', 'Kong',
+      'Mergen', 'Nergui', 'Orkhon', 'Qiang', 'Ruyi', 'Shan',
+      'Sorig', 'Sukh', 'Temur', 'Tengis', 'Tolui', 'Wuzan',
+      'Yuan',
+    ],
+    Feminine: [
+      'Altani', 'Anu', 'Borte', 'Delger', 'Enkhee', 'Gerel',
+      'Huo', 'Khulan', 'Lian', 'Mei', 'Naran', 'Narantsetseg',
+      'Odval', 'Oyun', 'Qiao', 'Saran', 'Sarnai', 'Shu',
+      'Solongo', 'Tsetseg', 'Tuya', 'Ulaana', 'Xia', 'Yun',
+      'Zaya',
+    ],
+  },
+  Verdan: {
+    Masculine: [
+      'Aki', 'Haku', 'Itsu', 'Kiri', 'Koda', 'Kono',
+      'Mino', 'Mugi', 'Nagi', 'Nemu', 'Noki', 'Roku',
+      'Runo', 'Shino', 'Sumi', 'Tavi', 'Towa', 'Yori',
+      'Yuzu',
+    ],
+    Feminine: [
+      'Ayame', 'Fuyu', 'Hana', 'Hina', 'Hotaru', 'Kaede',
+      'Kiko', 'Koharu', 'Komi', 'Kusa', 'Midori', 'Momo',
+      'Nara', 'Natsu', 'Ruri', 'Saya', 'Shizuku', 'Suzu',
+      'Tsuyu', 'Yuna',
+    ],
+  },
+}

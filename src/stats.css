@@ -1,0 +1,335 @@
+.stat-hint {
+  min-height: 24px;
+  padding: 2px 5px;
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+  /* Only the currently described stat should be highlighted, even on
+     touchscreens that keep :hover on the last control touched. */
+  transition: none;
+  -webkit-tap-highlight-color: transparent;
+}
+button.stat-hint[aria-describedby] {
+  color: #fff8e7;
+  background: var(--row-highlight);
+}
+.stat-hint:focus-visible {
+  outline: 1px solid var(--gold);
+  outline-offset: -1px;
+}
+.character .bonus-grid {
+  gap: 0 14px;
+}
+.bonus-grid .stat-hint {
+  width: 100%;
+  min-height: 29px;
+  padding-inline: 8px;
+}
+.bonus-grid .stat-hint b {
+  flex-shrink: 0;
+  max-width: 45%;
+  white-space: normal;
+  text-align: right;
+}
+@media (max-width: 615px) {
+  .character .bonus-grid { column-gap: 6px }
+  .bonus-grid .stat-hint {
+    padding-inline: 4px;
+  }
+  .att-top.stat-hint {
+    padding-inline: 2px;
+  }
+}
+.stat-strip {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 12px;
+}
+.stat-strip section {
+  min-width: 0;
+}
+.stat-cells {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 3px 2px;
+  margin-top: 3px;
+}
+.stat-cells .stat-hint,
+.piece-totals .stat-hint {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.stat-cells .stat-hint {
+  padding-inline: 4px;
+  flex-wrap: wrap;
+  align-content: center;
+  gap: 1px 3px;
+  color: #d3cbbd;
+}
+.stat-cells b {
+  font-size: 13px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.stat-note {
+  display: block;
+  color: #b6ac9a;
+  margin-top: 6px;
+  font-size: 12px;
+}
+/* One continuous frame for stats in the sheet, dialogs, equipment and
+   summary. Both the divider and its background stay inside the rails. */
+.stat-tooltip {
+  position: fixed;
+  z-index: 1200;
+  pointer-events: none;
+  width: min(298px, calc(100% - 16px));
+  max-height: var(--tip-height, calc(100dvh - 16px));
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #847a60 transparent;
+  overflow-wrap: anywhere;
+  background: linear-gradient(155deg, #191615, #0d0c0c 70%);
+  color: #dccdb0;
+  border: 1px solid transparent;
+  border-image: var(--control-frame);
+  padding: 4px 13px;
+  font: 14px/1.35 var(--serif);
+  text-align: left;
+  text-shadow: none;
+  box-shadow: 0 4px 12px #0009;
+}
+.stat-tooltip[data-constrained] {
+  pointer-events: auto;
+}
+.stat-tooltip-head {
+  display: grid;
+  gap: 3px;
+  padding-block: 7px 8px;
+  border-bottom: 1px solid #504534;
+}
+.stat-tooltip-head strong {
+  font-size: 16px;
+  line-height: 1.2;
+  color: #e4daca;
+}
+.stat-tooltip-head small,
+.stat-tooltip-body em {
+  font-size: 13px;
+  color: #c0af94;
+}
+.stat-tooltip-body {
+  /* Reserve three lines so switching between short effects is stable. */
+  min-height: calc(4.05em + 18px);
+  padding-block: 9px;
+}
+.stat-tooltip-body em {
+  display: block;
+  margin-top: 5px;
+}
+@media (max-height: 440px) {
+  .stat-tooltip-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    padding-block: 5px;
+  }
+  .stat-tooltip-body {
+    min-height: 0;
+    padding-block: 6px;
+  }
+}
+.credits-sheet {
+  width: min(100%, 546px);
+  margin: clamp(22px, 7vh, 80px) auto;
+  text-align: center;
+  padding: clamp(28px, 5vw, 46px) 24px;
+  background: radial-gradient(ellipse at top, #29211c99, transparent 62%), #100f10f7;
+}
+.credits-sheet > img {
+  object-fit: contain;
+  filter: drop-shadow(0 0 12px #c7a7623d);
+}
+.credits-sheet h1 {
+  font: 600 32px/1.3 var(--serif);
+  color: var(--text);
+  margin-top: 4px;
+}
+.credit-divider {
+  width: min(75%, 290px);
+  height: 12px;
+  margin: 17px auto 26px;
+  border-image: url(/art/frames-divider.png) 1 11 1 18 fill / 1px 11px 1px 18px stretch;
+}
+.credits-sheet h2 {
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.credits-sheet .creator {
+  margin: 5px auto 29px;
+  font: 600 26px/1.3 var(--serif);
+  color: var(--text);
+}
+.credits-sheet ul {
+  list-style: none;
+  padding: 0;
+  margin: 12px auto 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px 21px;
+  font: 18px/1.3 var(--serif);
+  color: #ebe3d4;
+}
+@media (max-width: 760px) {
+  .site-header nav button,
+  .site-header nav a {
+    padding-inline: 5px;
+    white-space: nowrap;
+  }
+}
+@media (max-width: 550px) {
+  .stat-strip {
+    grid-template-columns: 1fr;
+  }
+  .credits-sheet ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 255px;
+  }
+}
+@media (max-width: 400px) {
+  .site-header nav button,
+  .site-header nav a {
+    padding-inline: 2px;
+    font-size: 13px;
+  }
+  .site-header nav a svg {
+    display: none;
+  }
+}
+@media (pointer: coarse), (max-width: 615px) {
+  .stat-cells .stat-hint,
+  .bonus-grid .stat-hint,
+  .piece-totals .stat-hint,
+  .summary-sheet th .stat-hint {
+    min-height: 36px;
+  }
+  .att-top.stat-hint {
+    height: calc(100% - 2px);
+    min-height: 0;
+  }
+  .stat-cells b {
+    font-size: 14px;
+  }
+}
+.stat-tooltip-head strong svg, .remnant-stats svg { vertical-align: -0.17em }
+.stat-tooltip-head strong svg { margin-right: 5px }
+
+/* Keep the ticks and fill between the two thumb centers, including at 0 and 75. */
+.att-section > .section-title { margin-bottom: 7px }
+.attribute { min-height: 42px; gap: 16px }
+@media (min-width: 616px) {
+  .stepper { width: 157px; gap: 8px }
+}
+.attribute-scale {
+  --diameter: 12px;
+  --radius: calc(var(--diameter) / 2);
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  container-type: inline-size;
+}
+.attribute-rail {
+  position: absolute;
+  inset: calc(50% - 1px) var(--radius) auto;
+  height: 2px;
+  background: #524f49;
+  box-shadow: 0 1px 3px #0009;
+  pointer-events: none;
+}
+.attribute-rail::before {
+  content: '';
+  display: block;
+  width: var(--fill);
+  height: 100%;
+  background: linear-gradient(to right, #bc985e, #f9e7ba);
+}
+.attribute-rail > span {
+  position: absolute;
+  top: 50%;
+  width: 1px;
+  height: 4px;
+  background: #b9ac8ba6;
+  transform: translate(-50%, -50%);
+}
+.attribute-rail > span:nth-child(5n) {
+  height: 6px;
+  background: #ceb88d;
+}
+.slider {
+  appearance: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  touch-action: pan-y;
+  cursor: pointer;
+  --orb: radial-gradient(circle at 36% 28%, #fff7d7, #d3b67e 50%, #6e512b);
+  --edge: 0 0 0 1px #332415, 0 1px 4px #000b;
+}
+.slider::-webkit-slider-runnable-track { background: transparent; height: var(--diameter) }
+.slider::-moz-range-track { background: transparent; height: var(--diameter) }
+.slider::-moz-range-progress { background: transparent }
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  width: var(--diameter);
+  height: var(--diameter);
+  border: 1px solid #edd099;
+  border-radius: 50%;
+  box-shadow: var(--edge);
+  background: var(--orb);
+}
+.slider::-moz-range-thumb {
+  box-sizing: border-box;
+  width: var(--diameter);
+  height: var(--diameter);
+  border: 1px solid #edd099;
+  border-radius: 50%;
+  box-shadow: var(--edge);
+  background: var(--orb);
+}
+.slider:is(:hover, :focus-visible, :active) {
+  --edge: 0 0 0 1px #39250a, 0 0 7px #f3d7919c;
+}
+.slider:focus-visible { outline: 1px solid var(--gold); outline-offset: -2px }
+.stepper .icon-btn, .stepper input, .codex .icon-btn {
+  border: 1px solid transparent;
+  border-image: var(--control-frame);
+  border-image-width: 7px;
+  box-shadow: 0 1px 3px #0007;
+}
+.stepper .icon-btn:disabled, .codex .icon-btn:disabled { opacity: .55; border-color: transparent }
+.stepper .icon-btn:is(:hover,:active):not(:disabled) { border-color: transparent }
+.codex .icon-btn { width: 25px; height: 24px; background: #201c16; color: var(--bright) }
+@media (pointer:coarse), (max-width:615px) {
+  .attribute-scale { --diameter: 16px }
+  .attribute { min-height: 48px }
+  .codex .icon-btn { width: 30px; height: 30px }
+}
+@media (max-width: 615px) {
+  .attribute { gap: clamp(7px, 2.2vw, 12px) }
+  .stepper { gap: 6px }
+}
+@container (max-width: 90px) {
+  .attribute-rail > span:not(:nth-child(5n)) { display: none }
+}

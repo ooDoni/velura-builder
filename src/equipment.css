@@ -1,0 +1,360 @@
+.worn-gear {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+  width: min(100%, 342px);
+  margin: 0 0 8px 1px;
+}
+.worn-gear b {
+  grid-column: 1 / -1;
+  color: #c6bfb4;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+.worn-gear b:nth-of-type(2) {
+  grid-column: 1 / -1;
+}
+.worn-gear b + .piece-button {
+  grid-column: 1;
+}
+.gear-panel:has(.equipment-sheet) {
+  width: min(100%, 556px);
+  margin-inline: auto;
+  height: auto;
+}
+.equipment-sheet {
+  padding: 15px 18px 18px;
+  container-type: inline-size;
+}
+.equipment-sheet > .section-title { margin: 16px 0 6px }
+.equipment-sheet > .section-title:first-child { margin-top: 0 }
+.equipment-sheet > .section-title small { color: var(--muted) }
+.loadout-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(5px, 1.8cqw, 9px);
+  max-width: 452px;
+  margin: 12px auto 16px;
+}
+.worn-gear, .loadout-grid { align-items: start }
+button.piece-icon {
+  isolation: isolate;
+  aspect-ratio: 1;
+  min-height: 0;
+  height: auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  padding: 7px 5px;
+  color: #cfc7b7;
+  background: linear-gradient(135deg, #252423da, #141315e6), url(/art/card-weave.svg);
+  line-height: 1.1;
+  text-align: center;
+}
+button.piece-icon > .corners {
+  inset: -2px;
+  filter: saturate(.58) brightness(.92);
+}
+button.piece-icon[data-equipped] {
+  color: var(--tone, var(--bright));
+  background: color-mix(in srgb, var(--tone, #968c79) 19%, #110f11);
+}
+button.piece-icon:is(:hover, :focus-visible, [aria-pressed=true]) > .corners {
+  filter: brightness(1.6);
+}
+button.piece-icon[aria-pressed=true] {
+  box-shadow: inset 0 0 0 2px var(--tone, var(--gold)), 0 0 10px #e7c48238;
+}
+button.piece-button { padding: 7px 5px 22px }
+.piece-button .slot-label { position: absolute; inset: auto 4px 6%; font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.piece-button[data-equipped] .slot-label { color: #fff9eb }
+button.piece-icon[data-text] { container-type: inline-size; padding: 8px 6px; background: color-mix(in srgb, var(--tone, #968c79) 32%, #110f11) }
+.gear-name { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; width: 100%; min-width: 0; text-align: center }
+.gear-name > strong { font: 600 16px/1.2 var(--serif); color: #fff9eb; overflow-wrap: anywhere }
+.gear-name > small { font: 400 11px/1.2 var(--sans, sans-serif); color: #ded7ca; letter-spacing: .025em }
+.gear-name-slot { text-transform: uppercase }
+.gear-name-rarity { color: var(--tone, #ded7ca) !important }
+.piece-button .gear-name > strong { font-size: 14px }
+@container (max-width: 85px) {
+  .gear-name > small { display: none }
+  .gear-name > strong, .piece-button .gear-name > strong { font-size: 12px; overflow-wrap: break-word }
+}
+button.piece-button > :is(svg,img) {
+  max-width: 82%;
+  height: auto;
+}
+button.piece-detail { padding: 4px 4px clamp(17px, 4.9cqw, 24px) }
+.piece-detail .slot-label {
+  position: absolute;
+  inset: auto 4px 6%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: clamp(11px, 2.95cqw, 14px);
+  font-weight: 600;
+}
+.piece-detail:not([data-equipped]) .slot-label {
+  text-transform: uppercase;
+  font-size: clamp(10px, 2.6cqw, 12px);
+  letter-spacing: .035em;
+}
+.piece-detail[data-equipped] .slot-label { color: #fff9eb }
+button.piece-detail > :is(svg,img) {
+  max-width: 80%;
+  height: auto;
+  min-height: 0;
+}
+.piece-detail img.outfit-portrait { width: min(74px, 14cqw) }
+@container (max-width: 360px) {
+  .piece-detail:not([data-equipped]) .slot-label { text-transform: none; letter-spacing: 0 }
+}
+.accessory-effect { margin-top: 10px; line-height: 1.4 }
+.accessory-effect small { color: var(--muted); font-size: 13px }
+.accessory-effect p { margin: 4px 0 10px }
+.accessory-effect b { color: var(--gold) }
+.equip-prompt {
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+.selected-piece {
+  margin: 0 auto;
+  padding: 13px 17px;
+  border-image: var(--item-frame);
+  background: linear-gradient(120deg, color-mix(in srgb, var(--tone, var(--gold)) 9%, #111), #151412);
+  overflow-wrap: anywhere;
+}
+.selected-piece header, .piece-actions {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.selected-piece header {
+  flex-direction: row;
+  padding-bottom: 9px;
+  margin-bottom: 7px;
+  border-bottom: 1px solid var(--line);
+}
+.selected-piece header > div:first-child { flex: 1 1 135px; min-width: 0 }
+.selected-piece small {
+  font-weight: 600;
+  font-size: 12px;
+  color: var(--tone, var(--gold));
+  letter-spacing: .085em;
+  text-transform: uppercase;
+}
+.selected-piece h3 { font: 600 19px/1.2 var(--serif); color: var(--text) }
+.piece-actions .btn { min-height: 34px; font-size: 14px; padding: 5px 11px }
+.selected-piece p { margin: 6px 0 2px; color: #c6c1b8; white-space: pre-line }
+.selected-piece p b { color: var(--gold); margin-right: 5px }
+.piece-attributes { margin: 0; font-variant-numeric: tabular-nums }
+.piece-attributes div { display: flex; justify-content: space-between; align-items: center; gap: 12px }
+.piece-attributes dt { min-width: 0 }
+.piece-attributes .stat-hint { padding-left: 0 }
+.piece-attributes dd { color: var(--bright); margin: 0; font-weight: 600; text-align: right }
+.roll-rarities button {
+  position: relative;
+  min-width: 0;
+  background: linear-gradient(120deg, #202020aa, #121212);
+  border: 1px solid color-mix(in srgb, var(--tone, var(--gold)) 44%, #171412);
+  color: var(--tone, var(--bright));
+}
+.roll-rarities button:is(:hover,:focus-visible,[aria-pressed="true"]) {
+  border-color: var(--tone,var(--gold));
+  color: var(--bright);
+}
+.piece-icon {
+  display: grid;
+  place-items: center;
+  position: relative;
+  aspect-ratio: 1;
+  width: 100%;
+  color: #777675;
+  border: 1px solid #66615a;
+  background: linear-gradient(115deg, #232323, #19191b);
+  box-shadow:
+    0 0 0 1px #030304,
+    inset 0 0 0 1px #100f11;
+}
+.piece-icon svg {
+  max-width: 59%;
+  height: auto;
+}
+.piece-icon .corners {
+  inset: -2px;
+  filter: grayscale(1) brightness(0.79);
+}
+.piece-icon .corners i {
+  width: 16px;
+  height: 16px;
+}
+.piece-icon.filled {
+  background: linear-gradient(135deg, #2e3533, #1d2521);
+  color: #cbc4af;
+}
+.piece-icon.Rare {
+  background: linear-gradient(135deg, #283240, #1c2330);
+  color: #b9c8d9;
+}
+.piece-icon.Legendary {
+  color: #e4c28d;
+  background: linear-gradient(135deg, #514132, #2e201a);
+}
+.outfit-options button:hover .piece-icon {
+  border-color: var(--gold);
+  color: var(--bright);
+}
+.piece-totals {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 24px;
+  margin: 0;
+}
+.piece-totals div,
+.piece-totals dt {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.piece-totals div {
+  justify-content: space-between;
+  color: #c7c1b8;
+}
+.piece-totals dd {
+  font-weight: 600;
+  color: var(--text);
+  margin: 0;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.modal:has(.piece-picker) { max-width: min(535px, 95vw) }
+.piece-picker { container-type: inline-size }
+.roll-editor .choice { width: 100%; height: 38px; margin-top: 7px }
+.roll-rarities {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 6px;
+  margin-top: 8px;
+}
+.roll-rarities [data-tone="Mythic"],
+.piece-button[data-tone="Mythic"],
+.selected-piece[data-tone="Mythic"],
+.piece-detail[data-tone="Mythic"] { --tone: #d2a6ff }
+.roll-rarities button {
+  font-size: 14px;
+  min-height: 37px;
+  border-left-width: 1px;
+  border-bottom: 3px solid var(--tone);
+}
+.roll-rarities button[aria-pressed="true"] {
+  color: #110f0d;
+  background: var(--tone);
+  font-weight: 700;
+  box-shadow: 0 0 10px color-mix(in srgb,var(--tone) 24%,transparent);
+}
+.modal .roll-editor .section-title { margin: 19px 0 5px }
+.roll-help { font-size: 14px; color: var(--muted); margin: 0 0 6px }
+.roll-rows > div, .roll-rows .roll-field {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.roll-rows > div { padding: 8px 0; border-bottom: 1px solid var(--line-dim) }
+.roll-field { flex: 1; min-width: 0; color: var(--bright) }
+.roll-field small {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.roll-field b { flex: 0 0 14px; font-weight: 400; color: var(--muted) }
+.roll-rows input {
+  margin-left: auto;
+  padding-inline: 6px;
+  width: 83px;
+  flex-shrink: 0;
+  height: 38px;
+  text-align: right;
+  font: 600 16px var(--serif);
+  font-variant-numeric: tabular-nums;
+  background: #302e2b88;
+  color: var(--bright);
+  border: 1px solid var(--line);
+}
+.roll-rows .icon-btn { height: 38px; width: 32px; color: var(--muted) }
+.roll-notes {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+  gap: 10px;
+  margin-top: 15px;
+}
+.roll-notes .field { min-width: 0 }
+.roll-editor .passive-note { margin: 12px 0 4px }
+.roll-editor .passive-note textarea { min-height: 55px }
+.roll-editor .remove-piece { margin-right: auto; color: #e8a795 }
+@container (max-width: 420px) {
+  .roll-rarities { grid-template-columns: repeat(3, minmax(0,1fr)) }
+  .roll-rows input { width: 66px }
+  .roll-rows .icon-btn { width: 28px }
+  .roll-editor .modal-actions { gap: 6px; flex-wrap: wrap }
+  .roll-editor .btn { padding-inline: 10px }
+}
+@container (max-width: 480px) {
+  .piece-totals { gap: 5px 16px; font-size: 14px }
+}
+@container (max-width: 410px) {
+  .piece-totals { grid-template-columns: 1fr }
+}
+@media (max-width: 615px) {
+  .equipment-sheet { padding: 13px }
+}
+.modal:has(.outfit-picker) { max-width:min(515px,95vw) }
+.modal:has(.outfit-picker) .modal-inner { padding:20px }
+.outfit-picker .search { margin:0 5px 14px }
+.outfit-options { display:grid; gap:7px; overflow:auto; max-height:clamp(106px, 90dvh - 210px, 740px); overscroll-behavior:contain; padding:2px 5px 2px 1px }
+.outfit-options button { display:flex; align-items:center; min-height:68px; padding:12px 15px; gap:13px; text-align:left; background:#201e1d; border:1px solid transparent; border-image:var(--item-frame) }
+.outfit-options button:is(:hover,[aria-pressed=true]) { border-color:var(--gold); background:#2b261e }
+.outfit-options .piece-icon { flex:none; width:42px }
+.outfit-options button>span:nth-child(2) { flex:1; color:var(--bright); font-family:var(--serif); font-size:14px }
+.outfit-options small { display:block; color:#c9beae; font:400 13px/1.3 var(--sans, sans-serif); margin-top:4px }
+.outfit-rarity { font-size:11px; color:#a0c3f1; padding:1px 5px; border:1px solid #a0c3f166; text-transform:uppercase }
+.outfit-rarity.Legendary { color:var(--gold); border-color:#c8a55d80 }
+.outfit-options button > svg { color:var(--gold); flex:none }
+.outfit-picker .modal-actions { margin-top:13px; border-top:1px solid var(--line-dim); padding-top:12px }
+@media(max-width:430px) {
+  .outfit-options button { gap:9px; padding:11px 12px }
+  .outfit-options .piece-icon { width:33px }
+  .outfit-rarity { font-size:10px; padding:2px }
+  .outfit-options button > span:nth-child(2) { min-width: 0; overflow-wrap: anywhere }
+}
+.outfit-rarity.Uncommon {color:#bfcea9;border-color:#98b48b77}
+.outfit-rarity.Rags {color:#c5bdb1;border-color:#c5bdb177}
+.weapon-glyph,.wiki-entry h3 .weapon-glyph {vertical-align:middle;color:var(--gold);flex-shrink:0; filter:drop-shadow(1px 2px 1px #0009)}
+.wiki-entry h3 :is(svg,img) {vertical-align:middle;margin-right:6px}
+/* Match the 3px bevel of the 198px Kuroe crops on the two sleeves and hem.
+   Leave the inner seams and the original texture data untouched. */
+.outfit-portrait {
+  --cut: calc(100% * 3 / 198);
+  clip-path: polygon(
+    var(--cut) 0, calc(100% - var(--cut)) 0, 100% var(--cut),
+    100% calc(50% - var(--cut)), calc(100% - var(--cut)) 50%,
+    75% 50%, 75% calc(100% - var(--cut)), calc(75% - var(--cut)) 100%,
+    calc(25% + var(--cut)) 100%, 25% calc(100% - var(--cut)), 25% 50%,
+    var(--cut) 50%, 0 calc(50% - var(--cut)), 0 var(--cut)
+  );
+}
+.outfit-options .outfit-bonuses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 12px;
+}
+.outfit-bonuses span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.outfit-bonuses svg { flex: none }

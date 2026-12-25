@@ -1,0 +1,308 @@
+svg[data-gem] {
+  flex-shrink: 0;
+  vertical-align: middle;
+  filter: drop-shadow(1px 2px 1px #0009);
+}
+.weapon-pickers .gem-choice {
+  padding: 0 28px 0 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.gem-choice span,
+.binding-title,
+.binding-edit,
+.gem-tier,
+.gem-list :is(button, a) {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.gem-choice span {
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.gem-choice span svg,
+.binding-title svg,
+.gem-list svg {
+  flex-shrink: 0;
+}
+.modal.wide:has(.binding-picker) {
+  max-width: min(920px, 94vw);
+}
+.gem-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
+  gap: 15px 18px;
+  container-type: inline-size;
+}
+.gem-groups section {
+  min-width: 0;
+  grid-column: 1 / -1;
+}
+.gem-tier {
+  color: var(--gold);
+  font-size: 14px;
+  letter-spacing: 0.065em;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.gem-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.gem-list :is(button, a) {
+  position: relative;
+  min-width: 0;
+  padding: 8px 14px;
+  gap: 12px;
+  text-align: left;
+  font-size: 17px;
+  line-height: 1.16;
+  background: linear-gradient(110deg, #272421, #171617);
+  border: 1px solid transparent;
+  border-image: var(--control-frame);
+  color: #dcd5c8;
+}
+.gem-list :is(button, a):has(.gem-effect) {
+  padding-block: 11px;
+}
+.gem-list :is(button, a)[aria-pressed='true'] {
+  color: var(--bright);
+  background: linear-gradient(110deg, #44371c, #292316);
+}
+.gem-list :is(button, a):is(:hover, :focus-visible) {
+  background: var(--row-highlight), #262119;
+  outline-offset: -3px;
+}
+.gem-list :is(button, a) > svg:last-child {
+  position: absolute;
+  right: 9px;
+  top: 9px;
+  color: var(--bright);
+}
+.gem-copy {
+  display: block;
+  min-width: 0;
+}
+.gem-copy b {
+  font-weight: 700;
+}
+.gem-copy small {
+  display: block;
+  margin-top: 3px;
+  color: #e2ddd3;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.35;
+  text-wrap: pretty;
+}
+.gem-effect strong {
+  color: var(--bright);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.gem-copy .gem-note {
+  color: #a5d9ce;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.gem-list:not([data-effects]) :is(button, a):has(small) {
+  grid-column: 1 / -1;
+}
+.gem-list:not([data-effects]):has(.gem-effect):has(> :nth-child(4)) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.gem-list:not([data-effects]) .gem-effect {
+  max-width: 78ch;
+}
+@container (min-width: 670px) {
+  .gem-groups section[data-compact]:has(+ [data-compact]),
+  .gem-groups section[data-compact] + [data-compact] {
+    grid-column: span 1;
+  }
+}
+@container (width < 670px) {
+  .gem-list[data-effects] { grid-template-columns: 1fr }
+  .gem-list :is(button, a) { gap: 10px; padding-inline: 11px; font-size: 16px }
+  .gem-list :is(button, a) > svg[data-gem] { width: 34px; height: 34px }
+}
+@container (width < 485px) {
+  .gem-list:not([data-effects]):has(.gem-effect) :is(button, a):not(:has(small)) {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 15px;
+    padding-inline: 2px;
+  }
+  .gem-list { gap: 6px }
+  .gem-list :is(button, a):not(:has(small)) { padding-inline: 8px; gap: 7px }
+  .gem-list :is(button, a):not(:has(small)) > svg[data-gem] { width: 29px; height: 29px }
+  .gem-list :is(button, a) > svg:last-child { right: 6px; top: 5px; width: 12px }
+  .gem-list :is(button, a):has(small) { align-items: start }
+}
+@container (width < 300px) {
+  .gem-list { grid-template-columns: 1fr }
+  .gem-list:not([data-effects]):has(.gem-effect) :is(button, a):not(:has(small)) { font-size: 14px }
+}
+@media (min-height: 520px) {
+  .modal:has(.binding-picker) .modal-inner {
+    display: flex;
+    flex-direction: column;
+    max-height: 89dvh;
+  }
+  .modal:has(.binding-picker) .section-title { flex: none }
+  .binding-picker {
+    min-height: 0;
+    display: grid;
+    grid-template-rows: minmax(100px, 1fr) auto auto;
+  }
+  .binding-picker .gem-groups {
+    overflow-y: auto;
+    padding: 2px 4px 2px 2px;
+    scrollbar-width: thin;
+    scrollbar-color: #af9872 #151316;
+  }
+  .binding-picker .binding-review { max-height: 34dvh; overflow-y: auto }
+}
+.binding-picker .binding-review,
+.catalog .binding {
+  margin: 15px 0 0;
+  background: #0b0b0c80;
+  padding: 10px 12px;
+  border: 1px solid var(--line-dim);
+}
+.binding-picker .modal-actions {
+  margin-top: 14px;
+  gap: 10px;
+}
+.binding-picker .modal-actions .binding-edit {
+  margin-right: auto;
+}
+.binding-picker .field {
+  margin: 6px 0 0;
+}
+.binding-picker .field textarea {
+  min-height: 64px;
+}
+.binding-edit {
+  font-size: 14px;
+  color: var(--gold);
+  padding: 5px 0 0;
+}
+.binding-edit:hover {
+  color: var(--bright);
+}
+.binding {
+  font-size: 15px;
+  line-height: 1.36;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.binding-title {
+  color: var(--bright);
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.binding-title span {
+  font-size: 14px;
+  color: var(--gold);
+  margin-left: 5px;
+}
+.binding-effect,
+.binding-note,
+.binding-unverified {
+  margin-top: 3px;
+}
+.binding-effect,
+.binding-note {
+  color: #dfd9cd;
+}
+.binding-sample {
+  margin-top: 5px;
+  font-size: 14px;
+  color: #c4baa6;
+}
+.binding-note {
+  white-space: pre-wrap;
+}
+.binding-note b {
+  font-weight: 600;
+  color: #9dd5c5;
+  margin-right: 5px;
+}
+.binding-intro,
+.binding-unverified,
+.binding-source {
+  color: #bcb3a3;
+}
+.binding-source {
+  font-size: 14px;
+  margin-top: 8px;
+}
+.binding-source .external {
+  display: inline-flex;
+  margin: 0 0 0 4px;
+  vertical-align: middle;
+}
+.weapon-detail > .binding {
+  font-size: 14px;
+  border-top: 1px solid var(--line-dim);
+  margin-top: 6px;
+  padding-top: 6px;
+}
+.weapon-detail .binding-note {
+  max-height: 4.2em;
+  overflow: auto;
+}
+.modal .binding {
+  margin-top: 12px;
+}
+.binding-picker .binding {
+  margin-top: 0;
+}
+.catalog .gem-groups {
+  margin-top: 16px;
+  gap: 19px;
+}
+.catalog .gem-list :is(button, a) {
+  min-height: 52px;
+  font-size: 16px;
+}
+.binding-wiki .binding-intro {
+  font-size: 15px;
+  margin: 16px 0;
+}
+.summary-lists .binding {
+  margin-top: 7px;
+  font-size: 14px;
+}
+.binding-source strong { font-weight: 600; color: var(--gold) }
+@media (max-width: 620px) {
+  .gem-groups {
+    gap: 7px;
+  }
+  .binding-picker .binding-review {
+    margin-top: 10px;
+    padding: 7px 9px;
+  }
+  .binding-picker .binding {
+    font-size: 14px;
+  }
+  .binding-picker .modal-actions {
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .binding-picker .modal-actions .btn {
+    padding: 0 10px;
+  }
+  .weapon-pickers .gem-choice {
+    padding-left: 6px;
+  }
+}

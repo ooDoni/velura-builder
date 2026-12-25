@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Ruby",
+    "rarity": "Common",
+    "smith": "Kuroe",
+    "priceSen": 400,
+    "description": "Hits have a 12% chance to set the target on fire (33% for a Mazari with Hellbrand). The fire lasts until it burns out or the target rolls."
+  },
+  {
+    "name": "Sapphire",
+    "rarity": "Common",
+    "smith": "Tetsugen",
+    "priceSen": 400,
+    "description": "Hits have a 37% chance to freeze the target in place for a moment, then slow them heavily."
+  },
+  {
+    "name": "Amethyst",
+    "rarity": "Common",
+    "description": "Hits have a 22% chance to poison. Poison stops the target’s regeneration until 4 seconds after it ends."
+  },
+  {
+    "name": "Malachite",
+    "rarity": "Common",
+    "description": "Hits have a 37% chance to coat you in malachite: the next hit you take within 4 seconds deals 30% less damage.",
+    "smith": "Tetsugen",
+    "priceSen": 400
+  },
+  {
+    "name": "Topaz",
+    "rarity": "Rare",
+    "smith": "Tetsugen",
+    "priceSen": 400,
+    "description": "Every third hit on the same target shocks them, spikes their posture and chains to two nearby enemies."
+  },
+  {
+    "name": "Emerald",
+    "rarity": "Rare",
+    "smith": "Tetsugen",
+    "priceSen": 400,
+    "description": "Hits have a 25% chance to heal you a little (33.5% for Verdan). Guard breaks heal more.",
+    "raceEffects": {
+      "Verdan": "As a Verdan, your hits have a 33.5% chance to heal you a little. Guard breaks heal more."
+    }
+  },
+  {
+    "name": "Onyx",
+    "rarity": "Rare",
+    "smith": "Tetsugen",
+    "priceSen": 400,
+    "description": "Hits have a 22% chance to cause bleeding. You deal 5% more damage to bleeding targets. Their regeneration stops until 4 seconds after the bleeding ends."
+  },
+  {
+    "name": "Moonstone",
+    "rarity": "Rare",
+    "smith": "Tetsugen",
+    "priceSen": 400,
+    "description": "Hits have a 47% chance to strike again a moment later."
+  },
+  {
+    "name": "Citrine",
+    "rarity": "Rare",
+    "smith": "Tetsugen",
+    "priceSen": 400,
+    "description": "Hits have a 37% chance to reveal the target through walls. Revealed monsters take 15% more damage."
+  },
+  {
+    "name": "Garnet",
+    "rarity": "Rare",
+    "smith": "Tetsugen",
+    "priceSen": 400,
+    "description": "Below 50% health, you deal 5% more damage. The bonus rises to 20% near death."
+  },
+  {
+    "name": "Diamond",
+    "rarity": "Legendary",
+    "smith": "Kuroe",
+    "priceSen": 400,
+    "description": "Parries deal extra posture damage."
+  },
+  {
+    "name": "Tourmaline",
+    "rarity": "Legendary",
+    "smith": "Kuroe",
+    "priceSen": 400,
+    "description": "Hits have a 37% chance to siphon Pulse. You steal 8 from players or draw 5 from anything else."
+  },
+  {
+    "name": "Drowned",
+    "rarity": null,
+    "description": "Hits have a 27% chance to Drown the target (47% for Zora), at most once every 17 seconds. Drown slows the target and floods their vision for 4 seconds. Drowned targets take 10% more damage from all sources. Every cut raises your insanity slightly.",
+    "raceEffects": {
+      "Zora": "As a Zora, your hits have a 47% chance to Drown the target, at most once every 17 seconds. Drown slows the target and floods their vision for 4 seconds. Drowned targets take 10% more damage from all sources. Every cut raises your insanity slightly."
+    },
+    "material": {
+      "name": "Drowned Ore",
+      "rarity": "Legendary",
+      "description": "A black stone with teal light in its cracks. It never dries.",
+      "sellSen": 40
+    }
+  }
+]

@@ -1,0 +1,141 @@
+.name-picker {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.name-picker .field,
+.name-picker .modal-actions,
+.modal .name-picker p {
+  margin: 0;
+}
+.name-picker .name-race,
+.name-roll,
+.name-options {
+  display: flex;
+  align-items: center;
+}
+.name-race {
+  gap: 16px;
+  color: var(--gold);
+}
+.name-fields,
+.name-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.name-controls {
+  align-items: center;
+  gap: 16px;
+  padding: 13px 6px 0 0;
+  border-top: 1px solid var(--line-dim);
+}
+.name-options {
+  padding: 3px;
+  border: 1px solid var(--line);
+  background: #0e0d0c;
+}
+.name-options button {
+  flex: 1;
+  padding-block: 6px;
+  color: #bdb4a4;
+  font-weight: 600;
+}
+.name-options button[aria-pressed=true] {
+  color: var(--bright);
+  background: #393125;
+  box-shadow: inset 0 0 0 1px #ae92603b;
+}
+.name-grid {
+  position: relative;
+  display: grid;
+  contain: layout paint;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-content: start;
+  height: clamp(120px, 35dvh, 298px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) #101010;
+  background: #161517;
+  border-block: 1px solid var(--line-dim);
+  padding: 4px;
+  gap: 2px;
+}
+.name-grid label {
+  display: flex;
+  position: relative;
+  align-items: center;
+  min-height: 34px;
+  font: 14px/1.25 var(--serif);
+  padding: 6px 9px;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.name-grid input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+.name-grid label:hover {
+  background: #d8c69310;
+}
+.name-grid label:has(:checked) {
+  color: #fff3cb;
+  background: linear-gradient(100deg, #a380464f, #a3804610);
+  text-shadow: 0 0 8px #ffcd84a8;
+}
+.name-grid label:has(:focus-visible) {
+  outline: 1px solid var(--gold);
+  outline-offset: -1px;
+}
+.name-grid p {
+  padding: 16px;
+  text-align: center;
+  grid-column: 1 / -1;
+}
+.name-roll {
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 14px;
+}
+.name-roll button {
+  min-height: 32px;
+}
+.name-picker .modal-actions {
+  padding-top: 12px;
+  border-top: 1px solid var(--line-dim);
+}
+.saved-character {
+  overflow-wrap: anywhere;
+}
+@media (pointer: coarse), (max-width: 615px) {
+  .name-grid label, .name-roll button, .name-options button {
+    min-height: 40px;
+  }
+}
+@media (max-width: 440px) {
+  .name-controls {
+    grid-template-columns: minmax(0, 1fr);
+    padding-right: 0;
+    gap: 12px;
+  }
+  .name-controls .search {
+    margin-inline: 5px;
+  }
+  .name-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    height: clamp(120px, calc(85dvh - 430px), 266px);
+  }
+  .name-fields {
+    gap: 6px;
+  }
+  .name-fields .field input {
+    padding-inline: 8px;
+  }
+}

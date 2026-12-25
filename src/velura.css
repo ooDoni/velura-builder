@@ -1,0 +1,208 @@
+/* Preserve native wheel, touch, drag and keyboard scrolling. */
+html { scrollbar-gutter: stable }
+html, body :is(.scroll, .modal, .outfit-options, textarea, [role="listbox"], .stat-tooltip, .chapters) {
+  scrollbar-color: #af9872 #151316;
+  scrollbar-width: thin;
+}
+.modal { overscroll-behavior: contain }
+@supports selector(::-webkit-scrollbar) {
+  html, body :is(.scroll, .modal, .outfit-options, textarea, [role="listbox"], .stat-tooltip, .chapters) {
+    scrollbar-color: auto;
+    scrollbar-width: auto;
+  }
+  ::-webkit-scrollbar, .scroll::-webkit-scrollbar { width: 12px; height: 10px }
+  ::-webkit-scrollbar-track, .scroll::-webkit-scrollbar-track {
+    background: linear-gradient(90deg, transparent 27%, #61533c 28%, #1b1718 40% 60%, #61533c 72%, transparent 73%);
+  }
+  ::-webkit-scrollbar-thumb, .scroll::-webkit-scrollbar-thumb {
+    background: #766343;
+    border: 2px solid #211d17;
+  }
+  ::-webkit-scrollbar-thumb:vertical, .scroll::-webkit-scrollbar-thumb:vertical {
+    min-height: 40px;
+    background: linear-gradient(90deg, transparent 24%, #635338 25%, #a38b64 50%, #635338 75%, transparent 76%) center / 100% calc(100% - 20px) no-repeat;
+    border: 0;
+    border-image: url(/art/frames-scroll.png) 13 4 9 4 fill / 13px 4px 9px 4px stretch;
+  }
+  ::-webkit-scrollbar-thumb:vertical:hover, .scroll::-webkit-scrollbar-thumb:vertical:hover {
+    background-color: #baa06860;
+  }
+  ::-webkit-scrollbar-corner { background: transparent }
+}
+@media (forced-colors: active) {
+  html, body * { scrollbar-color: auto !important }
+}
+
+/* Keep the Wiki within the page scroll, with persistent navigation. */
+@media (min-width: 916px) and (min-height: 465px) {
+  .reference .chapters {
+    align-self: start;
+    position: sticky;
+    top: 18px;
+    padding-bottom: 12px;
+  }
+}
+@media (min-height: 480px) {
+  .reference .catalog > .section-title {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    padding-block: 9px;
+    margin-block: -9px;
+    background: linear-gradient(#151314 85%, #15131400);
+  }
+  .catalog { scroll-margin-top: 14px }
+  .catalog button { scroll-margin-top: 72px }
+}
+.reference .chapters svg { flex-shrink: 0; opacity: .74; filter: grayscale(1) brightness(1.3) }
+.reference .chapters :is(.active,button:hover,a:hover) svg { opacity: 1 }
+.reference .entry-grid .wiki-entry, .saved-grid section {
+  border-image: var(--item-frame);
+  padding: 16px;
+  overflow-wrap: anywhere;
+}
+.wiki-entry > :is(.picked-mark,svg) { flex-shrink: 0 }
+@media (max-width: 490px) {
+  .reference .chapters { row-gap: 5px }
+}
+
+/* The highlighted hand owns the controls and the weapon table below it. */
+.weapon-hands {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 36px minmax(0,1fr);
+  align-items: stretch;
+  gap: 8px;
+}
+.swap-weapons {
+  grid-area: 1 / 2;
+  display: grid;
+  place-items: center;
+  color: var(--gold);
+  align-self: center;
+  width: 36px;
+  height: 38px;
+  border-image: var(--control-frame);
+}
+.swap-weapons:disabled { opacity: .4 }
+.hand-slot {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  background: #0d0c0cb3;
+  border-image: url(/art/frames-piece.png) 17 / 15px stretch;
+  color: #c7bda9;
+  text-align: left;
+  padding: 9px 14px;
+  font-size: 13px;
+  line-height: 1.22;
+}
+/* The piece trim has transparent outer corners. Light only its recessed face. */
+.hand-slot::before {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  z-index: -1;
+  pointer-events: none;
+  clip-path: polygon(7px 0, calc(100% - 7px) 0, 100% 7px, 100% calc(100% - 7px),
+    calc(100% - 7px) 100%, 7px 100%, 0 calc(100% - 7px), 0 7px);
+}
+.hand-slot > span { min-width: 0; overflow-wrap: anywhere }
+.hand-slot > svg { flex-shrink: 0; opacity: .75 }
+.hand-slot small {
+  display: flex;
+  text-transform: uppercase;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  letter-spacing: .085em;
+  color: var(--gold);
+  font-weight: 700;
+}
+.hand-slot strong { display: block; color: var(--bright); font: 600 16px var(--serif); margin-block: 1px }
+.hand-slot[aria-pressed="true"] {
+  color: #f1deba;
+}
+.hand-slot[aria-pressed="true"]::before {
+  background: linear-gradient(105deg,#42301da6,#2d291f8c);
+}
+.hand-slot[aria-pressed="true"] > svg { opacity: 1 }
+.hand-slot:is(:hover, :focus-visible)::before {
+  background: radial-gradient(ellipse at 35% 50%, #d6ab5830, #e4b4670a), var(--row-highlight);
+}
+.hand-slot:focus-visible { outline-offset: -6px }
+.swap-weapons:enabled:hover { background-color: #3d3020 }
+.weapon-glance { gap: 5px }
+.weapon-glance button, .summary-hand {
+  padding: 7px 10px;
+  background: #100f0f;
+  border-image: var(--control-frame);
+  box-shadow: none;
+}
+.weapon-glance strong, .summary-hand {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  line-height: 1.13;
+}
+.weapon-glance strong svg, .summary-hand svg { flex-shrink: 0; margin: 0 }
+.hand-gem {
+  display: inline-flex;
+  gap: 3px;
+  align-items: center;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.weapon-glance .hand-gem { margin-left: 4px }
+.weapon-glance .hand-gem svg { width: 14px; height: 14px; margin: 0 }
+.weapon-values {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 10px;
+  font-size: 13px;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+}
+.weapon-values > span { display: inline-flex; align-items: center; gap: 3px }
+.weapon-values b { font-weight: 600; color: var(--bright) }
+.weapon-values svg { color: #dbceaa; margin: 0; flex: none }
+.wiki-entry .weapon-values { margin-top: 6px; color: #ded5c2 }
+.weapon-glance .weapon-values { justify-content: center; font-size: 12px; column-gap: 6px }
+.weapon-glance .weapon-values svg { margin: 0 }
+.hand-slot .weapon-values { margin-top: 3px }
+@container weapons (width < 530px) {
+  .hand-slot .weapon-values { justify-content: center; font-size: 12px }
+}
+.wielded-by { color: #81c7b3; font-size: 13px; margin-top: 3px }
+.saved-weapon { display: flex; align-items: center; gap: 6px; margin-block: 5px; font-size: 14px }
+.saved-weapon small { color: var(--gold); min-width: 58px }
+.saved-weapon svg { flex-shrink: 0 }
+.summary-hand { text-align: left; width: 100%; line-height: 1.35 }
+.summary-hand:hover { background: #2a211a }
+.summary-hand small { display: block; color: var(--bright); font-size: 13px }
+@container weapons (width < 530px) {
+  .weapon-hands { gap: 4px; grid-template-columns: minmax(0,1fr) 31px minmax(0,1fr) }
+  .hand-slot { flex-direction: column; gap: 3px; padding: 9px 6px; text-align: center; font-size: 12px }
+  .hand-slot small { justify-content: center; letter-spacing: .03em }
+  .hand-slot strong { font-size: 14px }
+  .hand-slot > svg { width: 23px; height: 23px }
+  .swap-weapons { width: 31px; height: 44px }
+}
+.forge-portrait {
+  display: block;
+  width: min(65%, 218px);
+  aspect-ratio: 218 / 282;
+  background: url(/art/frames-weapons.webp) left top / auto 100% no-repeat;
+  margin: 10px auto 16px;
+  outline: 1px solid #a99e85;
+  outline-offset: 2px;
+  box-shadow: 0 3px 16px #000a;
+}
+.gear-panel:has(.weapon-editor) { height: auto; min-height: 0 }
+.hand-slot .hand-open { margin-left: auto; color: var(--gold) }
+@container weapons (width < 530px) {
+  .hand-slot .hand-open { display: none }
+}

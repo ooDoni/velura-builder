@@ -1,0 +1,11 @@
+.discord-library { padding:20px 24px; margin:0 0 18px }
+.discord-library .section-title > svg { color:#b9baff }
+.discord-library p { margin:6px 0; overflow-wrap:anywhere; color:var(--muted); line-height:1.4 }
+.discord-library strong { color:var(--bright) }
+.discord-library small { display:block; margin-top:4px }
+.discord-library [role=status] { color:var(--gold) }
+.discord-row { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px 20px; padding:8px 0 }
+.discord-row p { flex:1 1 220px }
+.discord-entry { border-top:1px solid #9a86654d; margin-top:10px }
+.discord-library .actions { display:flex; align-items:center; flex-wrap:wrap; gap:10px }
+.discord-library dialog .actions { margin-top:20px; justify-content:flex-end }

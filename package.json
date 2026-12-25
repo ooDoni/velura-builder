@@ -1,0 +1,35 @@
+{
+  "name": "velura-builder",
+  "version": "1.0.0",
+  "description": "Unofficial planner, wiki and map for the Roblox game Velura",
+  "license": "MIT",
+  "homepage": "https://velurabuilder.cc",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ooDoni/velura-builder.git"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js",
+    "portable": "npm run build && node scripts/portable.mjs",
+    "worker": "npm run portable && node scripts/worker.mjs"
+  },
+  "dependencies": {
+    "@fontsource/source-sans-3": "^5.3.2",
+    "@fontsource/source-serif-4": "^5.3.2",
+    "lucide-react": "^0.518.0",
+    "lz-string": "^1.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-icons": "^5.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.5.1",
+    "pngjs": "^7.0.0",
+    "vite": "^6.3.5"
+  }
+}

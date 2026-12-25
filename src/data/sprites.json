@@ -1,0 +1,499 @@
+{
+  "Honest Footing": {
+    "card": "/art/cards/honest-footing-card.png",
+    "icon": "/art/cards/honest-footing-icon.png"
+  },
+  "Beastbane": {
+    "card": "/art/cards/beastbane-card.png",
+    "icon": "/art/cards/beastbane-icon.png"
+  },
+  "Old Foes": {
+    "card": "/art/cards/old-foes-card.png",
+    "icon": "/art/cards/old-foes-icon.png"
+  },
+  "Trophy Taker": {
+    "card": "/art/cards/trophy-taker-card.png",
+    "icon": "/art/cards/trophy-taker-icon.png"
+  },
+  "Giant Slayer": {
+    "card": "/art/cards/giant-slayer-card.png",
+    "icon": "/art/cards/giant-slayer-icon.png"
+  },
+  "Lionheart": {
+    "card": "/art/cards/lionheart-card.png",
+    "icon": "/art/cards/lionheart-icon.png"
+  },
+  "Anger": {
+    "card": "/art/cards/anger-card.png",
+    "icon": "/art/cards/anger-icon.png"
+  },
+  "Measured Strikes": {
+    "card": "/art/cards/measured-strikes-card.png",
+    "icon": "/art/cards/measured-strikes-icon.png"
+  },
+  "Dread": {
+    "card": "/art/cards/dread-card.png",
+    "icon": "/art/cards/dread-icon.png"
+  },
+  "Relentless": {
+    "card": "/art/cards/relentless-card.png",
+    "icon": "/art/cards/relentless-icon.png"
+  },
+  "Warlord": {
+    "card": "/art/cards/warlord-card.png",
+    "icon": "/art/cards/warlord-icon.png"
+  },
+  "Reversal": {
+    "card": "/art/cards/reversal-card.png",
+    "icon": "/art/cards/reversal-icon.png"
+  },
+  "Steeled": {
+    "card": "/art/cards/steeled-card.png",
+    "icon": "/art/cards/steeled-icon.png"
+  },
+  "Shatterpoint": {
+    "card": "/art/cards/shatterpoint-card.png",
+    "icon": "/art/cards/shatterpoint-icon.png"
+  },
+  "Tempered Guard": {
+    "card": "/art/cards/tempered-guard-card.png",
+    "icon": "/art/cards/tempered-guard-icon.png"
+  },
+  "Stone Face": {
+    "card": "/art/cards/stone-face-card.png",
+    "icon": "/art/cards/stone-face-icon.png"
+  },
+  "Measured Guard": {
+    "card": "/art/cards/measured-guard-card.png",
+    "icon": "/art/cards/measured-guard-icon.png"
+  },
+  "Mire": {
+    "card": "/art/cards/mire-card.png",
+    "icon": "/art/cards/mire-icon.png"
+  },
+  "Pain Endures": {
+    "card": "/art/cards/pain-endures-card.png",
+    "icon": "/art/cards/pain-endures-icon.png"
+  },
+  "Settled Stance": {
+    "card": "/art/cards/settled-stance-card.png",
+    "icon": "/art/cards/settled-stance-icon.png"
+  },
+  "Thick Skin": {
+    "card": "/art/cards/thick-skin-card.png",
+    "icon": "/art/cards/thick-skin-icon.png"
+  },
+  "Butcher": {
+    "card": "/art/cards/butcher-card.png",
+    "icon": "/art/cards/butcher-icon.png"
+  },
+  "Cull the Weak": {
+    "card": "/art/cards/cull-the-weak-card.png",
+    "icon": "/art/cards/cull-the-weak-icon.png"
+  },
+  "Light Step": {
+    "card": "/art/cards/light-step-card.png",
+    "icon": "/art/cards/light-step-icon.png"
+  },
+  "Slip the Noose": {
+    "card": "/art/cards/slip-the-noose-card.png",
+    "icon": "/art/cards/slip-the-noose-icon.png"
+  },
+  "Attunement": {
+    "card": "/art/cards/attunement-card.png",
+    "icon": "/art/cards/attunement-icon.png"
+  },
+  "Ready Spirit": {
+    "card": "/art/cards/ready-spirit-card.png",
+    "icon": "/art/cards/ready-spirit-icon.png"
+  },
+  "Featherweight": {
+    "card": "/art/cards/featherweight-card.png",
+    "icon": "/art/cards/featherweight-icon.png"
+  },
+  "Spoils Sense": {
+    "card": "/art/cards/spoils-sense-card.png",
+    "icon": "/art/cards/spoils-sense-icon.png"
+  },
+  "Sheathed Edge": {
+    "card": "/art/cards/sheathed-edge-card.png",
+    "icon": "/art/cards/sheathed-edge-icon.png"
+  },
+  "Sanguine": {
+    "card": "/art/cards/sanguine-card.png",
+    "icon": "/art/cards/sanguine-icon.png"
+  },
+  "Momentum Edge": {
+    "card": "/art/cards/momentum-edge-card.png",
+    "icon": "/art/cards/momentum-edge-icon.png"
+  },
+  "Guardian": {
+    "card": "/art/cards/guardian-card.png",
+    "icon": "/art/cards/guardian-icon.png"
+  },
+  "Steadfast": {
+    "card": "/art/cards/steadfast-card.png",
+    "icon": "/art/cards/steadfast-icon.png"
+  },
+  "Edge of the Gale": {
+    "card": "/art/cards/edge-of-the-gale-card.png",
+    "icon": "/art/cards/edge-of-the-gale-icon.png"
+  },
+  "Gale Step": {
+    "card": "/art/cards/gale-step-card.png",
+    "icon": "/art/cards/gale-step-icon.png"
+  },
+  "Tailwind": {
+    "card": "/art/cards/tailwind-card.png",
+    "icon": "/art/cards/tailwind-icon.png"
+  },
+  "Wind Cutter": {
+    "card": "/art/cards/wind-cutter-card.png",
+    "icon": "/art/cards/wind-cutter-icon.png"
+  },
+  "Tidewalker": {
+    "card": "/art/cards/tidewalker-card.png",
+    "icon": "/art/cards/tidewalker-icon.png"
+  },
+  "Echoed Strike": {
+    "card": "/art/cards/echoed-strike-card.png",
+    "icon": "/art/cards/echoed-strike-icon.png"
+  },
+  "Steel Tempest": {
+    "card": "/art/cards/steel-tempest-card.png",
+    "icon": "/art/cards/steel-tempest-icon.png",
+    "height": 337
+  },
+  "Divine Gale": {
+    "card": "/art/cards/divine-gale-card.png",
+    "icon": "/art/cards/divine-gale-icon.png"
+  },
+  "Whirling Leaves": {
+    "card": "/art/cards/whirling-leaves-card.png",
+    "icon": "/art/cards/whirling-leaves-icon.png"
+  },
+  "Full Sail": {
+    "card": "/art/cards/full-sail-card.png",
+    "icon": "/art/cards/full-sail-icon.png"
+  },
+  "Hisagi Draw": {
+    "card": "/art/cards/hisagi-draw-card.png",
+    "icon": "/art/cards/hisagi-draw-icon.png"
+  },
+  "Pressing On": {
+    "card": "/art/cards/pressing-on-card.png",
+    "icon": "/art/cards/pressing-on-icon.png"
+  },
+  "Red Leaves": {
+    "card": "/art/cards/red-leaves-card.png",
+    "icon": "/art/cards/red-leaves-icon.png"
+  },
+  "Practiced Draw": {
+    "card": "/art/cards/practiced-draw-card.png",
+    "icon": "/art/cards/practiced-draw-icon.png"
+  },
+  "Cracked Facade": {
+    "card": "/art/cards/cracked-facade-card.png",
+    "icon": "/art/cards/cracked-facade-icon.png"
+  },
+  "Dual Flow": {
+    "card": "/art/cards/dual-flow-card.png",
+    "icon": "/art/cards/dual-flow-icon.png"
+  },
+  "Mirror Mask": {
+    "card": "/art/cards/mirror-mask-card.png",
+    "icon": "/art/cards/mirror-mask-icon.png"
+  },
+  "Twin Currents": {
+    "card": "/art/cards/twin-currents-card.png",
+    "icon": "/art/cards/twin-currents-icon.png"
+  },
+  "Dark Tithe": {
+    "card": "/art/cards/dark-tithe-card.png",
+    "icon": "/art/cards/dark-tithe-icon.png"
+  },
+  "Light Returns": {
+    "card": "/art/cards/light-returns-card.png",
+    "icon": "/art/cards/light-returns-icon.png"
+  },
+  "Sealed Fate": {
+    "card": "/art/cards/sealed-fate-card.png",
+    "icon": "/art/cards/sealed-fate-icon.png"
+  },
+  "Yin Yang Ward": {
+    "card": "/art/cards/yin-yang-ward-card.png",
+    "icon": "/art/cards/yin-yang-ward-icon.png"
+  },
+  "Riposte Timing": {
+    "card": "/art/cards/riposte-timing-card.png",
+    "icon": "/art/cards/riposte-timing-icon.png"
+  },
+  "Perfect Form": {
+    "card": "/art/cards/perfect-form-card.png",
+    "icon": "/art/cards/perfect-form-icon.png"
+  },
+  "Stillwater": {
+    "card": "/art/cards/stillwater-card.png",
+    "icon": "/art/cards/stillwater-icon.png"
+  },
+  "Heavy Hand": {
+    "card": "/art/cards/heavy-hand-card.png",
+    "icon": "/art/cards/heavy-hand-icon.png"
+  },
+  "Close Shave": {
+    "card": "/art/cards/close-shave-card.png",
+    "icon": "/art/cards/close-shave-icon.png"
+  },
+  "Edge Discipline": {
+    "card": "/art/cards/edge-discipline-card.png",
+    "icon": "/art/cards/edge-discipline-icon.png"
+  },
+  "Pinning Strike": {
+    "card": "/art/cards/pinning-strike-card.png",
+    "icon": "/art/cards/pinning-strike-icon.png"
+  },
+  "Thousand Cuts": {
+    "card": "/art/cards/thousand-cuts-card.png",
+    "icon": "/art/cards/thousand-cuts-icon.png"
+  },
+  "Cold Hands": {
+    "card": "/art/cards/cold-hands-card.png",
+    "icon": "/art/cards/cold-hands-icon.png"
+  },
+  "Blood Harvest": {
+    "card": "/art/cards/blood-harvest-card.png",
+    "icon": "/art/cards/blood-harvest-icon.png"
+  },
+  "Finality": {
+    "card": "/art/cards/finality-card.png",
+    "icon": "/art/cards/finality-icon.png"
+  },
+  "Hamstring": {
+    "card": "/art/cards/hamstring-card.png",
+    "icon": "/art/cards/hamstring-icon.png"
+  },
+  "Plunderer": {
+    "card": "/art/cards/plunderer-card.png",
+    "icon": "/art/cards/plunderer-icon.png"
+  },
+  "Dragonslayer": {
+    "card": "/art/cards/dragonslayer-card.png",
+    "icon": "/art/cards/dragonslayer-icon.png"
+  },
+  "Blood Rush": {
+    "card": "/art/cards/blood-rush-card.png",
+    "icon": "/art/cards/blood-rush-icon.png"
+  },
+  "Quarry": {
+    "card": "/art/cards/quarry-card.png",
+    "icon": "/art/cards/quarry-icon.png"
+  },
+  "Relentless Pursuit": {
+    "card": "/art/cards/relentless-pursuit-card.png",
+    "icon": "/art/cards/relentless-pursuit-icon.png"
+  },
+  "Tracker's Eye": {
+    "card": "/art/cards/trackers-eye-card.png",
+    "icon": "/art/cards/trackers-eye-icon.png"
+  },
+  "Saltwater": {
+    "card": "/art/cards/saltwater-card.png",
+    "icon": "/art/cards/saltwater-icon.png"
+  },
+  "Concussion": {
+    "card": "/art/cards/concussion-card.png",
+    "icon": "/art/cards/concussion-icon.png"
+  },
+  "Immovable": {
+    "card": "/art/cards/immovable-card.png",
+    "icon": "/art/cards/immovable-icon.png"
+  },
+  "Cucco's Wrath": {
+    "card": "/art/cards/cuccos-wrath-card.png",
+    "icon": "/art/cards/cuccos-wrath-icon.png"
+  },
+  "Sure Hands": {
+    "card": "/art/cards/sure-hands-card.png",
+    "icon": "/art/cards/sure-hands-icon.png"
+  },
+  "Scars": {
+    "card": "/art/cards/scars-card.png",
+    "icon": "/art/cards/scars-icon.png"
+  },
+  "Keen Eye": {
+    "card": "/art/cards/keen-eye-card.png",
+    "icon": "/art/cards/keen-eye-icon.png"
+  },
+  "Skinner": {
+    "card": "/art/cards/skinner-card.png",
+    "icon": "/art/cards/skinner-icon.png"
+  },
+  "Thick Hide": {
+    "card": "/art/cards/thick-hide-card.png",
+    "icon": "/art/cards/thick-hide-icon.png"
+  },
+  "War Chest": {
+    "card": "/art/cards/war-chest-card.png",
+    "icon": "/art/cards/war-chest-icon.png"
+  },
+  "Counterweight": {
+    "card": "/art/cards/counterweight-card.png",
+    "icon": "/art/cards/counterweight-icon.png"
+  },
+  "Deflect Flow": {
+    "card": "/art/cards/deflect-flow-card.png",
+    "icon": "/art/cards/deflect-flow-icon.png"
+  },
+  "Sunbaked": {
+    "card": "/art/cards/sunbaked-card.png",
+    "icon": "/art/cards/sunbaked-icon.png"
+  },
+  "Unmoved": {
+    "card": "/art/cards/unmoved-card.png",
+    "icon": "/art/cards/unmoved-icon.png"
+  },
+  "Heart Rhythm": {
+    "card": "/art/cards/heart-rhythm-card.png",
+    "icon": "/art/cards/heart-rhythm-icon.png"
+  },
+  "Empty Shell": {
+    "card": "/art/cards/empty-shell-card.png",
+    "icon": "/art/cards/empty-shell-icon.png"
+  },
+  "Hollowed": {
+    "card": "/art/cards/hollowed-card.png",
+    "icon": "/art/cards/hollowed-icon.png"
+  },
+  "Puppet's Patience": {
+    "card": "/art/cards/puppets-patience-card.png",
+    "icon": "/art/cards/puppets-patience-icon.png"
+  },
+  "Strung Up": {
+    "card": "/art/cards/strung-up-card.png",
+    "icon": "/art/cards/strung-up-icon.png"
+  },
+  "Threadbare": {
+    "card": "/art/cards/threadbare-card.png",
+    "icon": "/art/cards/threadbare-icon.png"
+  },
+  "Brush Rhythm": {
+    "card": "/art/cards/brush-rhythm-card.png",
+    "icon": "/art/cards/brush-rhythm-icon.png"
+  },
+  "Brushstroke": {
+    "card": "/art/cards/brushstroke-card.png",
+    "icon": "/art/cards/brushstroke-icon.png"
+  },
+  "Unbounded": {
+    "card": "/art/cards/unbounded-card.png",
+    "icon": "/art/cards/unbounded-icon.png"
+  },
+  "Kindling": {
+    "card": "/art/cards/kindling-card.png",
+    "icon": "/art/cards/kindling-icon.png"
+  },
+  "Duelist's Focus": {
+    "card": "/art/cards/duelists-focus-card.png",
+    "icon": "/art/cards/duelists-focus-icon.png"
+  },
+  "Coiled Fists": {
+    "card": "/art/cards/coiled-fists-card.png",
+    "icon": "/art/cards/coiled-fists-icon.png"
+  },
+  "Dragon Scale": {
+    "card": "/art/cards/dragon-scale-card.png",
+    "icon": "/art/cards/dragon-scale-icon.png"
+  },
+  "Dragon's Roar": {
+    "card": "/art/cards/dragons-roar-card.png",
+    "icon": "/art/cards/dragons-roar-icon.png"
+  },
+  "Dragon's Weight": {
+    "card": "/art/cards/dragons-weight-card.png",
+    "icon": "/art/cards/dragons-weight-icon.png"
+  },
+  "Dive Bomber": {
+    "card": "/art/cards/dive-bomber-card.png",
+    "icon": "/art/cards/dive-bomber-icon.png"
+  },
+  "Equal Footing": {
+    "card": "/art/cards/equal-footing-card.png",
+    "icon": "/art/cards/equal-footing-icon.png"
+  },
+  "Skyfall": {
+    "card": "/art/cards/skyfall-card.png",
+    "icon": "/art/cards/skyfall-icon.png"
+  },
+  "Soaring Dragon": {
+    "card": "/art/cards/soaring-dragon-card.png",
+    "icon": "/art/cards/soaring-dragon-icon.png"
+  },
+  "Field Notes": {
+    "card": "/art/cards/field-notes-card.png",
+    "icon": "/art/cards/field-notes-icon.png"
+  },
+  "Pack Breaker": {
+    "card": "/art/cards/pack-breaker-card.png",
+    "icon": "/art/cards/pack-breaker-icon.png"
+  },
+  "Unshaken": {
+    "card": "/art/cards/unshaken-card.png",
+    "icon": "/art/cards/unshaken-icon.png"
+  },
+  "Iron Rhythm": {
+    "card": "/art/cards/iron-rhythm-card.png",
+    "icon": "/art/cards/iron-rhythm-icon.png"
+  },
+  "Rolling Guard": {
+    "card": "/art/cards/rolling-guard-card.png",
+    "icon": "/art/cards/rolling-guard-icon.png"
+  },
+  "Firm Footing": {
+    "card": "/art/cards/firm-footing-card.png",
+    "icon": "/art/cards/firm-footing-icon.png"
+  },
+  "Bunny Hood": {
+    "card": "/art/cards/bunny-hood-card.png",
+    "icon": "/art/cards/bunny-hood-icon.png"
+  },
+  "Hey, Listen!": {
+    "card": "/art/cards/hey-listen-card.png",
+    "icon": "/art/cards/hey-listen-icon.png"
+  },
+  "Leviathan": {
+    "card": "/art/cards/leviathan-card.png",
+    "icon": "/art/cards/leviathan-icon.png"
+  },
+  "Five Elements": {
+    "card": "/art/cards/five-elements-card.png",
+    "icon": "/art/cards/five-elements-icon.png"
+  },
+  "Warding Seal": {
+    "card": "/art/cards/warding-seal-card.png",
+    "icon": "/art/cards/warding-seal-icon.png"
+  },
+  "Still Water": {
+    "card": "/art/cards/still-water-card.png",
+    "icon": "/art/cards/still-water-icon.png"
+  },
+  "Quiet Kill": {
+    "card": "/art/cards/quiet-kill-card.png",
+    "icon": "/art/cards/quiet-kill-icon.png"
+  },
+  "Hook and Line": {
+    "card": "/art/cards/hook-and-line-card.png",
+    "icon": "/art/cards/hook-and-line-icon.png"
+  },
+  "Feather Rain": {
+    "card": "/art/cards/feather-rain-card.png",
+    "icon": "/art/cards/feather-rain-icon.png"
+  },
+  "Iron Meridians": {
+    "card": "/art/cards/iron-meridians-card.png",
+    "icon": "/art/cards/iron-meridians-icon.png"
+  },
+  "Pure, Unbridled Insanity": {
+    "card": "/art/cards/pure-unbridled-insanity-card.png",
+    "icon": "/art/cards/pure-unbridled-insanity-icon.png"
+  }
+}

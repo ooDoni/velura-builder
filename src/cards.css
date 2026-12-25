@@ -1,0 +1,639 @@
+.remnant-browser {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.remnant-browser .remnant-pane {
+  display: flex;
+  flex-direction: column;
+  height: clamp(390px, calc(100dvh - 232px), 760px);
+  padding: 13px 14px;
+  background: linear-gradient(115deg, #141212f7, #100f10ed 65%, #0e0c0df7);
+}
+
+.remnant-pane > :not(.remnant-list) {
+  flex-shrink: 0;
+}
+
+.remnant-title,
+.remnant-title button,
+.remnant-tools,
+.remnant-heading,
+.remnant-row,
+.remnant-pick,
+.remnant-inspect {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.remnant-title {
+  margin-bottom: 13px;
+  min-height: 23px;
+}
+
+.remnant-title h2 {
+  font-size: 15px;
+  text-transform: uppercase;
+  color: #ece7d9;
+}
+
+.remnant-title > span {
+  font-size: 14px;
+  color: var(--bright);
+  border: 1px solid #9586628c;
+  padding: 0 8px;
+  font-weight: 600;
+  text-align: center;
+  background: #0c0b0b;
+  min-width: 35px;
+}
+
+.remnant-title button {
+  color: #bbb3a3;
+  font-size: 14px;
+  gap: 5px;
+  cursor: pointer;
+}
+
+
+.remnant-tools {
+  margin-bottom: 8px;
+}
+
+.remnant-tools .search,
+.remnant-tools .choice,
+.remnant-tools .filter-btn {
+  height: 31px;
+  padding: 0;
+  font-size: 14px;
+}
+
+.remnant-tools .search {
+  padding-inline: 8px;
+  gap: 6px;
+}
+
+.remnant-tools .search + .choice {
+  flex: 0 0 32%;
+}
+
+.remnant-tools .choice .choice-trigger {
+  padding: 0 17px 0 8px;
+}
+
+.remnant-tools .choice > svg {
+  right: 4px;
+  width: 13px;
+}
+
+.remnant-tools .filter-btn {
+  min-width: 32px;
+  position: relative;
+}
+
+.remnant-tools .filter-btn small {
+  position: absolute;
+  top: -5px;
+  right: -4px;
+  font-size: 10px;
+  width: 13px;
+  line-height: 13px;
+  background: var(--gold);
+  color: #17140d;
+}
+
+.remnant-list {
+  flex: 1;
+  margin-right: -6px;
+  padding-right: 6px;
+}
+
+.remnant-heading {
+  width: 100%;
+  min-height: 28px;
+  text-transform: uppercase;
+  color: #d7cfbb;
+  font-weight: 700;
+  font-size: 14px;
+  text-align: left;
+}
+
+.remnant-heading .rule {
+  background: linear-gradient(90deg, #9d90775e, #c5b59890, #9d90772d);
+  margin-inline: 3px;
+}
+
+.remnant-heading span {
+  text-transform: none;
+  font-weight: 400;
+  font-size: 13px;
+  color: #aaa396;
+}
+
+.remnant-heading b {
+  font-weight: 600;
+  color: var(--bright);
+}
+
+.remnant-heading svg {
+  color: #b1a796;
+}
+
+.remnant-heading[aria-expanded='false'] svg {
+  transform: rotate(-90deg);
+}
+
+.remnant-tree + .remnant-tree {
+  margin-top: 7px;
+}
+
+.remnant-row {
+  min-height: 31px;
+  gap: 0;
+  padding-inline: 0 4px;
+  color: var(--accent);
+  box-shadow: inset 0 -1px #caba9b0f;
+}
+
+.wiki-card-list > button,
+.remnant-row,
+.remnant-card {
+  --accent: #e1dace;
+  --trim: #ad9f80;
+  --tint: #332f29;
+}
+
+.wiki-card-list > button[data-tone="Vivid"],
+.remnant-row.Vivid,
+.remnant-card.Vivid {
+  --accent: #70c7b4;
+  --trim: #6ba89b;
+  --tint: #17302f;
+}
+
+.wiki-card-list > button[data-tone="Path"],
+.remnant-row.Path,
+.remnant-card.Path {
+  --accent: #f2a39a;
+  --trim: #b65f56;
+  --tint: #341c20;
+}
+
+.wiki-card-list > button[data-tone="Legendary"],
+.remnant-row.Legendary,
+.remnant-card.Legendary,
+.wiki-card-list > button[data-tone="Indelible"],
+.remnant-row.Indelible,
+.remnant-card.Indelible {
+  --accent: #e6bd66;
+  --trim: #d6b359;
+  --tint: #3e301b;
+}
+
+.remnant-row[data-inspecting] {
+  background: var(--row-highlight);
+  box-shadow: none;
+}
+.remnant-row[data-inspecting] .remnant-inspect {
+  color: var(--accent);
+}
+
+.remnant-inspect {
+  flex: 1;
+  min-width: 0;
+  align-self: stretch;
+  overflow-wrap: anywhere;
+  padding: 2px 7px;
+  text-align: left;
+  min-height: 29px;
+  font-size: 15px;
+  justify-content: space-between;
+}
+
+.remnant-inspect small {
+  flex-shrink: 0;
+  font-size: 12px;
+  opacity: 0.82;
+}
+
+.remnant-state {
+  font-size: 11px;
+  color: var(--bright);
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 6px 5px;
+  margin-right: 3px;
+}
+
+.remnant-state:not(:disabled):hover {
+  text-decoration: underline;
+}
+
+.remnant-row.unavailable .remnant-inspect small,
+.remnant-row.unavailable .remnant-state {
+  color: #e1a190;
+  opacity: 1;
+}
+
+.remnant-pick {
+  color: #d9ccab;
+  justify-content: center;
+  height: 24px;
+  width: 24px;
+  border: 1px solid #8b78574d;
+  flex: none;
+}
+
+.remnant-pick:not(:disabled):hover {
+  border-color: var(--gold);
+  background: #c3a4651a;
+}
+
+.remnant-inspect:focus-visible,
+.remnant-pick:focus-visible,
+.remnant-heading:focus-visible {
+  outline-offset: -1px;
+}
+
+.remnant-bonuses {
+  font-size: 13px;
+  color: #b1ab9f;
+  line-height: 1.35;
+  padding: 5px 5px 3px;
+}
+
+.remnant-bonuses div + div {
+  margin-top: 2px;
+}
+
+.remnant-bonuses span {
+  font-weight: 600;
+}
+
+.remnant-bonuses .earned {
+  color: var(--bright);
+}
+
+.remnant-bonuses .earned span {
+  color: #b3c9ff;
+}
+
+.remnant-alert {
+  color: #dfc895;
+  font-size: 13px;
+  margin: 0 0 5px;
+}
+
+
+/* Remnant inspection, shared by hover previews, the mobile dialog and the Wiki. */
+.remnant-preview {
+  pointer-events: none;
+  position: fixed;
+  z-index: 100;
+  width: min(236px, calc(100vw - 16px));
+  color: #e0dccd;
+}
+
+.remnant-card {
+  position: relative;
+  width: 100%;
+  padding: 11px;
+  background:
+    radial-gradient(#05050545 0.8px, transparent 1.1px) 0 0 / 5px 5px,
+    linear-gradient(105deg, #0a080848, transparent 40%, #09070455),
+    var(--tint);
+  color: var(--accent);
+  border: 1px solid var(--trim);
+  box-shadow:
+    0 0 12px color-mix(in srgb, var(--trim) 34%, transparent),
+    inset 0 0 0 2px #0f0c0b,
+    inset 0 0 0 3px var(--trim),
+    inset 0 0 8px 4px #08060487;
+  text-align: center;
+}
+
+.remnant-card .corners {
+  inset: -3px;
+}
+
+.remnant-card.Vivid .corners {
+  filter: sepia(0.6) hue-rotate(102deg) brightness(0.9);
+}
+
+.remnant-card.Legendary .corners,
+.remnant-card.Indelible .corners {
+  filter: sepia(0.9) saturate(1.7);
+}
+
+.remnant-paper {
+  color: #271f12;
+  border: 1px solid #b2a487;
+  box-shadow:
+    0 0 0 1px #15120c,
+    0 0 0 2px #827762,
+    inset 0 0 7px #66533469;
+  background: radial-gradient(ellipse at 50% 36%, #eee9d8, #ded3bc);
+  position: relative;
+}
+
+.remnant-paper::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  background:
+    url(/art/bracket.svg) left top / 12px 12px no-repeat,
+    url(/art/bracket-r.svg) right top / 12px 12px no-repeat;
+  filter: sepia(0.5) brightness(0.66);
+  pointer-events: none;
+}
+
+.remnant-name {
+  font-size: 16px;
+  line-height: 1.15;
+  padding: 3px;
+  font-weight: 700;
+}
+
+.remnant-emblem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 15px 5px 10px;
+  gap: 13px;
+}
+
+.remnant-emblem .remnant-paper {
+  display: grid;
+  place-items: center;
+  padding: 5px;
+}
+
+.remnant-emblem:before,
+.remnant-emblem:after {
+  content: '';
+  flex: 1;
+  max-width: 36px;
+  height: 6px;
+  background: var(--trim);
+  clip-path: polygon(0 50%, 75% 39%, 82% 14%, 100% 50%, 82% 86%, 75% 61%);
+}
+
+.remnant-emblem:after {
+  transform: rotate(180deg);
+}
+
+.remnant-category {
+  width: fit-content;
+  min-width: 72%;
+  margin: 0 auto 11px;
+  padding: 2px 9px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: var(--accent);
+  border: 1px solid color-mix(in srgb, var(--trim) 65%, transparent);
+  background: #100f0c44;
+}
+
+.remnant-effect {
+  padding: 12px 8px 10px;
+  font-size: 14px;
+  line-height: 1.21;
+  text-wrap: pretty;
+}
+
+.remnant-effect em {
+  font: italic 12px/1.26 var(--serif);
+  color: #675b48;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.remnant-effect small {
+  display: block;
+  font-size: 12px;
+  color: #675b48;
+  margin-top: 6px;
+}
+
+.remnant-values {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin-top: 11px;
+  font-size: 13px;
+}
+
+.remnant-values span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+.remnant-fact .remnant-alert {
+  margin: 0;
+  padding: 7px;
+  text-align: center;
+}
+
+.modal .remnant-card {
+  max-width: 285px;
+  margin: 0 auto;
+}
+
+.modal .remnant-fact > .btn {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.modal .remnant-bonuses {
+  font-size: 14px;
+  max-width: 295px;
+  margin: 10px auto 0;
+}
+
+@media (max-height: 520px) {
+  .remnant-preview .remnant-emblem {
+    margin: 8px auto;
+  }
+  .remnant-preview .remnant-emblem svg {
+    width: 46px;
+    height: 46px;
+  }
+  .remnant-preview .remnant-effect {
+    padding: 6px;
+  }
+  .remnant-preview .remnant-effect em {
+    display: none;
+  }
+}
+
+@media (max-height: 340px) {
+  .remnant-preview .remnant-emblem {
+    display: none;
+  }
+  .remnant-preview .remnant-category {
+    margin-block: 6px;
+  }
+}
+
+@media (max-width: 675px) {
+  .remnant-browser {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .remnant-browser .remnant-pane {
+    height: clamp(312px, 51dvh, 480px);
+    padding: 10px;
+  }
+}
+
+@media (pointer: coarse), (max-width: 675px) {
+  .remnant-tools .search,
+  .remnant-tools .choice,
+  .remnant-tools .filter-btn {
+    height: 37px;
+  }
+  .remnant-heading,
+  .remnant-inspect,
+  .remnant-state {
+    min-height: 39px;
+  }
+  .remnant-pick {
+    height: 34px;
+    width: 34px;
+  }
+  .remnant-title button {
+    min-height: 30px;
+  }
+  .remnant-tools .search {
+    padding-inline: 6px;
+    gap: 5px;
+  }
+}
+
+@media (min-width: 676px) and (min-height: 846px) {
+  .remnant-browser .remnant-pane {
+    height: clamp(390px, calc(100dvh - 264px), 744px);
+  }
+}
+
+.remnant-preview :is(.card-facts, .remnant-alert) {
+  position: relative;
+  background: #100e0e;
+}
+.remnant-preview .card-facts {
+  margin-top: 6px;
+}
+.remnant-preview[data-constrained] {
+  /* Card previews are non-interactive. Fit the art and the full note
+     together, without covering the inspected row. */
+  transform-origin: top center;
+  transform: scale(var(--tip-scale));
+}
+.native-remnant,
+/* Clip only the photographed frame. Offer images keep their full text.
+   The masks use native coordinates, including the extra row of the torii. */
+.native-remnant {
+  --frame-mask: url(/art/remnant-frame.svg);
+  -webkit-mask: var(--frame-mask) center / 100% 100% no-repeat;
+  mask: var(--frame-mask) center / 100% 100% no-repeat;
+}
+.native-remnant.Path {
+  --frame-mask: url(/art/remnant-torii.svg);
+}
+.remnant-glow {
+  --glow: 225 204 164;
+  --halo: 9px;
+  --strength: .42;
+  width: min(100%, 236px);
+  margin-inline: auto;
+  filter: drop-shadow(0 0 2px rgb(var(--glow) / .24))
+          drop-shadow(0 0 var(--halo) rgb(var(--glow) / var(--strength)));
+}
+.remnant-glow:is(.Vivid, .Rare) { --glow: 80 214 187 }
+.remnant-glow:is(.Indelible, .Legendary) { --glow: 255 181 48 }
+.remnant-glow.Path { --glow: 255 57 50 }
+.remnant-stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 3px 13px;
+  padding: 7px 5px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.2;
+  text-align: center;
+}
+.remnant-stats b {
+  color: #ead5a4;
+  font-weight: 600;
+}
+.remnant-preview .card-facts + .remnant-alert {
+  padding-top: 0;
+}
+.capture-text {
+  max-width: 320px;
+  margin: 13px auto 0;
+  text-align: center;
+  color: #e4d3b1;
+  font-size: 15px;
+}
+.modal .capture-text p {
+  font-size: 15px;
+  line-height: 1.32;
+  margin: 5px auto;
+  color: #e3dcce;
+}
+.capture-text small {
+  color: var(--muted);
+}
+.remnant-row.Rare {
+  --accent: #94c8f2;
+}
+@media (max-height: 465px) {
+  .remnant-preview .native-remnant {
+    max-height: calc(100dvh - 128px);
+    width: auto;
+  }
+}
+
+.remnant-title {
+  gap: 9px;
+}
+.remnant-pane .remnant-tools {
+  gap: 10px;
+}
+@media (max-width: 675px) {
+  .remnant-pane .remnant-tools {
+    gap: 8px;
+  }
+}
+.card-facts {
+  width: 100%;
+  text-align: center;
+}
+.karma-requirement {
+  font-size: 13px;
+  color: #c8beae;
+  padding: 0 6px 7px;
+}
+.karma-requirement b {
+  color: #8cd4c8;
+}
+
+.remnant-count {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.remnant-count[data-over] {
+  color: #ff7979;
+  font-weight: 700;
+}

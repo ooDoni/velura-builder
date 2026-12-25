@@ -1,0 +1,195 @@
+/* Shared by the compact fields, the dropdown panel and the equipment pickers. */
+[data-tone="Rags"] { --tone: #c5bdb1 }
+[data-tone="Common"], [data-tone="Base"] { --tone: #e3ddd1 }
+[data-tone="Uncommon"] { --tone: #b9d8a4 }
+[data-tone="Rare"] { --tone: #a6cbff }
+[data-tone="Vivid"], [data-tone="Super"] { --tone: #79daca }
+[data-tone="Path"] { --tone: #f2a39a }
+[data-tone="Legendary"], [data-tone="Indelible"], [data-tone="Ultra"] { --tone: #f0c479 }
+[data-tone="Mythic"], .Mythic { --tone: #ffda57; --accent: var(--tone) }
+[data-tone="Unique"] { --tone: #ffb3dd; --accent: var(--tone) }
+
+.choice-trigger {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  text-align: left;
+}
+.choice-trigger > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.choice-description {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+}
+.choice-trigger > small {
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 600;
+  opacity: .85;
+  font-variant-numeric: tabular-nums;
+}
+.choice[data-tone] .choice-trigger > *,
+.choice.gem-choice[data-tone] > span,
+.gem-tier[data-tone], .gem-list button[data-tone] > span,
+.outfit-options button[data-tone] strong, .hand-slot strong[data-tone],
+.weapon-glance strong[data-tone], .weapon-name[data-tone] > span,
+.entry-grid .wiki-entry h3[data-tone], .equipment-stats small[data-tone] { color: var(--tone) }
+.choice[data-open="true"] {
+  outline: 1px solid var(--gold);
+  background: #38312570;
+}
+.choice[data-open="true"] > svg {
+  color: var(--bright);
+  transform: rotate(180deg);
+}
+
+/* Portaled to the nearest dialog, or the document when outside the top layer. */
+.choice-menu {
+  position: fixed;
+  z-index: 1100;
+  display: flex;
+  flex-direction: column;
+  padding: 11px 8px 11px 11px;
+  color: var(--text);
+  font: 15px/1.25 'Source Sans 3', sans-serif;
+  text-align: left;
+  text-transform: none;
+  letter-spacing: normal;
+  background: linear-gradient(155deg, #1b1b24b8, #101013ea), url(/art/card-weave.svg), #191719;
+  box-shadow: inset 0 0 0 3px #100f0ddd, 0 8px 23px #000c, 0 0 3px 1px #000b;
+  isolation: isolate;
+}
+.choice-menu::before {
+  content: '';
+  position: absolute;
+  inset: 1px;
+  pointer-events: none;
+  border-image: url(/art/frames-panel.png) 27 / 21px / 3px stretch;
+  image-rendering: pixelated;
+  z-index: 1;
+}
+.choice-search, .choice-heading, .choice-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.choice-search {
+  flex: none;
+  margin: 2px 6px 6px 2px;
+  padding: 0 10px;
+  height: 34px;
+  color: #c7b58f;
+  background: #080709a6;
+  border-image: var(--control-frame);
+}
+.choice-search input {
+  width: 100%;
+  height: 100%;
+  color: #eee7d8;
+  outline: none;
+}
+.choice-search small, .choice-row small {
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+  font-weight: 600;
+}
+.choice-list {
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding-right: 3px;
+  outline: none;
+}
+.choice-heading {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin-top: 4px;
+  padding: 6px 9px 4px;
+  background: linear-gradient(90deg, #19191f, #161519);
+  color: var(--tone, #cabea8);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .075em;
+  text-transform: uppercase;
+}
+.choice-heading i {
+  flex: 1;
+  height: 8px;
+  border-image: url(/art/frames-divider.png) 1 11 1 18 fill / 1px 10px 1px 16px stretch;
+  opacity: .82;
+}
+.choice-heading small {
+  font-size: 12px;
+  letter-spacing: .02em;
+  color: #c2b69f;
+}
+.choice-row {
+  position: relative;
+  padding: 5px 10px 5px 12px;
+  min-height: 32px;
+  color: var(--tone, #e0dace);
+  cursor: pointer;
+  user-select: none;
+}
+.choice-row > span { margin-right: auto; min-width: 0; overflow-wrap: anywhere }
+.choice-row > i { width: 15px; flex: none; color: var(--bright) }
+.choice-row img { object-fit: contain; flex: none; filter: drop-shadow(1px 1px 1px #000b) }
+.choice-row[data-value=""] { color: #b6ada1 }
+.choice-row .choice-rank {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .035em;
+  text-transform: uppercase;
+}
+.choice-row[aria-selected="true"] {
+  font-weight: 700;
+  background: linear-gradient(90deg, #5743298a, #47382055), #1a1714;
+  border-image: var(--control-frame);
+}
+.choice-list[data-mouse="false"] .choice-row[data-active="true"],
+.choice-list[data-mouse="true"] .choice-row:hover {
+  background: var(--row-highlight);
+}
+
+/* Use the Remnants marker inside each option. Keep the menu's mouse and
+   keyboard states exclusive so a parked pointer cannot mark a second row. */
+:is(.outfit-options, .wiki-filter-row) button,
+.weapon-option,
+.weapon-name {
+  position: relative;
+}
+.remnant-row[data-inspecting] .remnant-inspect::before,
+.choice-list[data-mouse="false"] .choice-row[data-active="true"]::before,
+.choice-list[data-mouse="true"] .choice-row:hover::before,
+:is(.gem-list, .outfit-options, .wiki-filter-row) button:is(:hover, :focus-visible, :active)::before,
+.name-grid label:is(:hover, :has(:focus-visible, :checked))::before,
+.weapon-option:is(:hover, :focus-visible, [aria-pressed="true"])::before,
+.weapon-list tr:is(:hover, :has(:focus-visible), .equipped) .weapon-name::before {
+  content: '';
+  position: absolute;
+  inset: 5px auto 5px 4px;
+  width: 2px;
+  background: linear-gradient(transparent, var(--accent, var(--tone, var(--gold))) 30% 70%, transparent);
+  pointer-events: none;
+}
+@media (forced-colors: active) {
+  .choice-row[data-active="true"]::before { background: Highlight }
+}
+.choice-none { padding: 16px 10px; color: var(--muted); text-align: center }
+
+@media (pointer: coarse) {
+  .choice-row { min-height: 42px }
+  .choice-search { height: 39px }
+  .choice-search input { font-size: 16px }
+}
+@media (forced-colors: active) {
+  .choice-menu { border: 1px solid CanvasText }
+  .choice-row[data-active="true"] { outline: 2px solid Highlight; outline-offset: -2px }
+}

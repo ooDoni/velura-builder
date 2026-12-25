@@ -1,0 +1,143 @@
+/* Apply the same palette to each swatch as to the page it previews. */
+[data-theme='Velura'] {
+  --sky-edge: #080a14;
+  --sky-mid: #191c43;
+  --sky-core: #333977;
+  --swatch: #a9b5ff;
+}
+[data-theme='Jade'] {
+  --sky-edge: #041511;
+  --sky-mid: #0d322b;
+  --sky-core: #195644;
+  --swatch: #8fe4b5;
+}
+[data-theme='Tide'] {
+  --sky-edge: #04141f;
+  --sky-mid: #093246;
+  --sky-core: #0b5672;
+  --swatch: #8eddfa;
+}
+[data-theme='Moonstone'] {
+  --sky-edge: #10111b;
+  --sky-mid: #2c3041;
+  --sky-core: #52576d;
+  --swatch: #d2ceef;
+}
+[data-theme='Ember'] {
+  --sky-edge: #1a0d08;
+  --sky-mid: #422114;
+  --sky-core: #783d21;
+  --swatch: #ffc287;
+}
+[data-theme='Crimson'] {
+  --sky-edge: #240411;
+  --sky-mid: #480418;
+  --sky-core: #740d29;
+  --swatch: #ff9bb0;
+}
+
+/* Preserve the original artwork, rarity colors and default theme. */
+:root[data-theme]:not([data-theme='Velura']) {
+  background: var(--sky-edge);
+  --gold: color-mix(in srgb, var(--swatch) 78%, #ffe8bd);
+  --bright: color-mix(in srgb, var(--swatch) 45%, #fffbed);
+  --line: color-mix(in srgb, var(--swatch) 26%, transparent);
+  --line-dim: color-mix(in srgb, var(--swatch) 14%, transparent);
+  --surface: color-mix(in srgb, var(--sky-mid) 28%, #100f11);
+  --ink: color-mix(in srgb, var(--sky-mid) 18%, #0f0e10);
+}
+:root[data-theme]:not([data-theme='Velura']) body::before {
+  background: url(/art/card-weave.svg) center repeat,
+    radial-gradient(ellipse 76% 76% at 50% 50%, var(--sky-core), var(--sky-mid) 56%, var(--sky-edge));
+}
+:root[data-theme]:not([data-theme='Velura']) .panel {
+  background: linear-gradient(115deg, var(--surface), var(--ink) 85%, var(--surface));
+}
+:root[data-theme]:not([data-theme='Velura']) .site-header nav button.active {
+  color: var(--bright);
+}
+:root[data-theme]:not([data-theme='Velura']) .site-header nav button.active::after {
+  background: var(--swatch);
+  box-shadow: 0 0 6px var(--swatch);
+}
+:root[data-theme]:not([data-theme='Velura']) :is(.editor-tabs button.active, .btn.primary, .gem-list button[aria-pressed='true']) {
+  background: linear-gradient(to top, color-mix(in srgb, var(--sky-core) 70%, #111), var(--surface));
+  color: var(--bright);
+}
+:root[data-theme]:not([data-theme='Velura']) .attribute-rail::before {
+  background: linear-gradient(to right, var(--swatch), var(--bright));
+}
+:root[data-theme]:not([data-theme='Velura']) .slider {
+  --orb: radial-gradient(circle at 36% 28%, #fff, var(--swatch) 50%, var(--sky-mid));
+}
+
+.theme-picker {
+  position: absolute;
+  z-index: 50;
+  right: calc((100% - 100vw) / 2 + 19px);
+  top: 7px;
+}
+.theme-picker button {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border-radius: 50%;
+}
+.theme-picker button > i {
+  width: 18px;
+  height: 18px;
+  border: 1px solid #ffffff80;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 28%, var(--swatch), var(--sky-core) 56%, var(--sky-edge));
+  box-shadow: 0 1px 4px #0009;
+}
+.theme-picker .theme-toggle > i { border-color: var(--gold) }
+.theme-picker button:is(:hover,:focus-visible,[aria-expanded="true"]) > i {
+  box-shadow: 0 0 7px var(--swatch);
+}
+.theme-options {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  display: flex;
+  padding: 4px 7px;
+  border: 1px solid #98896b;
+  background: #121113;
+  box-shadow: 0 4px 12px #0009, inset 0 0 0 2px #080708;
+}
+.theme-options button {
+  width: 28px;
+  height: 28px;
+}
+.theme-options button[aria-pressed="true"] > i {
+  outline: 1px solid #fff1c8;
+  outline-offset: 2px;
+}
+@media (pointer: coarse) {
+  .theme-options button { width: 40px; height: 40px }
+  .theme-options button > i { width: 22px; height: 22px }
+}
+@media (min-width: 681px) {
+  .site-header:has(+ .map-wrap) nav { margin-right: 34px }
+}
+@media (min-width: 681px) and (max-width: 975px) {
+  .site-header { gap: 9px }
+  .site-header nav { margin-right: 34px }
+  .site-header nav > :is(button,a) { padding-inline: 5px }
+}
+@media (min-width: 681px) and (max-width: 805px) {
+  .site-header nav .community-discord span { display: none }
+  .site-header nav .community-discord { min-width: 32px }
+}
+@media (max-width: 680px) {
+  .theme-picker { top: 0; right: -5px }
+  .theme-options { right: 5px }
+  .site-header nav { padding-right: 35px }
+}
+@media (max-width: 535px) {
+  .site-header nav > :is(button, a) { padding-inline: 2px; font-size: clamp(11px, 3.2vw, 14px); white-space: nowrap }
+  .site-header nav .community-discord { font-size: 14px }
+  .site-header nav a svg { display: none }
+}

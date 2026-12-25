@@ -1,0 +1,4 @@
+.evidence-notes { margin-block: 1rem; padding: .75rem; border: 1px solid var(--line, #425064); border-radius: .25rem; font-size: .9375rem; line-height: 1.45; overflow-wrap: anywhere; }
+.evidence-notes strong { font-size: .875rem; }
+.evidence-notes p { margin: .25rem 0 .75rem; }
+.evidence-notes div:last-child p { margin-bottom: 0; }

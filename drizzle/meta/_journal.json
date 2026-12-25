@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797725275415,
+      "tag": "0000_builds",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797732696081,
+      "tag": "0001_discord",
+      "breakpoints": true
+    }
+  ]
+}

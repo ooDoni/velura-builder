@@ -1,0 +1,404 @@
+{
+  "Swordsman": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Swordsman",
+    "alsoAvailableTo": [
+      "Wind Dancer"
+    ]
+  },
+  "Beastslayer": {
+    "attribute": "Vitality",
+    "bonuses": {
+      "3": "+10 max posture.",
+      "5": "You deal 3% more damage."
+    },
+    "effects": {
+      "3": {
+        "posture": 10
+      },
+      "5": {
+        "damage": 3
+      }
+    }
+  },
+  "Warmonger": {
+    "attribute": "Sinew",
+    "bonuses": {
+      "3": "You deal 3% more damage.",
+      "5": "You deal 5% more posture damage."
+    },
+    "effects": {
+      "3": {
+        "damage": 3
+      },
+      "5": {
+        "postureDamage": 5
+      }
+    }
+  },
+  "Steadfast": {
+    "attribute": "Sinew",
+    "bonuses": {
+      "3": "+15 max posture.",
+      "5": "Your posture recovers 20% faster."
+    },
+    "effects": {
+      "3": {
+        "posture": 15
+      },
+      "5": {
+        "postureRecovery": 20
+      }
+    }
+  },
+  "Contrarian": {
+    "attribute": "Sinew",
+    "bonuses": {
+      "3": "+10 max posture.",
+      "5": "Fear wears off you twice as fast."
+    },
+    "effects": {
+      "3": {
+        "posture": 10
+      }
+    }
+  },
+  "Unbroken": {
+    "attribute": "Sinew",
+    "bonuses": {
+      "3": "+12 max posture.",
+      "5": "You take 8% less posture damage."
+    },
+    "effects": {
+      "3": {
+        "posture": 12
+      },
+      "5": {
+        "postureReduction": 8
+      }
+    }
+  },
+  "Executioner": {
+    "attribute": "Sinew",
+    "bonuses": {
+      "3": "+10 max blood.",
+      "5": "You deal 3% more damage."
+    },
+    "effects": {
+      "3": {
+        "blood": 10
+      },
+      "5": {
+        "damage": 3
+      }
+    }
+  },
+  "Fugitive": {
+    "attribute": "Breath",
+    "bonuses": {
+      "3": "You move 3% faster.",
+      "5": "Your dodges have 0.03 seconds of extra invincibility."
+    },
+    "effects": {
+      "3": {
+        "speed": 3
+      }
+    },
+    "sealedBy": "Hunter"
+  },
+  "Technician": {
+    "attribute": "Resolve",
+    "bonuses": {
+      "3": "+15 max Pulse.",
+      "5": "You gain Pulse 10% faster."
+    },
+    "effects": {
+      "3": {
+        "pulse": 15
+      },
+      "5": {
+        "pulseGain": 10
+      }
+    },
+    "sealedBy": "Armsman"
+  },
+  "Wanderer": {
+    "attribute": "Breath",
+    "bonuses": {
+      "3": "Your health regenerates 30% faster out of combat.",
+      "5": "You take 20% less fall damage."
+    },
+    "effects": {
+      "5": {
+        "fallResistance": 20
+      }
+    }
+  },
+  "Armsman": {
+    "attribute": "Sinew",
+    "bonuses": {
+      "3": "You deal 4% more posture damage.",
+      "5": "You deal 3% more damage."
+    },
+    "sealedBy": "Technician",
+    "effects": {
+      "3": {
+        "postureDamage": 4
+      },
+      "5": {
+        "damage": 3
+      }
+    }
+  },
+  "Bloodbound": {
+    "attribute": "Resolve",
+    "bonuses": {
+      "3": "+15 max blood.",
+      "5": "You bleed out 20% slower."
+    },
+    "sealedBy": "Contrarian",
+    "effects": {
+      "3": {
+        "blood": 15
+      }
+    }
+  },
+  "Hunter": {
+    "attribute": "Vitality",
+    "bonuses": {
+      "3": "You deal 3% more damage.",
+      "5": "You move 3% faster."
+    },
+    "sealedBy": "Fugitive",
+    "effects": {
+      "3": {
+        "damage": 3
+      },
+      "5": {
+        "speed": 3
+      }
+    }
+  },
+  "Tailwind": {
+    "attribute": "Breath",
+    "bonuses": {
+      "3": "You move 3% faster.",
+      "5": "You move a further 3% faster."
+    },
+    "effects": {
+      "3": {
+        "speed": 3
+      },
+      "5": {
+        "speed": 3
+      }
+    }
+  },
+  "Unbound": {
+    "attribute": null,
+    "bonuses": {}
+  },
+  "Kazekiri": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Kazekiri",
+    "alsoAvailableTo": [
+      "Swordsman",
+      "Wind Dancer"
+    ]
+  },
+  "Tideborn": {
+    "attribute": null,
+    "bonuses": {}
+  },
+  "Wind Dancer": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Wind Dancer"
+  },
+  "Stalker": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Stalker",
+    "alsoAvailableTo": [
+      "Two-Rivers",
+      "One Sea"
+    ]
+  },
+  "Two Rivers": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Two-Rivers",
+    "alsoAvailableTo": [
+      "One Sea"
+    ]
+  },
+  "One Sea": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "One Sea"
+  },
+  "Hero of Time": {
+    "attribute": "Resolve",
+    "bonuses": {
+      "3": "You move 3% faster.",
+      "5": "+15 max Pulse."
+    },
+    "effects": {
+      "3": {
+        "speed": 3
+      },
+      "5": {
+        "pulse": 15
+      }
+    }
+  },
+  "Survivor": {
+    "attribute": "Sinew",
+    "bonuses": {
+      "3": "Your health regenerates 20% faster out of combat.",
+      "5": "You shrug off 20% of new injuries."
+    },
+    "effects": {
+      "5": {
+        "injuryResistance": 20
+      }
+    },
+    "sealedBy": "Warmonger"
+  },
+  "Sunforged": {
+    "attribute": "Resolve",
+    "bonuses": {
+      "3": "Heat takes hold of you more slowly.",
+      "5": "You deal 3% more damage."
+    },
+    "effects": {
+      "5": {
+        "damage": 3
+      }
+    }
+  },
+  "Wintersworn": {
+    "attribute": null,
+    "bonuses": {},
+    "sealedBy": "Sunforged"
+  },
+  "Stonecleaver": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Stonecleaver",
+    "observedTogether": [
+      "Heart Path",
+      "Martial Pinnacle",
+      "Hollow Vessel"
+    ]
+  },
+  "Heart Path": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Heart Path"
+  },
+  "Hollow Vessel": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Hollow Vessel"
+  },
+  "Martial Pinnacle": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Martial Pinnacle"
+  },
+  "Windstep": {
+    "attribute": "Breath",
+    "bonuses": {
+      "3": "Your dodges have 0.03 seconds of extra invincibility.",
+      "5": "You can cancel a roll 0.03 seconds earlier."
+    },
+    "sealedBy": "Steadfast",
+    "thresholds": {
+      "Vivid": 15,
+      "Indelible": 40
+    }
+  },
+  "Wayfarer": {
+    "attribute": null,
+    "bonuses": {}
+  },
+  "Heaven-Defying Fist": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Heaven-Defying Fist",
+    "alsoAvailableTo": [
+      "Heaven's Equal"
+    ]
+  },
+  "Heaven's Equal": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Heaven's Equal"
+  },
+  "Way of Tomoe": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Way of Tomoe",
+    "alsoAvailableTo": [
+      "Ashina"
+    ]
+  },
+  "Ashina": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Ashina"
+  },
+  "Three Flowers": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Three Flowers Gather At the Summit"
+  },
+  "Shinobi": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Shinobi",
+    "alsoAvailableTo": [
+      "Shura"
+    ]
+  },
+  "Ouroboros": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Ouroboros",
+    "alsoAvailableTo": [
+      "Endless Coil"
+    ]
+  },
+  "Meridian Shattering Palm": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Meridian Shattering Palm",
+    "alsoAvailableTo": [
+      "Quintessent Sage"
+    ]
+  },
+  "Yasunori": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Yasunori",
+    "alsoAvailableTo": [
+      "Onmyoji"
+    ]
+  },
+  "Onmyoji": {
+    "attribute": null,
+    "bonuses": {},
+    "className": "Onmyoji"
+  },
+  "Kokori": {
+    "attribute": null,
+    "bonuses": {}
+  },
+  "Unconfirmed": {
+    "attribute": null,
+    "bonuses": {}
+  }
+}

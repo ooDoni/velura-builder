@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 336" preserveAspectRatio="none">
+  <!-- Standard inventory frame. Keep the projecting corner clasps, side
+       ornaments and centre seal while clearing the captured scene. -->
+  <path fill="white" d="
+    M 8 0 H 228 V 1 H 233 V 3 H 234 V 7.6 H 236 V 10 H 234
+    V 249 H 235 V 250.5 H 236 V 276 H 235 V 278 H 234
+    V 325 H 236 V 328 H 234 V 332 H 233 V 334 H 228 V 335 H 123
+    Q 122 336 119 336 H 117 Q 114 336 113 335
+    H 8 V 334 H 3 V 332 H 2 V 328 H 0 V 325 H 2
+    V 278 H 1 V 276 H 0 V 250.5 H 1 V 249 H 2
+    V 10 H 0 V 7.6 H 2 V 3 H 3 V 1 H 8 Z"/>
+</svg>

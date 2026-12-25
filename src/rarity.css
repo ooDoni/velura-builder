@@ -1,0 +1,78 @@
+/* Put the light under the text and art, inside the existing nine-slice trim.
+   Only frames with a documented or user-selected rarity participate. */
+@property --gleam-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 116deg;
+}
+@keyframes turn-gleam {
+  from { --gleam-angle: 116deg }
+  to { --gleam-angle: 476deg }
+}
+
+:where(
+  .equipment-stats > div, .wiki-entry, .wiki-card-list > a,
+  .remnant-row, .piece-button, .piece-detail,
+  .outfit-options button,
+  .gem-list :is(button, a), .weapon-option, .weapon-name, .hand-slot, .weapon-glance button,
+  .summary-hand, .summary-line
+)[data-tone] {
+  position: relative;
+  isolation: isolate;
+  --wash: #94887819;
+  --light: #f1dcb916;
+
+  &[data-tone="Uncommon"] { --wash: #34733355; --light: #9ed67528 }
+  &[data-tone="Rare"] { --wash: #37568775; --light: #86b9fe33 }
+  &[data-tone="Vivid"] { --wash: #145c595e; --light: #70dec448 }
+  &[data-tone="Path"] { --wash: #772d3759; --light: #f18b714a }
+  &[data-tone="Legendary"], &[data-tone="Indelible"] {
+    --wash: #8e204e91;
+    --light: #ff754b70;
+  }
+  &[data-tone="Mythic"] {
+    --wash: #321e7799;
+    --light: #c451f296;
+    --edge: #499aff86;
+  }
+  /* The game prints Unique titles in shifting colours. */
+  &[data-tone="Unique"] {
+    --wash: #5b275f8c;
+    --light: #ffcf6b7a;
+    --edge: #62e6d08c;
+  }
+  &::after {
+    content: '';
+    pointer-events: none;
+    position: absolute;
+    inset: 2px;
+    z-index: -1;
+    background:
+      linear-gradient(var(--gleam-angle, 116deg),
+        transparent 29%, var(--light) 49%, var(--edge, var(--light)) 51%, transparent 71%),
+      var(--wash);
+    box-shadow: inset 0 0 12px #06040880;
+    opacity: .78;
+    border-radius: inherit;
+  }
+  &:is(:hover, :focus-within, [aria-pressed="true"])::after { opacity: 1 }
+  &:is(.hand-slot, .wiki-entry, .wiki-card-list > a, .remnant-row)::after {
+    inset: 4px;
+  }
+
+  /* Keep long lists quiet. Only high tiers turn on their own. */
+  @media (prefers-reduced-motion: no-preference) {
+    &:is([data-tone="Legendary"], [data-tone="Indelible"], [data-tone="Mythic"], [data-tone="Unique"],
+        :hover, :focus-within)::after {
+      animation: turn-gleam 7s linear infinite;
+    }
+    &:nth-child(3n+2)::after {
+      animation-delay: -2s;
+      animation-duration: 8s;
+    }
+    &:nth-child(3n)::after {
+      animation-delay: -4.4s;
+      animation-direction: reverse;
+    }
+  }
+}

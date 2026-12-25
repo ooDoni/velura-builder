@@ -1,0 +1,630 @@
+[
+  {
+    "name": "Fledgling",
+    "tree": "Noctari",
+    "kind": "Ability",
+    "description": "You know Feed. Drink from a knocked player to steal their Pulse and some of their blood. Every Noctari gift sleeps while your Pulse is below 25. Sinew and Resolve rise. Akuro keeps count of every throat at Where the Moon Drinks. Pray at any shrine and the way is there.",
+    "url": "https://trello.com/c/YUxLgeSQ"
+  },
+  {
+    "name": "Crimson Thirst",
+    "tree": "Noctari",
+    "kind": "Passive",
+    "description": "While you hold at least 25 Pulse, your hits on players restore 2 blood during the day and 3 at night.",
+    "url": "https://trello.com/c/YUxLgeSQ"
+  },
+  {
+    "name": "Pale Blood",
+    "tree": "Noctari",
+    "kind": "Passive",
+    "description": "Survive 20 days. While you hold at least 25 Pulse, you bleed less and regain blood faster out of combat (25% for Purebred, 50% otherwise). The cold can no longer frostbite you, and burns deal 10% less damage.",
+    "url": "https://trello.com/c/YUxLgeSQ"
+  },
+  {
+    "name": "Feast",
+    "tree": "Noctari",
+    "kind": "Passive",
+    "description": "Feed 50 times. You can now use Feed on a standing foe, vanishing into them as you feast.",
+    "url": "https://trello.com/c/YUxLgeSQ"
+  },
+  {
+    "name": "Nightborn",
+    "tree": "Noctari",
+    "kind": "Growth",
+    "description": "Reach Canto 8 and feed on 10 different players at night. Sinew and Resolve rise again.",
+    "url": "https://trello.com/c/YUxLgeSQ"
+  },
+  {
+    "name": "Night Sovereign",
+    "tree": "Noctari",
+    "kind": "Passive",
+    "description": "Reach the last level and feed on 12 different players at night. While you hold at least 25 Pulse, your Pulse refills 50% faster and Feed heals twice as much. Sinew and Resolve rise once more.",
+    "url": "https://trello.com/c/YUxLgeSQ"
+  },
+  {
+    "name": "Born with · Auren",
+    "tree": "Auren",
+    "kind": "Innate",
+    "description": "Every attribute counts 5 higher. +10 max posture.",
+    "url": "https://trello.com/c/z4vuXr0m"
+  },
+  {
+    "name": "Unbroken Will",
+    "tree": "Auren",
+    "kind": "Passive",
+    "description": "Survive 5 days. Your posture grows and injuries find you less often.",
+    "url": "https://trello.com/c/z4vuXr0m"
+  },
+  {
+    "name": "Iron Will",
+    "tree": "Auren",
+    "kind": "Ability",
+    "description": "Deal 30,000 total damage. Your roar transfers your posture to nearby enemies. They take more damage and you take less. 20 second cooldown.",
+    "url": "https://trello.com/c/z4vuXr0m"
+  },
+  {
+    "name": "Unbroken Resolve",
+    "tree": "Auren",
+    "kind": "Passive",
+    "description": "Reach an Ultra class or Double Super and defeat 50 enemies. The first time someone tries to grip you each life, your will blasts them away.",
+    "url": "https://trello.com/c/z4vuXr0m"
+  },
+  {
+    "name": "Born with · Zora",
+    "tree": "Zora",
+    "kind": "Innate",
+    "description": "You swim a little faster, hold your breath longer and bleed 10% less. When struck while swimming, you take 10% less damage for 6 seconds.",
+    "url": "https://trello.com/c/zfC4Rq3u"
+  },
+  {
+    "name": "Tideborn",
+    "tree": "Zora",
+    "kind": "Passive",
+    "description": "Survive 10 days. You swim a little faster and bleed more slowly.",
+    "url": "https://trello.com/c/zfC4Rq3u"
+  },
+  {
+    "name": "Undertow",
+    "tree": "Zora",
+    "kind": "Passive",
+    "description": "Land 80 successful parries. You swim a little faster, and your hits while swimming slow the target by 15% for 2 seconds.",
+    "url": "https://trello.com/c/zfC4Rq3u"
+  },
+  {
+    "name": "Riptide",
+    "tree": "Zora",
+    "kind": "Ability",
+    "description": "Defeat 60 enemies.",
+    "url": "https://trello.com/c/zfC4Rq3u"
+  },
+  {
+    "name": "Voice of the Deep",
+    "tree": "Zora",
+    "kind": "Ability",
+    "description": "Reach a Super Class.",
+    "url": "https://trello.com/c/zfC4Rq3u"
+  },
+  {
+    "name": "Born with · Onari",
+    "tree": "Onari",
+    "kind": "Innate",
+    "description": "+10 max health. Fear wears off you 30% faster.",
+    "url": "https://trello.com/c/1ZyLaLPC"
+  },
+  {
+    "name": "Scarless",
+    "tree": "Onari",
+    "kind": "Growth",
+    "description": "Your M1s and charged attacks deal 10% more damage, but your skills deal 10% less. Sinew and Resolve rise.",
+    "url": "https://trello.com/c/1ZyLaLPC"
+  },
+  {
+    "name": "Oni Constitution",
+    "tree": "Onari",
+    "kind": "Passive",
+    "description": "Survive 20 days. The oni blood thickens and your body grows tougher.",
+    "url": "https://trello.com/c/1ZyLaLPC"
+  },
+  {
+    "name": "Scarred",
+    "tree": "Onari",
+    "kind": "Growth",
+    "description": "Reach Canto 1, defeat 25 enemies and take 10,000 total damage. The first scars teach the first lesson.",
+    "url": "https://trello.com/c/1ZyLaLPC"
+  },
+  {
+    "name": "Demon's Howl",
+    "tree": "Onari",
+    "kind": "Ability",
+    "description": "Briefly freeze everyone in front of you. Blocking stops the howl at first. It grows stronger as you advance. Trello lists a Super class requirement and a 13-second cooldown.",
+    "url": "https://trello.com/c/1ZyLaLPC"
+  },
+  {
+    "name": "Unyielding",
+    "tree": "Onari",
+    "kind": "Passive",
+    "description": "Reach Canto 4 and defeat 50 enemies. When your guard breaks, you cannot be knocked down for 3 seconds.",
+    "url": "https://trello.com/c/1ZyLaLPC"
+  },
+  {
+    "name": "Horned",
+    "tree": "Onari",
+    "kind": "Growth",
+    "description": "Reach Canto 8, defeat 150 enemies and deal 20,000 total damage. Your horns come in full. Demon's Howl freezes for 1.2 seconds and recharges sooner. Sinew and Resolve rise again.",
+    "url": "https://trello.com/c/1ZyLaLPC"
+  },
+  {
+    "name": "Oni's Wrath",
+    "tree": "Onari",
+    "kind": "Passive",
+    "description": "When a heavy hit lands on you, your next 2 hits within 6 seconds deal 8% more damage. Once every 10 seconds.",
+    "url": "https://trello.com/c/1ZyLaLPC"
+  },
+  {
+    "name": "Forged in Strife",
+    "tree": "Onari",
+    "kind": "Growth",
+    "description": "Unlock requirements differ between two in-game screens. The progress tracker shows Canto 17, 50,000 damage dealt and 400 enemies defeated. The growth description lists the last level, 12,500 damage dealt and 200 enemies defeated. Demon's Howl freezes for 1.6 seconds and deals heavy posture damage when blocked. Your M1 finishers and charged attacks deal 15% more posture damage. Brutal Strength no longer reduces your skill damage. Every 10 enemies you defeat after unlocking this trait grant +1 max health, up to +20. Sinew and Resolve rise once more.",
+    "url": "https://trello.com/c/1ZyLaLPC"
+  },
+  {
+    "name": "Burnt Blood",
+    "tree": "Onari",
+    "kind": "Passive",
+    "trelloOnly": true,
+    "description": "You take 15% less damage from burns, and fear wears off sooner.",
+    "url": "https://trello.com/c/1ZyLaLPC"
+  },
+  {
+    "name": "Smoulder",
+    "tree": "Onari",
+    "kind": "Passive",
+    "trelloOnly": true,
+    "description": "Demon's Howl holds staggered foes and foes with broken guards for 0.2 seconds longer.",
+    "url": "https://trello.com/c/1ZyLaLPC"
+  },
+  {
+    "name": "Born with · Scalen",
+    "tree": "Scalen",
+    "kind": "Innate",
+    "description": "You gather Pulse 10% faster.",
+    "url": "https://trello.com/c/YTU7J2FP"
+  },
+  {
+    "name": "Blood of the Sky",
+    "tree": "Scalen",
+    "kind": "Passive",
+    "description": "Survive 5 days. When a fall would hurt you, your body automatically spends Pulse to soften the impact.",
+    "url": "https://trello.com/c/YTU7J2FP"
+  },
+  {
+    "name": "The Weight of the Sky",
+    "tree": "Scalen",
+    "kind": "Passive",
+    "description": "Find the 5 perches marked by your ancestors' claws. Leap from each and land with Pulse reinforcement. Your reinforcement builds faster and absorbs more than twice as much fall damage.",
+    "url": "https://trello.com/c/YTU7J2FP"
+  },
+  {
+    "name": "Pulse Infusion",
+    "tree": "Scalen",
+    "kind": "Passive",
+    "description": "Stay reinforced in the air for 3 seconds without running out of Pulse. The more Pulse you hold, the less damage you take, up to 15% less at full Pulse.",
+    "url": "https://trello.com/c/YTU7J2FP"
+  },
+  {
+    "name": "The First Glide",
+    "tree": "Scalen",
+    "kind": "Passive",
+    "description": "Fall from the frozen waterfall behind Dragon's Rest. Hold your Pulse all the way down and survive the landing. You can spend Pulse in the air to glide.",
+    "url": "https://trello.com/c/YTU7J2FP"
+  },
+  {
+    "name": "Dragon Fang",
+    "tree": "Scalen",
+    "kind": "Ability",
+    "description": "Reach a Super Class, then return to the elder at Dragon's Rest. Leap and slam a fang of force into the ground ahead. 18 second cooldown.",
+    "url": "https://trello.com/c/YTU7J2FP"
+  },
+  {
+    "name": "Born with · Elorin",
+    "tree": "Elorin",
+    "kind": "Innate",
+    "description": "Your paraglider flies 25% faster and turns more sharply.",
+    "url": "https://trello.com/c/WX9P0Pji"
+  },
+  {
+    "name": "Windborne",
+    "tree": "Elorin",
+    "kind": "Passive",
+    "description": "Your paraglider flies 25% faster and turns more sharply.",
+    "url": "https://trello.com/c/WX9P0Pji"
+  },
+  {
+    "name": "Elven Senses",
+    "tree": "Elorin",
+    "kind": "Passive",
+    "description": "Survive 10 days. Your parry window is a little longer and your posture recovers 10% faster.",
+    "url": "https://trello.com/c/WX9P0Pji"
+  },
+  {
+    "name": "Keen Eye",
+    "tree": "Elorin",
+    "kind": "Passive",
+    "description": "Land 120 successful parries. Your parries deal 10% more posture damage to the attacker.",
+    "url": "https://trello.com/c/WX9P0Pji"
+  },
+  {
+    "name": "Sylvan Grace",
+    "tree": "Elorin",
+    "kind": "Ability",
+    "description": "Defeat 3 enemies with your fairy or lantern summoned. A glowing flower answers every blade you turn aside.",
+    "url": "https://trello.com/c/WX9P0Pji"
+  },
+  {
+    "name": "Evergreen",
+    "tree": "Elorin",
+    "kind": "Passive",
+    "description": "Dash a total of 3,500 studs. When Sylvan Grace blooms, you recover half its cooldown.",
+    "url": "https://trello.com/c/WX9P0Pji"
+  },
+  {
+    "name": "Moonlit Grace",
+    "tree": "Elorin",
+    "kind": "Passive",
+    "description": "Reach a Super Class. You hold 1 more spell charge, and your spells recharge 10% faster.",
+    "url": "https://trello.com/c/WX9P0Pji"
+  },
+  {
+    "name": "Fickle Stars",
+    "tree": "Elorin",
+    "kind": "Passive",
+    "description": "Your M1s and criticals can call down a star, once every 20 seconds. Red: your next skill within 8 seconds deals 25% more damage. White: you move 15% faster for 10 seconds. Wild: your target burns, slows, bleeds or is poisoned.",
+    "url": "https://trello.com/c/WX9P0Pji"
+  },
+  {
+    "name": "Wild Sky",
+    "tree": "Elorin",
+    "kind": "Passive",
+    "description": "The wild star has four faces. Meet them all.",
+    "url": "https://trello.com/c/WX9P0Pji"
+  },
+  {
+    "name": "Born with · Kokori",
+    "tree": "Kokori",
+    "kind": "Innate",
+    "description": "Your dodges grant 0.03 seconds of extra invincibility.",
+    "url": "https://trello.com/c/iaUSqpMv"
+  },
+  {
+    "name": "Featherlight",
+    "tree": "Kokori",
+    "kind": "Passive",
+    "description": "Survive 12 days. You barely feel a fall and get back up from knockdowns 0.5 seconds sooner.",
+    "url": "https://trello.com/c/iaUSqpMv"
+  },
+  {
+    "name": "Glade Dance",
+    "tree": "Kokori",
+    "kind": "Passive",
+    "description": "Dash a total of 3,000 studs. Every attack you dodge relieves 4 posture and makes you move 8% faster for 1.5 seconds.",
+    "url": "https://trello.com/c/iaUSqpMv"
+  },
+  {
+    "name": "Fairy Dust",
+    "tree": "Kokori",
+    "kind": "Ability",
+    "description": "Defeat 80 enemies. Your party moves and strikes faster, while enemies slow down and become more vulnerable.",
+    "url": "https://trello.com/c/iaUSqpMv"
+  },
+  {
+    "name": "Fae Blessing",
+    "tree": "Kokori",
+    "kind": "Passive",
+    "description": "Reach a Super Class and defeat 200 enemies. Fairy Dust lasts 2 seconds longer.",
+    "url": "https://trello.com/c/iaUSqpMv"
+  },
+  {
+    "name": "Born with · Iwaru",
+    "tree": "Iwaru",
+    "kind": "Innate",
+    "description": "+15 max health.",
+    "url": "https://trello.com/c/SaRSZ1px"
+  },
+  {
+    "name": "Stoneskin",
+    "tree": "Iwaru",
+    "kind": "Passive",
+    "description": "Survive 10 days. Your rocky hide hardens, making you sturdier and more resistant to injuries.",
+    "url": "https://trello.com/c/SaRSZ1px"
+  },
+  {
+    "name": "Rock Shell",
+    "tree": "Iwaru",
+    "kind": "Passive",
+    "description": "Deal 15,000 total damage. Hits from behind deal 2% less damage, even beyond the damage reduction cap.",
+    "url": "https://trello.com/c/SaRSZ1px"
+  },
+  {
+    "name": "Boulder Roll",
+    "tree": "Iwaru",
+    "kind": "Ability",
+    "description": "Dash a total of 3,000 studs. Roll as a boulder and pounce on the enemy you hit. The body slam also hits nearby enemies (23 Dec 2026 patch).",
+    "url": "https://trello.com/c/SaRSZ1px"
+  },
+  {
+    "name": "Born with · Mazari",
+    "tree": "Mazari",
+    "kind": "Innate",
+    "description": "Heat affects you 25% less. Your burns deal 6% more damage and drain your targets' Pulse.",
+    "url": "https://trello.com/c/kEOttrem"
+  },
+  {
+    "name": "Born of the Gate",
+    "tree": "Mazari",
+    "kind": "Ability",
+    "description": "You start with Gate, which lets you teleport to any shrine on the map. Your burns deal 6% more damage and drain your targets' Pulse.",
+    "url": "https://trello.com/c/kEOttrem"
+  },
+  {
+    "name": "Infernal Blood",
+    "tree": "Mazari",
+    "kind": "Passive",
+    "description": "Survive 6 days. You gather Pulse faster and your burns deal 10% more damage.",
+    "url": "https://trello.com/c/kEOttrem"
+  },
+  {
+    "name": "Hellbrand",
+    "tree": "Mazari",
+    "kind": "Passive",
+    "description": "Set 20 enemies on fire. Your criticals and M1 finishers set the target alight for 3 seconds, once every 6 seconds per target. Hellbrand raises Ruby’s chance to ignite on hit from 12% to 33%.",
+    "url": "https://trello.com/c/kEOttrem"
+  },
+  {
+    "name": "Hellmouth",
+    "tree": "Mazari",
+    "kind": "Passive",
+    "description": "Reach the last Canto and deal 1,000 burn damage. Enemies burning from your fire cannot recover posture and deal 10% less damage to you. Your burns deal 20% more damage.",
+    "url": "https://trello.com/c/kEOttrem"
+  },
+  {
+    "name": "Fireborn",
+    "tree": "Mazari",
+    "kind": "Passive",
+    "description": "Nothing can set you alight.",
+    "url": "https://trello.com/c/kEOttrem"
+  },
+  {
+    "name": "Yòuhǔ",
+    "tree": "Shízhī-hǔ",
+    "kind": "Growth",
+    "description": "The cub stage. Breath and Sinew rise.",
+    "url": "https://trello.com/c/ZF44A1g5"
+  },
+  {
+    "name": "Sǐwáng Yángguāng",
+    "tree": "Shízhī-hǔ",
+    "kind": "Passive",
+    "description": "Dead Sun. Shake off a fire status the moment it lands on you. Once every 15 seconds.",
+    "url": "https://trello.com/c/ZF44A1g5"
+  },
+  {
+    "name": "Lièhǔ",
+    "tree": "Shízhī-hǔ",
+    "kind": "Growth",
+    "description": "Reach Canto 8 and earn 3 hunt marks by bringing in bounties or slaying bosses with more than 1,000 health. Scalens and bosses with more than 5,000 health count for 3. Breath and Sinew rise again.",
+    "url": "https://trello.com/c/ZF44A1g5"
+  },
+  {
+    "name": "Fang Lock",
+    "tree": "Shízhī-hǔ",
+    "kind": "Ability",
+    "description": "Dash onto a foe, circle them and pounce off their body. Damage: 10 (21 Dec 2026 patch).",
+    "url": "https://trello.com/c/ZF44A1g5"
+  },
+  {
+    "name": "Pīkāi",
+    "tree": "Shízhī-hǔ",
+    "kind": "Passive",
+    "description": "Reach Canto 17 and earn 6 hunt marks on bounties or bosses with more than 2,000 health. Counters and hits from moves outside your class leave the enemy 5% weaker to fire.",
+    "url": "https://trello.com/c/ZF44A1g5"
+  },
+  {
+    "name": "Tàiyáng Kuángxǐ",
+    "tree": "Shízhī-hǔ",
+    "kind": "Passive",
+    "description": "Reach the last level and earn 9 hunt marks on bounties or bosses with more than 2,000 health. The Ancestor Mask stays on for 30 seconds. Cooldown: 10 seconds (21 Dec 2026 patch).",
+    "url": "https://trello.com/c/ZF44A1g5"
+  },
+  {
+    "name": "Born with · Enkari",
+    "tree": "Enkari",
+    "kind": "Innate",
+    "description": "+5 Breath.",
+    "url": "https://trello.com/c/RmtEXf7q"
+  },
+  {
+    "name": "Stone Monkey",
+    "tree": "Enkari",
+    "kind": "Growth",
+    "description": "Born from the mountain. Sinew and Breath rise.",
+    "url": "https://trello.com/c/RmtEXf7q"
+  },
+  {
+    "name": "Stone-born",
+    "tree": "Enkari",
+    "kind": "Passive",
+    "description": "Survive 20 days. You take less fall damage and your guard holds longer.",
+    "url": "https://trello.com/c/RmtEXf7q"
+  },
+  {
+    "name": "Fiery Golden Eyes",
+    "tree": "Enkari",
+    "kind": "Passive",
+    "description": "Land 30 parries. You stay invincible a little longer when you dodge.",
+    "url": "https://trello.com/c/RmtEXf7q"
+  },
+  {
+    "name": "Great Sage",
+    "tree": "Enkari",
+    "kind": "Growth",
+    "description": "Reach Canto 13 and dash a total of 4,000 studs. Sinew and Breath rise again.",
+    "url": "https://trello.com/c/RmtEXf7q"
+  },
+  {
+    "name": "Seventy-Two Transformations",
+    "tree": "Enkari",
+    "kind": "Ability",
+    "description": "Turn into a swallow and dart a short way in any direction. Nothing can lock on to you during the dart.",
+    "url": "https://trello.com/c/RmtEXf7q"
+  },
+  {
+    "name": "Equal to Heaven",
+    "tree": "Enkari",
+    "kind": "Growth",
+    "description": "Reach the last level and earn 6 hunt marks by bringing in bounties or slaying bosses with more than 2,000 health. Bosses with more than 5,000 health count for 2. You gain the golden circlet, and Sinew and Breath rise once more.",
+    "url": "https://trello.com/c/RmtEXf7q"
+  },
+  {
+    "name": "Swallow’s Ambush",
+    "tree": "Enkari",
+    "kind": "Passive",
+    "description": "Reach Equal to Heaven and defeat 150 enemies. Seventy-Two Transformations holds 2 charges, and the first hit you land within 2 seconds of the dart breaks guard.",
+    "url": "https://trello.com/c/RmtEXf7q"
+  },
+  {
+    "name": "Born with · Wukari",
+    "tree": "Wukari",
+    "kind": "Innate",
+    "description": "+5 Breath."
+  },
+  {
+    "name": "Stone Monkey",
+    "tree": "Wukari",
+    "kind": "Growth",
+    "description": "Born from the mountain. Sinew and Breath rise."
+  },
+  {
+    "name": "Fiery Golden Eyes",
+    "tree": "Wukari",
+    "kind": "Passive",
+    "description": "Land 10 parries while burning. Your dodges keep you invulnerable a little longer."
+  },
+  {
+    "name": "Stone-born",
+    "tree": "Wukari",
+    "kind": "Passive",
+    "description": "Survive 12 days. You take less fall damage and your guard holds longer."
+  },
+  {
+    "name": "Great Sage",
+    "tree": "Wukari",
+    "kind": "Growth",
+    "description": "Reach Canto 13 and pray at 6 different shrines. Sinew and Breath rise again."
+  },
+  {
+    "name": "Seventy-Two Transformations",
+    "tree": "Wukari",
+    "kind": "Ability",
+    "description": "Turn into a swallow and dart a short way in any direction. Nothing can lock on to you during the dart."
+  },
+  {
+    "name": "Equal to Heaven",
+    "tree": "Wukari",
+    "kind": "Growth",
+    "description": "Reach the last level and defeat the Sword Monkey as the Great Sage. You gain the golden circlet, and Sinew and Breath rise once more."
+  },
+  {
+    "name": "Swallow's Ambush",
+    "tree": "Wukari",
+    "kind": "Passive",
+    "description": "Reach Equal to Heaven and defeat 150 enemies. Seventy-Two Transformations holds 2 charges. The first hit you land within 2 seconds of the dart breaks guard."
+  },
+  {
+    "name": "Born with · Navari",
+    "tree": "Navari",
+    "kind": "Innate",
+    "description": "You can eat raw herbs and mushrooms.",
+    "url": "https://trello.com/c/CkeUfxMF"
+  },
+  {
+    "name": "Foxsense",
+    "tree": "Navari",
+    "kind": "Passive",
+    "description": "Survive 5 days. Fox instincts sharpen your dodges.",
+    "url": "https://trello.com/c/CkeUfxMF"
+  },
+  {
+    "name": "Fleetfooted",
+    "tree": "Navari",
+    "kind": "Passive",
+    "description": "Dash a total of 3,000 studs. Your Breath rises by 10.",
+    "url": "https://trello.com/c/CkeUfxMF"
+  },
+  {
+    "name": "Trickster",
+    "tree": "Navari",
+    "kind": "Passive",
+    "description": "Land 100 successful parries. Your afterimages grow faint, making your dodges harder to read.",
+    "url": "https://trello.com/c/CkeUfxMF"
+  },
+  {
+    "name": "Spirit Fire",
+    "tree": "Navari",
+    "kind": "Ability",
+    "description": "Land 50 grips.",
+    "url": "https://trello.com/c/CkeUfxMF"
+  },
+  {
+    "name": "Born with · Verdan",
+    "tree": "Verdan",
+    "kind": "Innate",
+    "description": "Plants you pick yield twice as much.",
+    "url": "https://trello.com/c/fSGkFpmU"
+  },
+  {
+    "name": "Rootborn",
+    "tree": "Verdan",
+    "kind": "Passive",
+    "description": "Survive 10 days. Your roots take hold and your wounds close faster.",
+    "url": "https://trello.com/c/fSGkFpmU"
+  },
+  {
+    "name": "Deep Roots",
+    "tree": "Verdan",
+    "kind": "Passive",
+    "description": "Accumulate 300 weapon EXP. Your poison deals 30% more damage, and anyone who strikes your block has a 25% chance to poison themselves on your roots.",
+    "url": "https://trello.com/c/fSGkFpmU"
+  },
+  {
+    "name": "Regrowth",
+    "tree": "Verdan",
+    "kind": "Passive",
+    "description": "Defeat 40 enemies. Burrow heals you for 2 more health every second.",
+    "url": "https://trello.com/c/fSGkFpmU"
+  },
+  {
+    "name": "Kodama's Roots",
+    "tree": "Verdan",
+    "kind": "Ability",
+    "description": "Reach a Super Class. Roots travel underground and vines burst up under the enemy.",
+    "url": "https://trello.com/c/fSGkFpmU"
+  },
+  {
+    "name": "Clockwork Frame",
+    "tree": "Zenari",
+    "kind": "Passive",
+    "description": "You resist poison."
+  },
+  {
+    "name": "Reforged Frame",
+    "tree": "Zenari",
+    "kind": "Passive",
+    "description": "You are immune to poison, resist lightning and never run out of blood."
+  },
+  {
+    "name": "Overwind",
+    "tree": "Zenari",
+    "kind": "Ability",
+    "description": "Survive 10 days. Wind your spring past its limit to deal more damage and move faster for 3 seconds, plus 1 second for every day survived after that, up to 13 seconds. When it runs down, you are slower and deal less damage for a few seconds."
+  }
+]

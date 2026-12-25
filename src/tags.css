@@ -1,0 +1,199 @@
+.build-form .field {
+  margin-block: 12px;
+}
+
+.build-form .field textarea {
+  min-height: 66px;
+}
+
+.build-form .modal-actions {
+  margin-top: 15px;
+}
+
+.tag-heading,
+.tag-filter,
+.tag-list {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tag-heading {
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.tag-heading small,
+.tag-filter small,
+.tag-editor .tag-list > span {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.tag-heading small {
+  font-variant-numeric: tabular-nums;
+}
+
+.tag-list {
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.tag-editor .tag-list {
+  margin: 6px 0 9px;
+  min-height: 27px;
+}
+
+.tag-browser {
+  display: grid;
+  grid-template-columns: 126px minmax(0, 1fr);
+  align-items: start;
+  background: #0908078c;
+  border: 1px solid var(--line);
+  box-shadow: inset 0 0 0 2px #090807bd;
+  padding: 6px;
+  gap: 10px;
+}
+
+.tag-groups {
+  display: grid;
+  gap: 1px;
+  padding-right: 6px;
+  border-right: 1px solid var(--line-dim);
+}
+
+.tag-groups button {
+  min-height: 26px;
+  padding: 2px 8px;
+  color: #c6c0b3;
+  text-align: left;
+  font-size: 14px;
+  border: 1px solid transparent;
+}
+
+.tag-groups button[aria-pressed='true'] {
+  color: var(--bright);
+  border-color: #8a7851;
+  background: linear-gradient(100deg, #382f1f, #211d16);
+}
+
+.tag-presets {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  padding: 3px 3px 3px 0;
+}
+
+.tag-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 27px;
+  padding: 4px 7px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.1;
+  color: #d0c9bd;
+  border: 1px solid var(--line);
+  background: #211f1e;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.tag-presets .tag-button {
+  min-height: 37px;
+  padding-inline: 4px;
+}
+
+.tag-button:hover:not(:disabled),
+.tag-groups button:hover {
+  border-color: var(--border);
+  background-color: #2c2923;
+}
+
+.tag-button[aria-pressed='true'],
+.tag-editor .tag-list .tag-button {
+  color: var(--bright);
+  background: linear-gradient(#393224, #292419);
+  border-color: #af995f;
+  box-shadow: inset 0 0 0 2px #17140fd9;
+}
+
+.tag-filter {
+  margin-top: 16px;
+  gap: 12px;
+}
+
+.tag-filter small {
+  white-space: nowrap;
+}
+
+.tag-filter .choice {
+  max-width: 230px;
+}
+
+.saved-grid .tag-list {
+  margin-top: 4px;
+}
+
+.saved-grid .tag-button {
+  min-height: 25px;
+  font-size: 13px;
+}
+
+@media (max-width: 615px) {
+  .tag-browser {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+
+  .tag-groups {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border: none;
+    border-bottom: 1px solid var(--line-dim);
+    padding: 0 0 6px;
+  }
+
+  .tag-groups button {
+    min-height: 34px;
+    text-align: center;
+    padding: 1px;
+    font-size: 13px;
+  }
+
+  .tag-presets {
+    padding: 0;
+    gap: 4px;
+  }
+
+  .tag-presets .tag-button {
+    font-size: 13px;
+    min-height: 36px;
+    padding: 3px;
+    gap: 2px;
+  }
+
+  .tag-list .tag-button {
+    min-height: 32px;
+    font-size: 14px;
+  }
+
+  .tag-editor .tag-list {
+    min-height: 32px;
+  }
+}
+
+@media (max-width: 364px) {
+  .tag-groups {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .tag-presets {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-height: 196px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) transparent;
+  }
+}

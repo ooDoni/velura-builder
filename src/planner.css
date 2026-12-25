@@ -1,0 +1,805 @@
+/* Keep the controls still when a tab needs a wider work area. */
+.builder {
+  width: 100%;
+  max-width: 840px;
+}
+.builder > .builder-tools,
+.builder > .character,
+.builder > .level {
+  width: min(100%, 556px);
+  margin-inline: auto;
+}
+.site-header {
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  width: min(94%, 840px);
+  margin: 0 auto 20px;
+  padding: 16px 2px 15px;
+  gap: 15px;
+}
+.site-header::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #9989639e 12%, #b4a67a9e 88%, transparent);
+}
+.site-header nav {
+  width: auto;
+  gap: 5px;
+  align-self: stretch;
+  padding: 0;
+}
+.site-header nav::after {
+  display: none;
+}
+.site-header nav button,
+.site-header nav a {
+  position: relative;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 0 13px;
+}
+.site-header nav button.active:after {
+  content: '';
+  height: 1px;
+  bottom: 1px;
+  position: absolute;
+  left: 20%;
+  right: 20%;
+  background: #d1be86;
+  box-shadow: 0 0 6px #ce9e5277;
+}
+.brand {
+  margin: 0 0 0 9px;
+  padding: 0;
+}
+.brand .wordmark {
+  width: 133px;
+}
+.brand span {
+  margin: 5px 0 0;
+  letter-spacing: 4px;
+  font-size: 10px;
+  gap: 6px;
+}
+.brand span:before,
+.brand span:after {
+  width: 24px;
+}
+.brand .moon-emblem {
+  width: 23px;
+  right: -20px;
+  top: -3px;
+}
+.panel {
+  background: linear-gradient(108deg, #141314f7 0%, #141313f7 44%, #0f0e0ffe 85%, #151414f7 100%);
+  border-color: #a5936c;
+  box-shadow:
+    0 0 0 1px #0a0a08,
+    0 0 0 2px #524736,
+    0 3px 14px #0009,
+    inset 0 0 0 2px #0e0d0d,
+    inset 0 0 0 3px #7b7157;
+}
+.panel > .corners,
+.modal-inner > .corners {
+  inset: -5px;
+  filter: drop-shadow(0 1px 1px #0006);
+}
+.corners i {
+  background-image: url(/art/filigree.svg);
+  width: 32px;
+  height: 32px;
+}
+.character > .corners {
+  filter: grayscale(0.9) brightness(1.18) drop-shadow(0 1px 1px #0008);
+}
+.character {
+  background: linear-gradient(115deg, #111011fa, #0e0d0ded 47%, #121112f7);
+  border-color: #a8a194;
+  box-shadow:
+    0 0 0 1px #0a0a08,
+    0 0 0 2px #393734,
+    0 3px 14px #0009,
+    inset 0 0 0 2px #0e0d0d,
+    inset 0 0 0 3px #57534d;
+  padding: 18px 21px;
+}
+.toolbar {
+  padding: 9px 12px;
+  justify-content: space-between;
+  gap: 8px;
+}
+.toolbar .btn {
+  font: 600 14px 'Source Sans 3';
+  height: 30px;
+}
+.toolbar .fresh {
+  margin-right: auto;
+}
+.toolbar button:not(.btn):hover {
+  color: #ffe9a2;
+}
+.toolbar .history {
+  margin-inline: 6px;
+  border-inline: 1px solid #a69a712e;
+  padding: 0 11px;
+}
+.toolbar .primary {
+  background: linear-gradient(#49391e, #2e2618);
+  color: #faeac2;
+}
+.editor-tabs {
+  grid-template-columns: 0.9fr 0.86fr 1.2fr 1.05fr 1.04fr;
+  gap: 4px;
+  margin: 12px auto 16px;
+}
+.editor-tabs button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid #796f54;
+  background: linear-gradient(#1b1a1cee, #121112f7);
+  height: 36px;
+  font-size: 14px;
+  color: #d2c9b6;
+}
+.editor-tabs button svg {
+  color: #b4a98e;
+}
+.editor-tabs button.active {
+  color: #ffe9ad;
+  border-color: #cbb477;
+  background: linear-gradient(0deg, #483b22, #211d16);
+}
+.editor-tabs button.active svg,
+.section-link:hover {
+  color: #f5d793;
+}
+.editor-tabs button.active {
+  box-shadow: 0 0 7px #dcb35c27;
+}
+.btn:before,
+.btn:after,
+.editor-tabs button:before,
+.editor-tabs button:after,
+.choice:before,
+.choice:after,
+.search:before,
+.search:after {
+  background-size: 14px;
+}
+.rule {
+  position: relative;
+  height: 1px;
+  background: linear-gradient(90deg, #ad9c8070, #8e83664a 86%, #89765331);
+}
+.rule:before,
+.rule:after {
+  content: '';
+  position: absolute;
+  top: -1.5px;
+  width: 3px;
+  height: 3px;
+  transform: rotate(45deg);
+  border: 1px solid #9f906f;
+  background: #101010;
+}
+.rule:before {
+  left: 0;
+}
+.rule:after {
+  right: 0;
+  opacity: 0.55;
+}
+.section-title h2 {
+  color: #e8e2d6;
+  font-size: 14px;
+  letter-spacing: 0.22px;
+}
+.character .section-title {
+  margin-top: 11px;
+}
+.character .karma .section-title {
+  margin-top: 0;
+}
+.character .rule {
+  filter: saturate(0.5);
+}
+.name-btn i {
+  max-width: 115px;
+}
+.name-btn {
+  padding-bottom: 3px;
+}
+.sheet-info .identity-row,
+.karma > div {
+  max-width: 232px;
+}
+.ability-link {
+  margin-right: 6%;
+}
+.canto {
+  margin-right: 9%;
+  top: 4px;
+}
+.attribute:focus-within .att-icon,
+.attribute:hover .att-icon {
+  filter: brightness(1.2);
+}
+.piece-icon .corners i {
+  background-image: url(/art/bracket.svg);
+  width: 18px;
+  height: 18px;
+}
+.loadout-glance {
+  display: grid;
+  grid-template-columns: 2.34fr 1fr;
+  gap: 18px;
+  align-items: stretch;
+  margin-top: 3px;
+}
+.section-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: #c4b89f;
+  font-size: 13px;
+}
+.weapon-glance {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 8px;
+}
+.weapon-glance > b {
+  color: #c6bfb4;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+.weapon-glance button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  flex: 1;
+  color: #b8b1a3;
+  border: 1px solid #635d4d;
+  background: #1a1919;
+  box-shadow:
+    inset 0 0 0 2px #0e0d0e,
+    inset 0 0 0 3px #4e493d;
+  font-size: 13px;
+  padding: 6px 12px;
+}
+.weapon-glance button:hover {
+  background: #2a261f;
+  border-color: #b4a783;
+}
+.weapon-glance svg {
+  margin-bottom: 3px;
+  color: #a89e87;
+}
+.weapon-glance small {
+  color: #cdb77e;
+  font-size: 12px;
+  margin-bottom: 3px;
+}
+.weapon-glance strong {
+  font-size: 14px;
+  color: #e4dac1;
+}
+.bonus-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 25px;
+}
+.bonus-grid .stat {
+  font-size: 14px;
+  min-width: 0;
+}
+.bonus-grid .stat span {
+  overflow-wrap: anywhere;
+}
+.bonus-grid .stat svg {
+  flex: none;
+}
+.panel.modal {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  background: #131213;
+}
+.summary-sheet {
+  padding: 17px 22px 20px;
+  font-variant-numeric: tabular-nums;
+}
+.summary-heading,
+.summary-line {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.summary-heading {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 3px 12px;
+  color: var(--gold);
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.summary-heading h1 {
+  color: var(--text);
+}
+.summary-sheet > small {
+  display: block;
+  color: #b2a997;
+  margin-top: 5px;
+}
+.summary-lists {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 6px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.summary-lists button,
+.summary-lists p {
+  color: var(--gold);
+  margin-top: 4px;
+  font-size: 14px;
+}
+.summary-lists .summary-line {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  margin: 0;
+  font-size: 14px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line-dim);
+  color: #d4cab6;
+  text-align: left;
+}
+.summary-line strong {
+  min-width: 86px;
+  font-weight: 600;
+}
+.summary-line span {
+  color: var(--accent);
+}
+.summary-line span:not(:last-child):after {
+  content: ' · ';
+  color: #a19073;
+}
+.summary-line span.asleep {
+  color: #907c66;
+}
+.summary-notes {
+  white-space: pre-wrap;
+}
+.summary-lists .section-title h2 {
+  font-size: 13px;
+}
+@media (min-width: 616px) and (max-height: 880px) {
+  .site-header {
+    padding-block: 10px 11px;
+    margin-bottom: 14px;
+  }
+  .brand .wordmark {
+    width: 115px;
+  }
+  .brand span {
+    font-size: 9px;
+  }
+  .brand .moon-emblem {
+    width: 20px;
+    right: -17px;
+  }
+  .editor-tabs {
+    margin: 9px 0 12px;
+  }
+  .toolbar {
+    padding-block: 7px;
+  }
+  .character {
+    padding-block: 14px;
+  }
+  .character .section-title {
+    margin-top: 7px;
+  }
+  .worn-gear {
+    max-width: 300px;
+  }
+  .loadout-glance {
+    grid-template-columns: 2fr 1fr;
+  }
+  .weapon-glance button {
+    font-size: 12px;
+    line-height: 1.1;
+  }
+}
+@media (max-width: 710px) {
+  .site-header nav button,
+  .site-header nav a {
+    padding: 0 6px;
+    font-size: 14px;
+  }
+  .site-header nav {
+    gap: 3px;
+  }
+  .brand .wordmark {
+    width: 105px;
+  }
+  .brand .moon-emblem {
+    width: 20px;
+    right: -17px;
+  }
+}
+@media (max-width: 680px) {
+  .site-header {
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 0 10px;
+    margin-bottom: 12px;
+  }
+  .site-header nav {
+    align-self: stretch;
+    justify-content: space-around;
+    gap: 0;
+  }
+  .site-header nav button,
+  .site-header nav a {
+    font-size: 14px;
+    padding: 0 4px;
+  }
+  .site-header nav:after {
+    display: block;
+  }
+  .site-header .brand {
+    margin: 0;
+  }
+  .brand span {
+    margin: 3px auto 0;
+    font-size: 9px;
+    letter-spacing: 3px;
+  }
+  .site-header:after {
+    display: none;
+  }
+}
+@media (max-width: 615px) {
+  .toolbar {
+    padding: 7px 9px;
+    gap: 5px;
+  }
+  .toolbar .btn {
+    font-size: 13.5px;
+    padding: 0 8px;
+    height: 35px;
+  }
+  .toolbar .history {
+    border: 0;
+    margin: 0;
+    padding: 0;
+  }
+  .editor-tabs {
+    grid-template-columns: 0.76fr 0.77fr 1.22fr 1.04fr 1.05fr;
+    margin: 10px 0 12px;
+    gap: 4px;
+  }
+  .editor-tabs button {
+    height: 38px;
+    font-size: 14px;
+    padding: 0 2px;
+  }
+  .editor-tabs button svg {
+    display: none;
+  }
+  .character {
+    padding: 15px;
+  }
+  .karma .ability-link {
+    margin: 0;
+  }
+  .sheet-info .identity-row {
+    max-width: min(232px, 100%);
+  }
+  .canto {
+    margin-right: 2%;
+  }
+  .section-link {
+    height: 32px;
+    font-size: 14px;
+  }
+  .loadout-glance {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 7px;
+  }
+  .worn-gear {
+    justify-self: center;
+    width: 100%;
+    max-width: 375px;
+  }
+  .weapon-glance {
+    gap: 4px;
+    margin-bottom: 0;
+  }
+  .weapon-glance button {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px 8px;
+    justify-content: flex-start;
+    min-height: 44px;
+  }
+  .weapon-glance strong svg {
+    height: 24px;
+    width: 22px;
+    margin: 0;
+  }
+  .weapon-glance small {
+    margin: 0;
+  }
+  .bonus-grid {
+    gap: 6px 13px;
+  }
+  .bonus-grid .stat {
+    font-size: 13px;
+    gap: 4px;
+  }
+  .summary-sheet {
+    padding: 15px 12px;
+  }
+  .summary-lists {
+    grid-template-columns: 100%;
+    gap: 2px;
+  }
+}
+@media (max-width: 440px) {
+  .toolbar {
+    gap: 3px;
+  }
+  .toolbar .btn {
+    padding: 0 5px;
+  }
+  .editor-tabs {
+    gap: 3px;
+  }
+  .editor-tabs button {
+    font-size: 13px;
+  }
+}
+@media (max-width: 380px) {
+  .editor-tabs button {
+    font-size: 12px;
+  }
+  .bonus-grid .stat {
+    font-size: 12.5px;
+  }
+  .bonus-grid .stat svg {
+    width: 13px;
+  }
+  .summary-sheet {
+    padding-inline: 10px;
+  }
+}
+
+body {
+  position: relative;
+}
+body::before {
+  position: absolute;
+}
+.toolbar > .corners i {
+  width: 25px;
+  height: 25px;
+}
+.modal-inner > .corners {
+  inset: 0;
+}
+.modal {
+  overflow-x: hidden;
+}
+.modal .piece-picker .from-build {
+  margin-bottom: 8px;
+  width: 100%;
+  display: flex;
+}
+.roll-editor .modal-actions {
+  position: sticky;
+  bottom: -2px;
+  background: #131213;
+  padding: 10px 0 12px;
+  box-shadow: 0 -5px 10px #131213;
+  margin-top: 8px;
+}
+.remnant-card:after {
+  content: '';
+  height: 14px;
+  width: 14px;
+  position: absolute;
+  bottom: -5px;
+  left: calc(50% - 8px);
+  border-radius: 50%;
+  background: radial-gradient(at 33% 32%, var(--trim), var(--tint));
+  border: 1px solid #14120d;
+  box-shadow:
+    0 0 0 1px var(--trim),
+    inset -1px -2px 2px #0005;
+}
+.remnant-card {
+  padding-bottom: 16px;
+}
+.remnant-fact .remnant-alert {
+  padding-top: 10px;
+}
+.remnant-paper::after {
+  background-image: url(/art/bracket.svg), url(/art/bracket-r.svg);
+  background-size: 15px;
+}
+.remnant-card.Vivid .remnant-paper {
+  background: radial-gradient(ellipse at 50% 40%, #edeadb, #d6d7c8);
+}
+.remnant-inspect {
+  position: relative;
+  padding-left: 13px;
+}
+@media (min-width: 616px) and (max-height: 960px) {
+  .site-header {
+    padding: 10px 2px;
+    margin-bottom: 15px;
+  }
+  .brand .wordmark {
+    width: 118px;
+  }
+  .brand span {
+    margin-top: 4px;
+  }
+  .toolbar {
+    padding-block: 7px;
+  }
+  .editor-tabs {
+    margin: 10px auto 12px;
+  }
+  .character {
+    padding-block: 15px;
+  }
+  .character .section-title {
+    margin-top: 7px;
+  }
+  .worn-gear,
+  .weapon-glance {
+    margin-bottom: 1px;
+  }
+  .character .bonus-grid {
+    row-gap: 3px;
+  }
+  .attribute {
+    height: 30px;
+  }
+}
+@media (min-width: 616px) and (max-height: 845px) {
+  .site-header {
+    padding: 6px 2px 8px;
+    margin-bottom: 11px;
+  }
+  .site-header .wordmark {
+    width: 98px;
+  }
+  .site-header .moon-emblem {
+    width: 17px;
+    right: -14px;
+  }
+  .brand span {
+    margin-top: 2px;
+  }
+  .toolbar {
+    padding-block: 6px;
+  }
+  .toolbar .btn {
+    height: 27px;
+  }
+  .editor-tabs {
+    margin: 8px auto 10px;
+  }
+  .editor-tabs button {
+    height: 30px;
+  }
+  .attribute {
+    height: 28px;
+  }
+  .character .section-title {
+    margin-top: 5px;
+  }
+  .worn-gear {
+    max-width: 280px;
+  }
+  .weapon-glance svg {
+    margin-bottom: 0;
+  }
+}
+@media (max-width: 615px) {
+  .piece-picker .roll-editor .section-title {
+    margin-top: 8px;
+  }
+  .modal-inner:has(.piece-picker) {
+    padding: 14px 16px;
+  }
+  .roll-editor .passive-note textarea {
+    height: 65px;
+  }
+  .modal-inner:has(.piece-picker) > .section-title {
+    margin: 0 0 8px;
+  }
+  .remnant-pane .remnant-title {
+    margin-bottom: 11px;
+  }
+  .remnant-card {
+    padding-block: 11px 16px;
+  }
+}
+@media (max-width: 540px) {
+  .site-header {
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+  }
+  .karma > div {
+    max-width: 52%;
+  }
+  .toolbar button.fresh {
+    margin-right: auto;
+  }
+}
+@media (max-width: 380px) {
+  .toolbar button.fresh {
+    margin-right: 0;
+  }
+}
+@media (max-width: 915px) {
+  .reference .chapters {
+    flex-wrap: wrap;
+    column-gap: 6px;
+    row-gap: 4px;
+    overflow: visible;
+  }
+  .reference .chapters :is(button, a) {
+    flex: 1 0 auto;
+    justify-content: center;
+    padding-inline: 8px;
+    font-size: 14px;
+    gap: 5px;
+    border: 1px solid var(--line-dim);
+  }
+  .reference .chapters small {
+    margin: 0;
+    color: var(--gold);
+  }
+  .reference .chapters svg {
+    width: 15px;
+    height: 15px;
+  }
+  .reference .chapters :is(button, a).active {
+    border-color: #978055;
+    box-shadow: none;
+  }
+}
+@media (max-width: 480px) {
+  .reference .chapters :is(button, a) {
+    padding-inline: 6px;
+    gap: 4px;
+  }
+}
+@media (max-width: 365px) {
+  .reference .chapters :is(button, a) {
+    font-size: 13px;
+  }
+  .reference .catalog .section-title h2 {
+    font-size: 12px;
+  }
+  .reference .catalog .section-title .rule {
+    display: none;
+  }
+}
