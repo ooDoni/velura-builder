@@ -14,7 +14,7 @@
   .equipment-stats > div, .wiki-entry, .wiki-card-list > a,
   .remnant-row, .piece-button, .piece-detail,
   .outfit-options button,
-  .gem-list :is(button, a), .weapon-option, .weapon-name, .hand-slot, .weapon-glance button,
+  .gem-list :is(button, a), .weapon-option, .weapon-name, .hand-slot,
   .summary-hand, .summary-line
 )[data-tone] {
   position: relative;

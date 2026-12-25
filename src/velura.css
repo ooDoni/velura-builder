@@ -134,20 +134,19 @@ html, body :is(.scroll, .modal, .outfit-options, textarea, [role="listbox"], .st
 }
 .hand-slot:focus-visible { outline-offset: -6px }
 .swap-weapons:enabled:hover { background-color: #3d3020 }
-.weapon-glance { gap: 5px }
-.weapon-glance button, .summary-hand {
+.summary-hand {
   padding: 7px 10px;
   background: #100f0f;
   border-image: var(--control-frame);
   box-shadow: none;
 }
-.weapon-glance strong, .summary-hand {
+.summary-hand {
   display: flex;
   gap: 6px;
   align-items: center;
   line-height: 1.13;
 }
-.weapon-glance strong svg, .summary-hand svg { flex-shrink: 0; margin: 0 }
+.summary-hand svg { flex-shrink: 0; margin: 0 }
 .hand-gem {
   display: inline-flex;
   gap: 3px;
@@ -155,8 +154,6 @@ html, body :is(.scroll, .modal, .outfit-options, textarea, [role="listbox"], .st
   vertical-align: middle;
   white-space: nowrap;
 }
-.weapon-glance .hand-gem { margin-left: 4px }
-.weapon-glance .hand-gem svg { width: 14px; height: 14px; margin: 0 }
 .weapon-values {
   display: flex;
   flex-wrap: wrap;
@@ -170,8 +167,6 @@ html, body :is(.scroll, .modal, .outfit-options, textarea, [role="listbox"], .st
 .weapon-values b { font-weight: 600; color: var(--bright) }
 .weapon-values svg { color: #dbceaa; margin: 0; flex: none }
 .wiki-entry .weapon-values { margin-top: 6px; color: #ded5c2 }
-.weapon-glance .weapon-values { justify-content: center; font-size: 12px; column-gap: 6px }
-.weapon-glance .weapon-values svg { margin: 0 }
 .hand-slot .weapon-values { margin-top: 3px }
 @container weapons (width < 530px) {
   .hand-slot .weapon-values { justify-content: center; font-size: 12px }

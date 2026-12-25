@@ -1,19 +1,13 @@
 import { RemnantCount } from './RemnantCount'
 import { baseLabel, sheetValue, startingValue, vitals } from './vitals.js'
-import { WeaponStats } from './WeaponStats'
-import { GemArt } from './Gems'
 import { classFields, classPlan } from './classPlan.js'
 import React, { useState } from 'react'
 import { ChevronRight, RotateCcw, Minus, Plus, Pencil, Info } from 'lucide-react'
-import { GearStrip } from './Equipment.jsx'
 import { CantoStar, Glyph } from './Glyph'
 import glyphs from './data/glyphs.json'
-import { ItemGlyph } from './ItemGlyph'
 import { StatHint, formatBonus } from './StatHint'
 import { statGroups } from './data/statInfo'
-import { hands } from './weapons.js'
 import {
-  weapons,
   races,
   attributes,
   usedPoints,
@@ -24,7 +18,7 @@ import {
   statLabels,
 } from './model'
 import { Choice, Modal, Panel, SectionTitle, nfmt, External } from './ui'
-import { Abilities, byName } from './Catalog'
+import { Abilities } from './Catalog'
 import { NamePicker } from './NamePicker'
 
 function Canto({ build, onOpen }) {
@@ -300,7 +294,7 @@ function Count({ name, field, build, change }) {
   )
 }
 
-export function Character({ build, change, pick, setTab, editHand, edit, saved }) {
+export function Character({ build, change, pick, setTab, edit }) {
   const [show, setShow] = useState('')
   const close = () => setShow('')
   const result = breakdown(build)
@@ -395,34 +389,6 @@ export function Character({ build, change, pick, setTab, editHand, edit, saved }
             onChange={(v) => change({ points: { ...build.points, [name]: v } })}
           />
         ))}
-      </div>
-      <SectionTitle
-        action={
-          <button className="section-link" onClick={() => setTab(2)}>
-            Edit gear <ChevronRight size={13} />
-          </button>
-        }
-      >
-        Equipment
-      </SectionTitle>
-      <div className="loadout-glance">
-        <GearStrip {...{ build, change, saved }} />
-        <div className="weapon-glance">
-          {hands.map((h, i) => {
-            const item = byName(weapons, build[h.weapon])
-            return (
-              <button key={h.weapon} data-tone={item?.rarity} aria-haspopup="dialog" onClick={() => editHand(i)}
-                aria-label={i ? 'Choose off-hand weapon' : 'Choose weapon'}
-                title={item?.description || 'Choose weapon'}>
-                <small>{h.label}{build[h.gem] && <span className="hand-gem">
-                  <GemArt name={build[h.gem]} size={14} />{build[h.gem]}
-                </span>}</small>
-                <strong data-tone={item?.rarity}><ItemGlyph slot="Mushin" weapon={item} size={21} />{item?.name || 'Select weapon'}</strong>
-                {item && <WeaponStats item={item} />}
-              </button>
-            )
-          })}
-        </div>
       </div>
       <StatStrip build={build} result={result} onSummary={() => setTab(4)} />
       <SectionTitle

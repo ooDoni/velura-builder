@@ -34,12 +34,7 @@
   opacity: .85;
   font-variant-numeric: tabular-nums;
 }
-.choice[data-tone] .choice-trigger > *,
-.choice.gem-choice[data-tone] > span,
-.gem-tier[data-tone], .gem-list button[data-tone] > span,
-.outfit-options button[data-tone] strong, .hand-slot strong[data-tone],
-.weapon-glance strong[data-tone], .weapon-name[data-tone] > span,
-.entry-grid .wiki-entry h3[data-tone], .equipment-stats small[data-tone] { color: var(--tone) }
+.choice[data-tone] .choice-trigger > *, .choice.gem-choice[data-tone] > span, .gem-tier[data-tone], .gem-list button[data-tone] > span, .outfit-options button[data-tone] strong, .hand-slot strong[data-tone], .weapon-name[data-tone] > span, .entry-grid .wiki-entry h3[data-tone], .equipment-stats small[data-tone] { color: var(--tone) }
 .choice[data-open="true"] {
   outline: 1px solid var(--gold);
   background: #38312570;

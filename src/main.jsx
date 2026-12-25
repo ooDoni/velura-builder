@@ -453,7 +453,7 @@ function App() {
               </div>
             )}
             {tab === 0 ? (
-              <Character {...{ build, change, pick, setTab, editHand, saved }} edit={() => open('edit')} />
+              <Character {...{ build, change, pick, setTab }} edit={() => open('edit')} />
             ) : tab === 1 ? (
               <Cards
                 key={version}

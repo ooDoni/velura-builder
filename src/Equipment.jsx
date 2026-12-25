@@ -236,17 +236,17 @@ const slotOrder = [
   'Pants', 'Legs', 'Torso', 'Charm 3',
 ]
 
-function SlotButton({ item, onEdit, onSelect, selected, compact = false }) {
+function SlotButton({ item, onEdit, onSelect, selected }) {
   const { slot, name, rarity, stats } = item
   const outfit = slot === 'Outfit'
   const textTile = Boolean(name) && !outfit
-  const inspect = Boolean(name) && !compact
+  const inspect = Boolean(name)
   const values = Object.entries(stats).map(([key, value]) => gearStats[key] + ' ' + formatBonus(key, value, true))
   const details = [slot, name === slot ? '' : name || 'Empty', rarity, ...values, item.weight,
     item.binding?.name, item.binding?.text, item.setBonus, item.passive]
     .filter(Boolean).join(' · ')
   return (
-    <button type="button" className={'piece-icon ' + (compact ? 'piece-button' : 'piece-detail')}
+    <button type="button" className="piece-icon piece-detail"
       data-slot={slot} data-tone={rarity || undefined} data-equipped={!!name || undefined}
       data-text={textTile || undefined}
       title={details} aria-label={(inspect ? 'View ' : 'Edit ') + details}
@@ -254,28 +254,10 @@ function SlotButton({ item, onEdit, onSelect, selected, compact = false }) {
       onClick={() => inspect ? onSelect(slot) : onEdit(slot)}>
       <span className="corners" aria-hidden="true" />
       {textTile ? <GearName {...{ name, slot, rarity }} /> : <>
-        <ItemGlyph slot={slot} name={name} size={compact ? 48 : outfit && name ? 74 : 39} />
+        <ItemGlyph slot={slot} name={name} size={outfit && name ? 74 : 39} />
         <span className="slot-label">{name || slot}</span>
       </>}
     </button>
-  )
-}
-
-export function GearStrip({ build, change, saved }) {
-  const [slot, setSlot] = useState('')
-  function renderSlot(key) {
-    return <SlotButton key={key} item={gearItem(build, key)} onEdit={setSlot} compact />
-  }
-  return (
-    <>
-      <div className="worn-gear">
-        <b>Worn</b>
-        {gearSlots.slice(0, 9).map(renderSlot)}
-        <b>Charms</b>
-        {gearSlots.slice(9).map(renderSlot)}
-      </div>
-      {slot && <GearPicker {...{ build, change, slot, saved }} close={() => setSlot('')} />}
-    </>
   )
 }
 

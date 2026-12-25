@@ -235,63 +235,12 @@
   width: 18px;
   height: 18px;
 }
-.loadout-glance {
-  display: grid;
-  grid-template-columns: 2.34fr 1fr;
-  gap: 18px;
-  align-items: stretch;
-  margin-top: 3px;
-}
 .section-link {
   display: inline-flex;
   align-items: center;
   gap: 3px;
   color: #c4b89f;
   font-size: 13px;
-}
-.weapon-glance {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  margin-bottom: 8px;
-}
-.weapon-glance > b {
-  color: #c6bfb4;
-  text-transform: uppercase;
-  font-size: 12px;
-}
-.weapon-glance button {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 1px;
-  flex: 1;
-  color: #b8b1a3;
-  border: 1px solid #635d4d;
-  background: #1a1919;
-  box-shadow:
-    inset 0 0 0 2px #0e0d0e,
-    inset 0 0 0 3px #4e493d;
-  font-size: 13px;
-  padding: 6px 12px;
-}
-.weapon-glance button:hover {
-  background: #2a261f;
-  border-color: #b4a783;
-}
-.weapon-glance svg {
-  margin-bottom: 3px;
-  color: #a89e87;
-}
-.weapon-glance small {
-  color: #cdb77e;
-  font-size: 12px;
-  margin-bottom: 3px;
-}
-.weapon-glance strong {
-  font-size: 14px;
-  color: #e4dac1;
 }
 .bonus-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -411,16 +360,6 @@
   .character .section-title {
     margin-top: 7px;
   }
-  .worn-gear {
-    max-width: 300px;
-  }
-  .loadout-glance {
-    grid-template-columns: 2fr 1fr;
-  }
-  .weapon-glance button {
-    font-size: 12px;
-    line-height: 1.1;
-  }
 }
 @media (max-width: 710px) {
   .site-header nav button,
@@ -514,34 +453,6 @@
   .section-link {
     height: 32px;
     font-size: 14px;
-  }
-  .loadout-glance {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 7px;
-  }
-  .worn-gear {
-    justify-self: center;
-    width: 100%;
-    max-width: 375px;
-  }
-  .weapon-glance {
-    gap: 4px;
-    margin-bottom: 0;
-  }
-  .weapon-glance button {
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 4px 8px;
-    justify-content: flex-start;
-    min-height: 44px;
-  }
-  .weapon-glance strong svg {
-    height: 24px;
-    width: 22px;
-    margin: 0;
-  }
-  .weapon-glance small {
-    margin: 0;
   }
   .bonus-grid {
     gap: 6px 13px;
@@ -670,10 +581,6 @@ body::before {
   .character .section-title {
     margin-top: 7px;
   }
-  .worn-gear,
-  .weapon-glance {
-    margin-bottom: 1px;
-  }
   .character .bonus-grid {
     row-gap: 3px;
   }
@@ -713,12 +620,6 @@ body::before {
   }
   .character .section-title {
     margin-top: 5px;
-  }
-  .worn-gear {
-    max-width: 280px;
-  }
-  .weapon-glance svg {
-    margin-bottom: 0;
   }
 }
 @media (max-width: 615px) {
