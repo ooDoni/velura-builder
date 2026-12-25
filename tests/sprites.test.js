@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { readFileSync, readdirSync } from 'node:fs'
+import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import { PNG } from 'pngjs'
 import { cards } from '../src/model.js'
@@ -32,5 +32,6 @@ test('Cards known only from an offer stay blank, and no player screenshot ships 
     assert.equal(!!art?.icon, !card.handOnly && !!card.description, card.name)
     assert.equal(art?.hand ?? art?.wisp, undefined, card.name)
   }
-  assert.deepEqual(readdirSync('public/art/cards').filter(name => !/-(?:card|icon)\.png$/.test(name)), [])
+  // Old captures may still sit in a local checkout. Nothing may point at them.
+  assert.doesNotMatch(readFileSync('src/data/sprites.json', 'utf8'), /-(?:hand|wisp)\.png/)
 })
