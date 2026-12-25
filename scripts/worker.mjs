@@ -5,7 +5,7 @@ import { PNG } from 'pngjs'
 import cards from '../src/data/cards.json' with { type: 'json' }
 import sprites from '../src/data/sprites.json' with { type: 'json' }
 import { build } from 'esbuild'
-import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, statSync } from 'node:fs'
+import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync } from 'node:fs'
 import { extname } from 'node:path'
 import { gzipSync } from 'node:zlib'
 import assert from 'node:assert/strict'
@@ -16,10 +16,13 @@ const types = {
 }
 // Windows has a different convert.exe; always require ImageMagick explicitly there.
 const converter = process.env.IMAGEMAGICK_BIN || (process.platform === 'win32' ? 'magick' : 'convert')
+// Offer captures come from players' screens. An old checkout may still hold
+// them, so drop the copies that the static build picked up. They never ship.
+for (const name of readdirSync('dist/art/cards')) {
+  if (/-(?:hand|wisp)\.png$/.test(name)) rmSync('dist/art/cards/' + name)
+}
 const files = readdirSync('dist', { recursive: true }).map(name => name.replaceAll('\\', '/')).filter(name =>
-  !/^(?:server|drizzle|\.openai)\//.test(name) &&
-  // Offer captures come from players' screens. They never ship.
-  !/^art\/cards\/.+-(?:hand|wisp)\.png$/.test(name) && statSync('dist/' + name).isFile())
+  !/^(?:server|drizzle|\.openai)\//.test(name) && statSync('dist/' + name).isFile())
 const assets = {}
 for (const name of files) {
   // The hosted app targets modern browsers. Keep only the WOFF2 source
